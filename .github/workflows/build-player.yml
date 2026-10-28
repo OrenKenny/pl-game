@@ -1,0 +1,1 @@
+node build-player.js players.csv players.json
