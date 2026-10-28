@@ -1,0 +1,4183 @@
+﻿PlayerId,Player,Country,Born,Clubs,MatchesPlayed,Goals,Assists,NonPenaltyGoals
+1,Erling Haaland,NOR,2000,Manchester City,132,112,24,92
+2,Igor Thiago,BRA,2001,Brentford,38,22,1,14
+3,Ollie Watkins,ENG,1995,Aston Villa,221,91,37,86
+4,Morgan Gibbs-White,ENG,2000,Nottingham,143,32,30,28
+,,,,Wolves,11,1,0,1
+5,João Pedro,BRA,2001,Brighton,58,19,9,10
+,,,,Chelsea,35,15,5,15
+,,,,Watford,28,3,1,3
+6,Dominic Calvert-Lewin,ENG,1997,Everton,239,57,15,52
+,,,,Leeds United,35,14,1,10
+7,Viktor Gyökeres,SWE,1998,Arsenal,36,14,1,11
+8,Eli Junior Kroupi,FRA,2006,Bournemouth,33,13,0,11
+9,Danny Welbeck,ENG,1990,Arsenal,88,16,11,16
+,,,,Brighton,176,46,12,44
+,,,,Manchester Utd,85,20,9,20
+,,,,Sunderland,26,6,1,6
+,,,,Watford,18,2,0,2
+10,Jean-Philippe Mateta,FRA,1997,Crystal Palace,162,50,8,42
+11,Hugo Ekitike,FRA,2002,Liverpool,28,11,4,11
+12,Zian Flemming,NED,1998,Burnley,29,11,0,9
+13,Bryan Mbeumo,CMR,1999,Brentford,136,42,28,32
+,,,,Manchester Utd,33,11,3,11
+14,Richarlison,BRA,1997,Everton,135,43,12,39
+,,,,Tottenham,102,27,12,27
+,,,,Watford,38,5,4,5
+15,Benjamin Šeško,SVN,2003,Manchester Utd,30,11,1,11
+16,Matheus Cunha,BRA,1999,Manchester Utd,33,10,2,10
+,,,,Wolves,82,29,13,28
+17,Enzo Fernández,ARG,2001,Chelsea,100,19,13,16
+18,Cole Palmer,ENG,2002,Chelsea,96,47,20,29
+19,Morgan Rogers,ENG,2002,Aston Villa,85,21,17,21
+20,Antoine Semenyo,GHA,2000,Bournemouth,101,30,10,29
+,,,,Manchester City,17,7,1,7
+21,Harry Wilson,WAL,1997,Bournemouth,31,7,0,7
+,,,,Fulham,125,22,17,22
+22,Beto,GNB,1998,Everton,97,20,1,20
+23,Jarrod Bowen,ENG,1996,West Ham,231,65,49,62
+24,Casemiro,BRA,1992,Manchester Utd,111,15,7,15
+25,Bruno Fernandes,POR,1994,Manchester Utd,230,71,72,45
+26,Bruno Guimarães,BRA,1997,Newcastle,153,30,25,28
+27,Raúl Jiménez,MEX,1991,Fulham,98,28,6,21
+,,,,Wolves,120,40,17,33
+28,Ismaila Sarr,SEN,1998,Crystal Palace,66,17,7,14
+,,,,Watford,50,10,6,10
+29,Jaidon Anthony,ENG,1999,Bournemouth,30,3,1,3
+,,,,Burnley,37,8,2,8
+30,Thierno Barry,FRA,2002,Everton,38,8,0,8
+31,Kiernan Dewsbury-Hall,ENG,1998,Everton,31,8,4,8
+,,,,Leicester City,59,3,4,3
+32,Noah Okafor,SUI,2000,Leeds United,28,8,1,8
+33,Kevin Schade,GER,2001,Brentford,84,21,6,21
+34,Nick Woltemade,GER,2002,Newcastle,33,8,3,7
+35,Harvey Barnes,ENG,1997,Leicester City,143,35,25,35
+,,,,Newcastle,91,21,8,21
+36,Brian Brobbey,NED,2002,Sunderland,31,7,1,7
+37,Eberechi Eze,ENG,1998,Arsenal,32,7,2,7
+,,,,Crystal Palace,146,34,23,31
+38,Phil Foden,ENG,2000,Manchester City,220,68,33,68
+39,Cody Gakpo,NED,1999,Liverpool,127,32,16,32
+40,William Osula,DEN,2003,Newcastle,38,8,0,8
+41,Dango Ouattara,BFA,2002,Bournemouth,81,9,9,9
+,,,,Brentford,32,7,3,7
+42,Bukayo Saka,ENG,2001,Arsenal,225,60,50,48
+43,Mohamed Salah,EGY,1992,Chelsea,10,2,1,2
+,,,,Liverpool,315,191,93,156
+44,Marcus Tavernier,ENG,1999,Bournemouth,116,18,17,16
+45,Callum Wilson,ENG,1992,Bournemouth,126,41,12,36
+,,,,Newcastle,95,47,11,36
+,,,,West Ham,32,7,1,7
+46,Emi Buendía,ARG,1996,Aston Villa,109,15,10,15
+,,,,Norwich City,36,1,7,1
+47,Valentín Castellanos,ARG,1998,West Ham,18,6,0,6
+48,Evanilson,BRA,1999,Bournemouth,67,16,2,16
+49,Anthony Gordon,ENG,2001,Everton,51,7,2,7
+,,,,Newcastle,111,24,17,19
+50,Wilson Isidor,HAI,2000,Sunderland,32,6,0,6
+51,Igor Jesus,BRA,2001,Nottingham,37,6,4,5
+52,Iliman Ndiaye,SEN,2000,Everton,65,15,3,11
+53,Lukas Nmecha,GER,1998,Leeds United,31,6,1,4
+54,Dominik Szoboszlai,HUN,2000,Liverpool,105,15,15,15
+55,Leandro Trossard,BEL,1994,Arsenal,123,27,24,27
+,,,,Brighton,116,25,13,24
+56,Virgil van Dijk,NED,1991,Liverpool,258,27,8,27
+,,,,Southampton,55,4,0,4
+57,Jeremy Doku,BEL,2002,Manchester City,88,11,19,11
+58,Diego Gómez,PAR,2003,Brighton,48,6,1,6
+59,Ryan Gravenberch,NED,2002,Liverpool,62,6,3,6
+60,Enzo Le Fée,FRA,2000,Sunderland,36,5,6,2
+61,John McGinn,SCO,1994,Aston Villa,233,22,27,22
+62,Pedro Neto,POR,2000,Chelsea,69,9,12,9
+,,,,Wolves,93,11,19,11
+63,Nico O'Reilly,ENG,2005,Manchester City,43,7,3,7
+64,João Palhinha,POR,1995,Fulham,68,7,1,7
+,,,,Tottenham,33,5,2,5
+65,Rayan,BRA,2006,Bournemouth,15,5,2,5
+66,Tijjani Reijnders,NED,1998,Manchester City,28,5,2,5
+67,Tomáš Souček,CZE,1995,West Ham,229,41,8,41
+68,Anton Stach,GER,1998,Leeds United,29,5,3,5
+69,Crysencio Summerville,NED,2001,Leeds United,28,4,2,4
+,,,,West Ham,50,6,3,6
+70,Florian Wirtz,GER,2003,Liverpool,33,5,3,5
+71,Martín Zubimendi,ESP,1999,Arsenal,38,5,1,5
+72,Brenden Aaronson,USA,2000,Leeds United,73,5,8,5
+73,Elliot Anderson,ENG,2002,Nottingham,75,6,10,5
+74,Taiwo Awoniyi,NGA,1997,Nottingham,90,21,5,21
+75,Rayan Cherki,FRA,2003,Manchester City,33,4,12,4
+76,Mikkel Damsgaard,DEN,2000,Brentford,71,6,14,6
+77,Patrick Dorgu,DEN,2004,Manchester Utd,26,4,4,4
+78,Jack Hinshelwood,ENG,2005,Brighton,65,12,5,12
+79,Alex Iwobi,NGA,1996,Arsenal,100,11,17,11
+,,,,Everton,121,6,11,6
+,,,,Fulham,97,18,11,18
+80,Donyell Malen,NED,1999,Aston Villa,35,7,1,7
+81,Mikel Merino,ESP,1996,Arsenal,50,11,5,11
+,,,,Newcastle,24,1,1,1
+82,Daniel Muñoz,COL,1996,Crystal Palace,66,8,8,8
+83,Lucas Paquetá,BRA,1997,West Ham,110,16,10,9
+84,Declan Rice,ENG,1999,Arsenal,109,15,20,15
+,,,,West Ham,177,10,10,9
+85,Cristian Romero,ARG,1998,Tottenham,96,11,1,11
+86,Chemsdine Talbi,MAR,2005,Sunderland,28,4,1,4
+87,Mathys Tel,FRA,2005,Tottenham,44,6,2,5
+88,Malick Thiaw,GER,2001,Newcastle,35,4,0,4
+89,Micky van de Ven,NED,2001,Tottenham,62,7,1,7
+90,Amine Adli,MAR,2000,Bournemouth,31,3,1,3
+91,Tolu Arokodare,NGA,2000,Wolves,33,3,1,3
+92,Yasin Ayari,SWE,2003,Brighton,63,5,4,5
+93,Ross Barkley,ENG,1993,Aston Villa,65,9,3,9
+,,,,Chelsea,54,5,9,5
+,,,,Everton,137,21,18,19
+,,,,Luton Town,32,5,4,5
+94,Santiago Bueno,URU,1998,Wolves,29,3,1,3
+95,Moisés Caicedo,ECU,2001,Brighton,45,2,2,2
+,,,,Chelsea,106,5,6,5
+96,Matty Cash,POL,1997,Aston Villa,129,10,9,10
+97,Trevoh Chalobah,ENG,1999,Chelsea,67,7,1,7
+,,,,Crystal Palace,12,3,0,3
+98,Samuel Chukwueze,NGA,1999,Fulham,23,3,4,3
+99,Mateus Fernandes,POR,2004,Southampton,36,2,4,2
+,,,,West Ham,36,3,4,3
+100,Lyle Foster,RSA,2000,Burnley,50,8,5,8
+101,Rodrigo Gomes,POR,2003,Wolves,47,5,0,5
+102,Jan Paul van Hecke,NED,2000,Brighton,70,4,4,4
+103,Callum Hudson-Odoi,ENG,2000,Chelsea,60,4,10,4
+,,,,Nottingham,90,16,7,16
+104,Alexander Isak,SWE,1999,Liverpool,14,3,1,3
+,,,,Newcastle,86,54,9,43
+105,Mathias Jensen,DEN,1996,Brentford,105,11,10,11
+106,Gabriel Jesus,BRA,1997,Arsenal,84,21,11,20
+,,,,Manchester City,159,58,29,55
+107,Michael Keane,ENG,1993,Burnley,35,2,1,2
+,,,,Everton,199,17,8,17
+108,Keane Lewis-Potter,ENG,2001,Brentford,104,7,7,7
+109,Noni Madueke,ENG,2002,Arsenal,26,3,1,3
+,,,,Chelsea,67,13,5,12
+110,Gabriel Magalhães,BRA,1997,Arsenal,192,20,5,20
+111,Mateus Mane,POR,2007,Wolves,27,3,1,3
+112,Omar Marmoush,EGY,1999,Manchester City,37,10,3,10
+113,Konstantinos Mavropanos,GRE,1997,West Ham,50,4,0,4
+114,Yankuba Minteh,GAM,2004,Brighton,66,9,8,9
+115,Kaoru Mitoma,JPN,1997,Brighton,113,23,14,23
+116,Mason Mount,ENG,1999,Chelsea,129,27,22,25
+,,,,Manchester Utd,54,5,0,5
+117,Nordi Mukiele,FRA,1997,Sunderland,32,3,3,3
+118,Jacob Murphy,ENG,1995,Newcastle,209,22,29,22
+119,Georginio Rutter,FRA,2002,Brighton,60,8,6,8
+120,Alex Scott,ENG,2003,Bournemouth,60,4,2,4
+121,Ryan Sessegnon,ENG,2000,Fulham,78,9,9,9
+,,,,Tottenham,17,2,0,2
+122,Emile Smith Rowe,ENG,2000,Arsenal,53,12,6,12
+,,,,Fulham,71,9,3,9
+123,Dominic Solanke,ENG,1997,Bournemouth,103,28,11,26
+,,,,Liverpool,21,1,1,1
+,,,,Tottenham,42,12,3,11
+124,Jørgen Strand Larsen,NOR,2000,Crystal Palace,14,3,0,3
+,,,,Wolves,57,15,5,14
+125,Jurriën Timber,NED,2001,Arsenal,60,4,8,4
+126,Lesley Ugochukwu,FRA,2004,Burnley,35,3,1,3
+,,,,Southampton,26,1,1,1
+127,Chris Wood,NZL,1991,Burnley,144,49,7,46
+,,,,Leicester City,7,1,0,1
+,,,,Newcastle,35,4,0,2
+,,,,Nottingham,89,38,4,35
+128,Tammy Abraham,ENG,1997,Aston Villa,12,2,0,2
+,,,,Chelsea,56,21,4,21
+,,,,Swansea City,31,5,1,5
+129,Tyler Adams,USA,1999,Bournemouth,25,2,2,2
+130,Adam Armstrong,ENG,1997,Southampton,73,6,5,6
+,,,,Wolves,14,2,2,1
+131,Daniel Ballard,NIR,1999,Sunderland,29,2,0,2
+132,Tom Cairney,SCO,1991,Fulham,157,9,6,9
+,,,,Hull City,11,1,0,1
+133,Federico Chiesa,ITA,1997,Liverpool,26,2,1,2
+134,Ryan Christie,SCO,1995,Bournemouth,87,5,4,5
+135,Josh Cullen,IRL,1996,Burnley,43,4,5,4
+136,Maxim De Cuyper,BEL,2000,Brighton,30,2,3,2
+137,Amad Diallo,CIV,2002,Manchester Utd,67,11,10,11
+138,Habib Diarra,SEN,2004,Sunderland,20,2,2,1
+139,Rúben Dias,POR,1997,Manchester City,87,5,4,5
+140,James Garner,ENG,2001,Everton,75,3,9,3
+141,Archie Gray,ENG,2006,Tottenham,24,2,2,2
+142,Jack Grealish,ENG,1995,Aston Villa,78,15,16,15
+,,,,Everton,20,2,6,2
+,,,,Manchester City,94,12,12,12
+143,Marc Guéhi,ENG,2000,Crystal Palace,127,8,5,8
+,,,,Manchester City,15,1,1,1
+144,Idrissa Gueye,SEN,1989,Everton,116,9,5,9
+145,Malo Gusto,FRA,2003,Chelsea,34,2,3,2
+146,Joško Gvardiol,CRO,2002,Manchester City,83,11,3,11
+147,Kai Havertz,GER,1999,Arsenal,72,24,13,23
+,,,,Chelsea,91,19,7,18
+148,Hwang Hee-chan,KOR,1996,Wolves,133,24,7,22
+149,Trai Hume,NIR,2002,Sunderland,38,2,1,2
+150,Reece James,ENG,1999,Chelsea,122,10,17,10
+151,Joelinton,BRA,1996,Newcastle,212,24,11,23
+152,Brennan Johnson,WAL,2001,Nottingham,38,8,3,7
+,,,,Tottenham,81,18,13,18
+153,James Justin,ENG,1998,Leeds United,29,2,1,2
+,,,,Leicester City,59,4,3,4
+154,Milos Kerkez,HUN,2003,Bournemouth,38,2,5,2
+,,,,Liverpool,34,2,1,2
+155,Justin Kluivert,NED,1999,Bournemouth,86,21,7,15
+156,Charalampos Kostoulas,GRE,2007,Brighton,21,2,1,2
+157,Ladislav Krejčí,CZE,1999,Wolves,28,2,1,2
+158,Mohammed Kudus,GHA,2000,Tottenham,19,2,5,2
+,,,,West Ham,65,13,9,13
+159,Sean Longstaff,ENG,1997,Leeds United,23,2,2,2
+,,,,Newcastle,124,10,8,10
+160,Alexis Mac Allister,ARG,1998,Brighton,89,16,5,8
+,,,,Liverpool,105,12,14,11
+161,Pape Matar Sarr,SEN,2002,Tottenham,96,8,9,8
+162,Eliezer Mayenda,ESP,2005,Sunderland,20,2,0,2
+163,Rio Ngumoha,ENG,2008,Liverpool,19,2,1,2
+164,Eddie Nketiah,ENG,1999,Arsenal,113,19,5,19
+,,,,Crystal Palace,41,5,1,5
+165,Amadou Onana,BEL,2001,Aston Villa,51,5,0,5
+,,,,Everton,63,3,2,3
+166,Yéremy Pino,ESP,2002,Crystal Palace,34,2,2,2
+167,Jacob Ramsey,ENG,2001,Aston Villa,114,14,12,14
+,,,,Newcastle,28,2,3,2
+168,Joe Rodon,WAL,1997,Leeds United,35,2,0,2
+169,Ibrahim Sangaré,CIV,1997,Nottingham,28,2,2,2
+170,Nicolò Savona,ITA,2003,Nottingham,14,2,0,2
+171,Bernardo Silva,POR,1994,Manchester City,304,45,50,45
+172,Xavi Simons,NED,2003,Tottenham,28,2,5,2
+173,Ao Tanaka,JPN,1998,Leeds United,28,2,0,2
+174,James Tarkowski,ENG,1992,Burnley,144,7,5,7
+,,,,Everton,146,5,6,5
+175,Loum Tchaouna,FRA,2003,Burnley,29,2,1,2
+176,Mats Wieffer,NED,1999,Brighton,51,3,6,3
+177,Neco Williams,WAL,2001,Nottingham,103,4,6,4
+178,Estêvão Willian,BRA,2007,Chelsea,22,2,2,2
+179,Joshua Zirkzee,NED,2001,Manchester Utd,56,5,2,5
+180,Joshua Acheampong,ENG,2006,Chelsea,17,1,0,1
+181,Simon Adingra,CIV,2002,Brighton,60,8,3,8
+,,,,Sunderland,14,1,0,1
+182,Omar Alderete,PAR,1996,Sunderland,33,1,1,1
+183,Ethan Ampadu,WAL,2000,Leeds United,35,1,1,1
+184,André,BRA,2001,Wolves,35,1,0,1
+185,Jhon Arias,COL,1997,Wolves,23,1,0,1
+186,Calvin Bassey,NGA,1999,Fulham,94,3,0,3
+187,Jean-Ricner Bellegarde,HAI,1998,Wolves,83,5,9,5
+188,Rodrigo Bentancur,URU,1997,Tottenham,93,9,4,9
+189,Lucas Bergvall,SWE,2006,Tottenham,23,1,3,1
+190,Jaka Bijol,SVN,1999,Leeds United,25,1,2,1
+191,Jayden Bogle,ENG,2000,Leeds United,34,1,2,1
+,,,,Sheffield United,50,5,0,5
+192,Sven Botman,NED,2000,Newcastle,42,3,3,3
+193,Jarrad Branthwaite,ENG,2002,Everton,51,5,0,5
+194,Armando Broja,ALB,2001,Burnley,24,1,1,1
+,,,,Chelsea,25,2,0,2
+,,,,Southampton,32,6,0,6
+195,David Brooks,WAL,1997,Bournemouth,112,12,9,12
+196,Hugo Bueno,ESP,2002,Wolves,35,1,2,1
+197,Dan Burn,ENG,1992,Brighton,40,2,0,2
+,,,,Newcastle,137,5,5,5
+198,Riccardo Calafiori,ITA,2002,Arsenal,45,3,3,3
+199,Fabio Carvalho,POR,2002,Brentford,25,3,1,3
+,,,,Fulham,4,1,0,1
+,,,,Liverpool,13,2,0,2
+200,Nathan Collins,IRL,2001,Brentford,105,4,6,4
+,,,,Burnley,19,2,0,2
+201,Marc Cucurella,ESP,1998,Brighton,35,1,1,1
+,,,,Chelsea,70,6,5,6
+202,Diogo Dalot,POR,1999,Manchester Utd,96,4,8,4
+203,Ben Davies,WAL,1993,Swansea City,71,3,3,3
+,,,,Tottenham,132,8,12,8
+204,Liam Delap,ENG,2003,Chelsea,28,1,0,1
+,,,,Ipswich Town,37,12,2,10
+205,Justin Devenny,NIR,2003,Crystal Palace,44,2,1,1
+206,Issa Diop,MAR,1997,Fulham,38,2,0,2
+,,,,West Ham,83,6,1,6
+207,Nicolás Domínguez,ARG,1998,Nottingham,53,3,3,3
+208,Max Dowman,ENG,2009,Arsenal,6,1,0,1
+209,Lewis Dunk,ENG,1991,Brighton,274,17,6,17
+210,Tom Edozie,ENG,2006,Wolves,3,1,0,1
+211,Marcus Edwards,CYP,1998,Burnley,23,1,3,1
+212,Conor Gallagher,ENG,2000,Chelsea,72,8,8,8
+,,,,Crystal Palace,34,8,3,8
+,,,,Tottenham,16,1,1,1
+,,,,West Brom,30,2,2,2
+213,Alejandro Garnacho,ARG,2004,Chelsea,24,1,4,1
+,,,,Manchester Utd,91,16,8,16
+214,João Gomes,BRA,2001,Wolves,116,7,3,7
+215,Nicolás González,ESP,2002,Manchester City,36,2,0,2
+216,Pascal Groß,GER,1991,Brighton,247,31,48,25
+217,Brajan Gruda,GER,2004,Brighton,39,2,5,2
+218,Evann Guessand,CIV,2001,Crystal Palace,8,1,1,1
+219,Lewis Hall,ENG,2004,Newcastle,48,2,1,2
+220,Jordan Henderson,ENG,1990,Brentford,32,1,3,1
+,,,,Liverpool,325,29,43,28
+,,,,Sunderland,70,4,9,4
+221,Piero Hincapié,ECU,2002,Arsenal,25,1,2,1
+222,Omari Hutchinson,ENG,2003,Ipswich Town,31,3,2,3
+,,,,Nottingham,31,1,5,1
+223,Vitaly Janelt,GER,1998,Brentford,161,10,11,10
+224,Álex Jiménez,ESP,2005,Bournemouth,31,1,0,1
+225,Curtis Jones,ENG,2001,Liverpool,153,11,10,11
+226,Ferdi Kadioglu,TUR,1999,Brighton,43,2,0,2
+227,Boubacar Kamara,FRA,1999,Aston Villa,44,2,3,2
+228,Michael Kayode,ITA,2004,Brentford,37,1,1,1
+229,Kevin,BRA,2003,Fulham,26,1,1,1
+230,Joshua King,ENG,2007,Fulham,32,1,2,1
+,,NOR,1992,Bournemouth,161,48,14,36
+,,,,Watford,32,5,3,4
+231,Randal Kolo Muani,FRA,1998,Tottenham,30,1,1,1
+232,Ibrahima Konaté,FRA,1999,Liverpool,67,2,2,2
+233,Maxence Lacroix,FRA,2000,Crystal Palace,70,2,3,2
+234,Josh Laurent,ENG,1995,Burnley,33,1,0,1
+235,Matthijs de Ligt,NED,1999,Manchester Utd,42,3,0,3
+236,Lorenzo Lucca,ITA,2000,Nottingham,4,1,0,1
+237,Douglas Luiz,BRA,1998,Aston Villa,155,21,16,17
+238,Saša Lukić,SRB,1996,Fulham,50,2,2,2
+239,Soungoutou Magassa,FRA,2003,West Ham,22,1,0,1
+240,Harry Maguire,ENG,1993,Hull City,29,2,1,2
+,,,,Leicester City,69,5,4,5
+,,,,Manchester Utd,174,8,6,8
+241,Kobbie Mainoo,ENG,2005,Manchester Utd,52,4,3,4
+242,Gabriel Martinelli,BRA,2001,Arsenal,191,41,24,40
+243,Hannibal Mejbri,TUN,2003,Burnley,27,1,4,1
+,,,,Manchester Utd,5,1,0,1
+244,Lewis Miley,ENG,2006,Newcastle,54,3,7,3
+245,James Milner,ENG,1986,Aston Villa,100,12,28,9
+,,,,Brighton,20,1,1,0
+,,,,Leeds United,48,5,0,5
+,,,,Liverpool,117,19,20,6
+,,,,Manchester City,115,13,19,12
+,,,,Newcastle,89,6,8,6
+246,Tyrick Mitchell,ENG,1999,Crystal Palace,94,4,6,4
+247,Morato,BRA,2001,Nottingham,21,1,0,1
+248,Marshall Munetsi,ZIM,1996,Wolves,27,3,2,3
+249,Rodrigo Muniz,BRA,2001,Fulham,78,18,3,18
+250,Murillo,BRA,2002,Nottingham,61,3,0,3
+251,Dan Ndoye,SUI,2000,Nottingham,24,1,1,1
+252,Matheus Nunes,POR,1998,Manchester City,60,2,11,2
+,,,,Wolves,34,1,1,1
+253,Jake O'Brien,IRL,2001,Everton,57,3,1,3
+254,Matt O'Riley,DEN,2000,Brighton,27,3,2,1
+255,Pedro Porro,ESP,1999,Tottenham,117,9,18,9
+256,Harrison Reed,ENG,1995,Fulham,44,4,4,4
+257,Chris Richards,USA,2000,Crystal Palace,83,3,1,3
+258,Chris Rigg,ENG,2007,Sunderland,18,1,1,1
+259,Andy Robertson,SCO,1994,Hull City,33,1,2,1
+,,,,Liverpool,172,11,36,11
+260,Antonee Robinson,USA,1997,Fulham,22,1,0,0
+261,Rodri,ESP,1996,Manchester City,193,23,21,22
+262,Merlin Röhl,GER,2002,Everton,16,1,0,1
+263,William Saliba,FRA,2001,Arsenal,131,7,2,7
+264,Andrey Santos,BRA,2004,Chelsea,27,1,0,1
+265,Sávio,BRA,2004,Manchester City,53,2,9,2
+266,Luke Shaw,ENG,1995,Manchester Utd,130,4,12,4
+267,Oliver Sonne,PER,2000,Burnley,7,1,0,1
+268,Kenny Tete,NED,1995,Fulham,67,3,5,3
+269,Bertrand Traoré,BFA,1995,Aston Villa,44,9,6,9
+,,,,Chelsea,10,2,1,2
+,,,,Sunderland,12,1,0,1
+270,Adrien Truffert,FRA,2001,Bournemouth,38,1,5,1
+271,Axel Tuanzebe,COD,1997,Burnley,14,1,0,1
+272,Stefanos Tzimas,GRE,2006,Brighton,9,1,1,1
+273,Enes Ünal,TUR,1997,Bournemouth,56,5,3,5
+274,Joël Veltman,NED,1992,Brighton,144,5,4,5
+275,Kyle Walker-Peters,ENG,1997,Southampton,63,2,2,2
+,,,,West Ham,23,1,0,1
+276,Adam Wharton,ENG,2004,Crystal Palace,34,1,5,1
+277,Yoane Wissa,COD,1996,Brentford,137,45,11,45
+,,,,Newcastle,19,1,1,1
+278,Granit Xhaka,SUI,1992,Arsenal,225,17,24,17
+,,,,Sunderland,34,1,6,1
+279,Yehor Yarmoliuk,UKR,2004,Brentford,37,1,2,1
+280,Martin Ødegaard,NOR,1998,Arsenal,176,35,37,32
+281,Luis Díaz,COL,1997,Liverpool,103,29,15,29
+282,Nicolas Jackson,SEN,2001,Chelsea,65,24,10,24
+283,James Maddison,ENG,1996,Leicester City,163,43,32,41
+,,,,Tottenham,59,13,16,13
+284,Jamie Vardy,ENG,1987,Leicester City,342,145,47,118
+285,Jáder Durán,COL,2003,Aston Villa,43,12,0,12
+286,Son Heung-min,KOR,1992,Tottenham,333,127,71,123
+287,Dejan Kulusevski,SWE,2000,Tottenham,116,22,22,22
+288,Anthony Elanga,SWE,2002,Manchester Utd,23,3,2,3
+,,,,Nottingham,74,11,20,11
+289,Diogo Jota,POR,1996,Liverpool,123,47,14,47
+,,,,Wolves,67,16,6,16
+290,Mateo Kovačić,CRO,1994,Chelsea,83,4,10,4
+,,,,Manchester City,61,7,2,7
+291,Jordan Ayew,GHA,1991,Aston Villa,30,7,0,6
+,,,,Crystal Palace,194,22,20,22
+,,,,Leicester City,30,5,0,4
+,,,,Swansea City,50,8,4,7
+292,Facundo Buonanotte,ARG,2004,Brighton,40,4,2,4
+,,,,Leicester City,31,5,2,5
+293,Nikola Milenković,SRB,1997,Nottingham,37,5,2,5
+294,Darwin Núñez,URU,1999,Liverpool,95,25,13,25
+295,Christian Nørgaard,DEN,1994,Brentford,122,11,12,11
+296,Rayan Aït-Nouri,ALG,2001,Wolves,135,9,11,9
+297,Kevin De Bruyne,BEL,1991,Manchester City,285,72,117,68
+298,Rasmus Højlund,DEN,2003,Manchester Utd,62,14,2,14
+299,Stephy Mavididi,ENG,1998,Leicester City,30,4,1,4
+300,Dwight McNeil,ENG,1999,Burnley,95,7,16,7
+,,,,Everton,92,14,15,14
+301,Ethan Nwaneri,ENG,2007,Arsenal,26,4,2,4
+302,Paul Onuachu,NGA,1994,Southampton,25,4,1,4
+303,Thomas Partey,GHA,1993,Arsenal,92,9,3,9
+304,Marcus Rashford,ENG,1997,Aston Villa,10,2,2,1
+,,,,Manchester Utd,287,87,40,79
+305,Fabian Schär,SUI,1991,Newcastle,195,18,7,17
+306,Sammie Szmodics,IRL,1995,Ipswich Town,20,4,0,4
+307,Sandro Tonali,ITA,2000,Newcastle,44,5,2,5
+308,Trent Alexander-Arnold,ENG,1998,Liverpool,252,18,64,18
+309,Joe Aribo,NGA,1996,Southampton,53,5,0,5
+310,Marco Asensio,ESP,1996,Aston Villa,13,3,1,3
+311,Carlos Baleba,CMR,2004,Brighton,34,3,1,3
+312,Abdoulaye Doucouré,MLI,1993,Everton,149,19,12,19
+,,,,Watford,129,17,11,17
+313,Niclas Füllkrug,GER,1993,West Ham,18,3,2,3
+314,George Hirst,SCO,1999,Ipswich Town,26,3,1,3
+315,Dean Huijsen,ESP,2005,Bournemouth,32,3,2,3
+316,James Mcatee,ENG,2002,Manchester City,15,3,0,3
+,,,,Sheffield United,30,3,3,2
+317,Christopher Nkunku,FRA,1997,Chelsea,38,6,2,6
+318,Jadon Sancho,ENG,2000,Chelsea,31,3,4,3
+,,,,Manchester Utd,55,9,6,9
+319,Pablo Sarabia,ESP,1992,Wolves,66,8,9,6
+320,Jota Silva,POR,1999,Nottingham,31,3,1,3
+321,Youri Tielemans,BEL,1997,Aston Villa,68,5,13,5
+,,,,Leicester City,151,21,20,16
+322,Ola Aina,NGA,1996,Fulham,31,2,1,2
+,,,,Nottingham,57,3,2,3
+323,Carlos Alcaraz,ARG,2002,Everton,15,2,3,2
+,,,,Southampton,18,4,2,4
+324,Cameron Archer,ENG,2001,Sheffield United,29,4,1,4
+,,,,Southampton,35,2,0,2
+325,Jan Bednarek,POL,1996,Southampton,136,9,2,9
+326,Yves Bissouma,MLI,1996,Brighton,84,3,2,3
+,,,,Tottenham,28,2,0,2
+327,Nathan Broadhead,WAL,1998,Ipswich Town,18,2,0,2
+328,Levi Colwill,ENG,2003,Chelsea,58,3,2,3
+329,Tyler Dibling,ENG,2006,Southampton,33,2,0,2
+330,Matt Doherty,IRL,1992,Tottenham,27,3,4,3
+,,,,Wolves,134,11,9,11
+331,Julio Enciso,PAR,2004,Brighton,20,4,2,4
+,,,,Ipswich Town,13,2,3,2
+332,Gonçalo Guedes,POR,1996,Wolves,42,3,5,3
+333,Bilal El Khannouss,MAR,2004,Leicester City,32,2,3,2
+334,Ezri Konsa,ENG,1997,Aston Villa,159,8,2,8
+335,Tariq Lamptey,GHA,2000,Brighton,26,3,3,3
+336,Lisandro Martínez,ARG,1998,Manchester Utd,47,3,1,3
+337,Emerson Palmieri,ITA,1994,West Ham,89,4,3,4
+338,Andreas Pereira,BRA,1996,Fulham,103,9,17,8
+,,,,Manchester Utd,40,2,4,2
+339,Jaden Philogene Bidace,ENG,2002,Ipswich Town,10,2,0,2
+340,Ethan Pinnock,JAM,1993,Brentford,113,8,1,8
+341,John Stones,ENG,1994,Everton,23,1,0,1
+,,,,Manchester City,86,10,2,10
+342,Adama Traoré,ESP,1996,Fulham,53,4,10,4
+,,,,Wolves,157,10,13,10
+343,Aaron Wan-Bissaka,COD,1997,Manchester Utd,34,2,4,2
+,,,,West Ham,36,2,5,2
+344,Ryan Yates,ENG,1997,Nottingham,70,3,2,3
+345,Tosin Adarabioyo,ENG,1997,Chelsea,22,1,1,1
+,,,,Fulham,45,3,0,3
+346,Emmanuel Agbadou,CIV,1997,Wolves,16,1,0,1
+347,Michail Antonio,JAM,1990,West Ham,268,68,33,67
+348,Leon Bailey,JAM,1997,Aston Villa,110,16,17,16
+349,Jens Cajuste,SWE,1999,Ipswich Town,30,1,1,1
+350,Conor Chaplin,ENG,1997,Ipswich Town,22,1,1,1
+351,Ben Chilwell,ENG,1996,Chelsea,57,8,8,8
+,,,,Crystal Palace,8,1,0,1
+,,,,Leicester City,39,4,3,4
+352,Conor Coady,ENG,1993,Everton,24,1,1,1
+,,,,Leicester City,22,1,0,1
+,,,,Wolves,75,5,0,5
+353,Lewis Cook,ENG,1997,Bournemouth,36,1,3,1
+354,Patson Daka,ZAM,1998,Leicester City,76,10,7,10
+355,Leif Davis,ENG,1999,Ipswich Town,33,1,2,1
+356,Bobby De Cordova-Reid,JAM,1993,Cardiff City,27,5,2,4
+,,,,Fulham,102,15,5,15
+,,,,Leicester City,23,1,2,1
+357,Axel Disasi,FRA,1998,Chelsea,37,3,0,3
+358,Flynn Downes,ENG,1999,Southampton,27,1,0,1
+359,Harvey Elliott,ENG,2003,Liverpool,84,5,10,5
+360,Christian Eriksen,DEN,1992,Brentford,11,1,4,1
+,,,,Manchester Utd,73,3,12,2
+,,,,Tottenham,226,51,62,51
+361,Romain Esse,ENG,2005,Crystal Palace,7,1,1,1
+362,Pervis Estupiñán,ECU,1998,Brighton,84,4,9,4
+363,Wout Faes,BEL,1998,Leicester City,65,2,2,2
+364,João Félix,POR,1999,Chelsea,28,5,1,5
+365,Evan Ferguson,IRL,2004,Brighton,59,13,2,13
+366,Matheus França,BRA,2004,Crystal Palace,4,1,0,1
+367,Tyrique George,ENG,2006,Chelsea,8,1,1,1
+368,Jacob Greaves,ENG,2000,Ipswich Town,25,1,0,1
+369,İlkay Gündoğan,GER,1990,Manchester City,221,45,22,42
+370,Jack Harrison,ENG,1996,Everton,63,4,3,4
+,,,,Leeds United,107,21,16,21
+371,Taylor Harwood-Bellis,ENG,2002,Southampton,34,1,0,1
+372,Danny Ings,ENG,1992,Aston Villa,48,13,6,10
+,,,,Burnley,35,11,4,10
+,,,,Liverpool,14,3,0,3
+,,,,Southampton,91,41,9,35
+,,,,West Ham,52,4,4,4
+373,Daniel Jebbison,CAN,2003,Bournemouth,16,1,0,1
+,,,,Sheffield United,4,1,0,1
+374,Ben Johnson,ENG,2000,Ipswich Town,23,1,2,1
+,,,,West Ham,34,2,0,2
+375,Jakub Kiwior,POL,2000,Arsenal,44,3,3,3
+376,Mario Lemina,GAB,1993,Fulham,28,1,0,1
+,,,,Southampton,46,2,2,2
+,,,,Wolves,52,5,4,5
+377,Rico Lewis,ENG,2004,Manchester City,44,3,2,3
+378,Myles Lewis-Skelly,ENG,2006,Arsenal,23,1,0,1
+379,Ian Maatsen,NED,2002,Aston Villa,29,1,2,1
+380,Orel Mangala,BEL,1998,Everton,19,1,0,1
+,,,,Nottingham,47,2,1,2
+381,Kasey McAteer,IRL,2001,Leicester City,18,1,1,1
+382,Sam Morsy,EGY,1991,Ipswich Town,33,1,1,1
+383,Vitaliy Mykolenko,UKR,1999,Everton,76,4,2,4
+384,Reiss Nelson,ENG,1999,Arsenal,28,4,2,4
+,,,,Fulham,11,1,1,1
+385,Wilson Odobert,FRA,2004,Burnley,29,3,2,3
+,,,,Tottenham,16,1,0,1
+386,Caleb Okoli,ITA,2001,Leicester City,19,1,0,1
+387,Luis Sinisterra,COL,1999,Bournemouth,32,3,3,3
+,,,,Leeds United,19,5,0,5
+388,William Smallbone,IRL,2000,Southampton,18,1,0,1
+389,Carlos Soler,ESP,1997,West Ham,31,1,1,1
+390,Ramón Sosa,PAR,1999,Nottingham,19,1,0,1
+391,Djed Spence,ENG,2000,Tottenham,25,1,2,1
+392,Jack Stephens,ENG,1994,Southampton,93,5,3,5
+393,Ross Stewart,SCO,1996,Southampton,12,1,0,1
+394,Yukinari Sugawara,JPN,2000,Southampton,30,1,1,1
+395,Kamaldeen Sulemana,GHA,2002,Southampton,44,3,2,3
+396,Jack Taylor,IRL,1998,Ipswich Town,32,1,0,1
+397,Kieran Tierney,SCO,1997,Arsenal,77,4,7,4
+398,Manuel Ugarte,URU,2001,Manchester Utd,29,1,2,1
+399,James Ward-Prowse,ENG,1994,Southampton,294,49,36,36
+,,,,West Ham,52,8,8,6
+400,Ashley Young,ENG,1985,Aston Villa,186,31,40,26
+,,,,Everton,32,1,3,1
+,,,,Manchester Utd,149,15,21,15
+,,,,Watford,20,3,4,
+401,Julián Álvarez,ARG,2000,Manchester City,67,20,8,17
+402,Carlton Morris,ENG,1995,Luton Town,38,11,4,6
+403,Elijah Adebayo,ENG,1998,Luton Town,27,10,0,10
+404,Michael Olise,FRA,2001,Crystal Palace,82,14,22,13
+405,Raheem Sterling,ENG,1994,Chelsea,59,14,7,14
+,,,,Liverpool,92,18,14,18
+,,,,Manchester City,225,91,43,88
+406,Odsonne Édouard,FRA,1998,Crystal Palace,93,18,5,17
+407,Scott McTominay,SCO,1996,Manchester Utd,161,19,4,19
+408,Ben Brereton Díaz,CHI,1999,Sheffield United,14,6,1,5
+409,Jacob Bruun Larsen,DEN,1998,Burnley,32,6,0,5
+410,Moussa Diaby,FRA,1999,Aston Villa,38,6,8,6
+411,Neal Maupay,FRA,1996,Brentford,29,6,3,6
+,,,,Brighton,102,26,7,21
+,,,,Everton,27,1,0,1
+412,Oliver McBurnie,SCO,1996,Sheffield United,80,13,3,11
+413,Zeki Amdouni,SUI,2000,Burnley,34,5,1,4
+414,Mykhailo Mudryk,UKR,2001,Chelsea,31,5,2,5
+415,Josh Brownhill,ENG,1995,Burnley,68,6,5,6
+416,Tahith Chong,CUW,1999,Luton Town,33,4,0,4
+417,David Datro Fofana,CIV,2002,Burnley,15,4,1,4
+418,Gustavo Hamer,NED,1997,Sheffield United,36,4,6,4
+419,Chiedozie Ogbene,IRL,1997,Luton Town,30,4,1,4
+420,Marcos Senesi,ARG,1997,Bournemouth,62,6,5,6
+421,Ivan Toney,ENG,1996,Brentford,83,36,11,25
+422,Ben White,ENG,1997,Arsenal,75,6,9,6
+423,Willian,BRA,1988,Arsenal,25,1,5,1
+,,,,Chelsea,234,37,33,32
+,,,,Fulham,58,9,7,7
+424,Miguel Almirón,PAR,1994,Newcastle,167,23,6,23
+425,Solly March,ENG,1994,Brighton,132,13,15,13
+426,Dara O'Shea,IRL,1999,Burnley,33,3,4,3
+427,Thiago Silva,BRA,1984,Chelsea,86,8,1,8
+428,Kurt Zouma,FRA,1994,Chelsea,47,6,1,6
+,,,,Everton,32,2,2,2
+,,,,Stoke City,34,1,0,1
+,,,,West Ham,82,6,0,6
+429,Anel Ahmedhodžić,BIH,1999,Sheffield United,31,2,0,2
+430,Kristoffer Ajer,NOR,1998,Brentford,52,3,4,3
+431,Manuel Akanji,SUI,1995,Manchester City,30,2,0,2
+432,Nathan Aké,NED,1995,Bournemouth,115,11,5,11
+,,,,Manchester City,79,6,2,6
+,,,,Watford,24,1,0,1
+433,Joachim Andersen,DEN,1996,Crystal Palace,70,3,3,3
+,,,,Fulham,31,1,1,1
+434,Luke Berry,ENG,1992,Luton Town,17,2,1,2
+435,Philip Billing,DEN,1996,Bournemouth,99,10,4,10
+,,,,Huddersfield,27,2,0,2
+436,Willy Boly,CIV,1991,Nottingham,20,2,1,2
+,,,,Wolves,57,5,1,5
+437,Jacob Brown,SCO,1998,Luton Town,19,2,0,2
+438,Alfie Doughty,ENG,1999,Luton Town,37,2,8,2
+439,Ansu Fati,ESP,2002,Brighton,19,2,0,2
+440,Saša Kalajdžić,AUT,1997,Wolves,11,2,0,2
+441,Max Kilman,ENG,1997,Wolves,68,3,0,3
+442,Giovani Lo Celso,ARG,1996,Tottenham,40,3,3,3
+443,Ben Mee,ENG,1989,Brentford,53,5,2,5
+,,,,Burnley,150,9,2,9
+444,Álex Moreno,ESP,1993,Aston Villa,21,2,0,2
+445,Gabriel Osho,NGA,1998,Luton Town,21,2,0,2
+446,Jarell Quansah,ENG,2003,Liverpool,17,2,0,2
+447,Jay Rodriguez,ENG,1989,Burnley,117,13,6,11
+,,,,Southampton,92,26,10,26
+,,,,West Brom,37,7,1,6
+448,Danilo Santos,BRA,2001,Nottingham,42,5,4,5
+449,Jeffrey Schlupp,GHA,1992,Crystal Palace,169,18,9,18
+,,,,Leicester City,56,4,4,4
+450,Takehiro Tomiyasu,JPN,1998,Arsenal,22,2,1,2
+451,Pau Torres,ESP,1997,Aston Villa,29,2,0,2
+452,Destiny Udogie,ITA,2002,Tottenham,28,2,3,2
+453,Carlos Vinícius,BRA,1995,Fulham,41,7,2,7
+,,,,Tottenham,9,1,0,1
+454,Timo Werner,GER,1996,Chelsea,56,10,9,10
+,,,,Tottenham,13,2,3,2
+455,Nicolò Zaniolo,ITA,1999,Aston Villa,25,2,0,2
+456,Nayef Aguerd,MAR,1996,West Ham,39,3,0,3
+457,Edson Álvarez,MEX,1997,West Ham,31,1,1,1
+458,Antony,BRA,2000,Manchester Utd,54,5,3,5
+459,Lorenz Assignon,TOG,2000,Burnley,15,1,2,1
+460,Shandon Baptiste,GRN,1998,Brentford,32,2,1,2
+461,Jóhann Berg Guðmundsson,ISL,1990,Burnley,144,10,20,10
+462,Sander Berge,NOR,1998,Burnley,37,1,2,1
+,,,,Sheffield United,29,2,2,1
+463,Oscar Bobb,NOR,2003,Manchester City,14,1,1,1
+464,Conor Bradley,NIR,2003,Liverpool,11,1,3,1
+465,Timothy Castagne,BEL,1995,Fulham,34,1,3,1
+,,,,Leicester City,91,5,6,5
+466,Carney Chukwuemeka,AUT,2003,Chelsea,9,1,1,1
+467,Jordan Clark,ENG,1993,Luton Town,23,1,1,1
+468,Maxwel Cornet,CIV,1996,Burnley,26,9,1,9
+,,,,West Ham,7,1,0,1
+469,Ameen Al-Dakhil,BEL,2002,Burnley,13,1,0,1
+470,Arnaut Danjuma,NED,1997,Everton,14,1,0,1
+,,,,Tottenham,9,1,0,1
+471,Craig Dawson,ENG,1990,Watford,29,2,0,2
+,,,,West Brom,132,12,0,12
+,,,,West Ham,56,5,2,5
+,,,,Wolves,42,2,1,2
+472,Leander Dendoncker,BEL,1995,Aston Villa,8,1,0,1
+,,,,Wolves,120,9,2,9
+473,Lucas Digne,FRA,1993,Aston Villa,61,2,3,2
+,,,,Everton,35,4,4,4
+474,Lewis Dobbin,ENG,2003,Everton,12,1,0,1
+475,George Earthy,ENG,2004,West Ham,3,1,0,1
+476,Emerson,BRA,1972,Middlesbrough,32,4,7,3
+,,,1999,Tottenham,79,4,2,4
+477,Wataru Endo,JPN,1993,Liverpool,29,1,0,1
+478,Saman Ghoddos,IRN,1993,Brentford,36,2,1,2
+479,Alfie Gilchrist,ENG,2003,Chelsea,11,1,0,1
+480,André Gomes,POR,1993,Everton,39,2,1,2
+481,Toti Gomes,POR,1999,Wolves,52,2,3,2
+482,Mads Juel Andersen,DEN,1997,Luton Town,8,1,0,1
+483,Mathias Jørgensen,DEN,1990,Brentford,22,2,0,2
+,,,,Huddersfield,24,3,1,3
+484,Luca Koleosho,ITA,2004,Burnley,15,1,1,1
+485,Jamaal Lascelles,ENG,1993,Newcastle,136,10,0,10
+486,Jefferson Lerma,COL,1994,Bournemouth,100,8,2,8
+,,,,Crystal Palace,28,1,1,1
+487,Victor Lindelöf,SWE,1994,Manchester Utd,113,4,3,4
+488,Tino Livramento,ENG,2002,Newcastle,26,1,0,1
+,,,,Southampton,28,1,1,1
+489,Tom Lockyer,WAL,1994,Luton Town,14,1,1,1
+490,Anthony Martial,FRA,1995,Manchester Utd,209,63,27,60
+491,Teden Mengi,ENG,2002,Luton Town,30,1,0,1
+492,Kieffer Moore,WAL,1992,Bournemouth,35,5,0,5
+493,Moussa Niakhaté,SEN,1996,Nottingham,21,1,0,1
+494,Oliver Norwood,NIR,1991,Sheffield United,65,2,1,0
+495,Frank Onyeka,NGA,1998,Brentford,26,1,2,1
+496,Tim Ream,USA,1987,Fulham,51,2,0,2
+497,Matt Ritchie,SCO,1989,Bournemouth,37,4,6,4
+,,,,Newcastle,102,8,14,7
+498,Jack Robinson,ENG,1993,Sheffield United,34,1,1,1
+499,Mads Roerslev,DEN,1999,Brentford,55,2,3,2
+500,Albert Sambi Lokonga,BEL,1999,Luton Town,17,1,3,1
+501,Vinicius Souza,BRA,1999,Sheffield United,36,1,0,1
+502,Charlie Taylor,ENG,1993,Burnley,28,1,1,1
+503,Harry Toffolo,ENG,1995,Nottingham,23,1,3,1
+504,Andros Townsend,ENG,1991,Crystal Palace,168,13,21,13
+,,,,Everton,21,3,2,2
+,,,,Luton Town,27,1,3,1
+,,,,Newcastle,13,4,2,4
+,,,,QPR,12,2,1,2
+,,,,Tottenham,42,3,2,2
+505,Kieran Trippier,ENG,1990,Newcastle,72,4,17,4
+,,,,Tottenham,33,2,4,2
+506,Raphaël Varane,FRA,1993,Manchester Utd,44,2,1,2
+507,Alejo Véliz,ARG,2003,Tottenham,8,1,0,1
+508,Fabio Vieira,POR,2000,Arsenal,33,2,4,1
+509,Joe Willock,ENG,1999,Arsenal,29,1,1,1
+,,,,Newcastle,87,14,6,14
+510,Cauley Woodrow,ENG,1994,Fulham,6,1,0,1
+,,,,Luton Town,24,1,1,1
+511,Illia Zabarnyi,UKR,2002,Bournemouth,37,1,0,1
+512,Oleksandr Zinchenko,UKR,1996,Arsenal,54,2,4,2
+513,Harry Kane,ENG,1993,Tottenham,316,213,44,180
+514,Aleksandar Mitrović,SRB,1994,Fulham,88,28,7,22
+,,,,Newcastle,40,10,4,8
+515,Rodrigo,ESP,1991,Bolton,17,1,1,1
+,,,,Leeds United,88,26,4,24
+516,Roberto Firmino,BRA,1991,Liverpool,256,82,50,80
+517,Wilfried Zaha,CIV,1992,Crystal Palace,291,68,27,61
+518,Saïd Benrahma,ALG,1995,West Ham,97,15,15,11
+519,Rúben Neves,POR,1997,Wolves,177,21,9,13
+520,Daniel Podence,POR,1995,Wolves,91,12,5,12
+521,Ché Adams,SCO,1996,Southampton,124,25,13,25
+522,Kelechi Iheanacho,NGA,1996,Leicester City,150,30,21,29
+,,,,Manchester City,46,12,4,12
+523,Riyad Mahrez,ALG,1991,Leicester City,139,39,28,32
+,,,,Manchester City,145,43,34,37
+524,Deniz Undav,GER,1996,Brighton,22,5,0,5
+525,Patrick Bamford,ENG,1993,Leeds United,75,23,11,21
+,,,,Middlesbrough,8,1,0,1
+526,Josh Dasilva,ENG,1998,Brentford,36,4,2,4
+527,Demarai Gray,JAM,1996,Everton,67,9,5,7
+,,,,Leicester City,120,10,8,10
+528,Pierre Højbjerg,DEN,1995,Southampton,31,4,3,4
+,,,,Tottenham,109,8,11,8
+529,Manor Solomon,ISR,1999,Fulham,19,4,0,4
+530,Pablo Fornals,ESP,1996,West Ham,137,16,13,16
+531,Rasmus Kristensen,DEN,1997,Leeds United,26,3,1,3
+532,Gianluca Scamacca,ITA,1999,West Ham,16,3,0,3
+533,Stuart Armstrong,SCO,1992,Southampton,149,16,11,16
+534,Luke Ayling,ENG,1991,Leeds United,55,4,3,4
+535,João Cancelo,POR,1994,Manchester City,81,5,11,5
+536,Emmanuel Dennis,NGA,1997,Nottingham,19,2,2,2
+,,,,Watford,33,10,6,10
+537,Eric Dier,ENG,1994,Tottenham,154,12,6,12
+538,Fred,BRA,1993,Manchester Utd,110,8,7,8
+539,Wilfried Gnonto,ITA,2003,Leeds United,24,2,4,2
+540,Daniel James,WAL,1997,Fulham,20,2,1,2
+,,,,Leeds United,32,4,4,4
+,,,,Manchester Utd,48,6,7,6
+541,Jorginho,ITA,1991,Chelsea,143,21,5,2
+542,Kalidou Koulibaly,SEN,1991,Chelsea,23,2,1,2
+543,Adam Lallana,ENG,1988,Brighton,46,3,2,3
+,,,,Liverpool,103,18,16,18
+,,,,Southampton,68,12,11,12
+544,Yerry Mina,COL,1994,Everton,73,7,1,7
+545,Romain Perraud,FRA,1997,Southampton,29,2,2,2
+546,Pascal Struijk,NED,1999,Leeds United,85,4,1,4
+547,Matías Viña,URU,1997,Bournemouth,12,2,0,2
+548,Theo Walcott,ENG,1989,Arsenal,248,65,40,65
+,,,,Everton,76,10,8,10
+,,,,Southampton,41,5,5,5
+549,Marc Albrighton,ENG,1989,Aston Villa,55,7,6,7
+,,,,Leicester City,204,13,31,13
+550,Pierre-Emerick Aubameyang,GAB,1989,Arsenal,128,68,16,59
+,,,,Chelsea,15,1,0,1
+551,Serge Aurier,CIV,1992,Nottingham,24,1,0,1
+,,,,Tottenham,69,5,10,5
+552,Benoît Badiashile,FRA,2001,Chelsea,11,1,0,1
+553,Stefan Bajcetic,ESP,2004,Liverpool,11,1,0,1
+554,Duje Ćaleta-Car,CRO,1996,Southampton,13,1,0,1
+555,Jonny Castro,ESP,1994,Wolves,99,6,3,6
+556,Séamus Coleman,IRL,1988,Everton,241,22,13,22
+557,Liam Cooper,SCO,1991,Leeds United,43,2,0,2
+558,Diego Costa,ESP,1988,Chelsea,89,52,16,51
+,,,,Wolves,23,1,0,1
+559,Philippe Coutinho,BRA,1992,Aston Villa,39,6,3,6
+,,,,Liverpool,152,41,36,41
+560,Mohamed Elyounoussi,NOR,1994,Southampton,63,5,3,5
+561,Junior Firpo,DOM,1996,Leeds United,19,1,1,1
+562,Wesley Fofana,FRA,2000,Chelsea,15,1,0,1
+563,Sam Greenwood,ENG,2002,Leeds United,18,1,2,1
+564,Rob Holding,ENG,1995,Arsenal,29,2,0,2
+565,Will Hughes,ENG,1995,Crystal Palace,27,1,1,1
+,,,,Watford,77,5,8,5
+566,Pontus Jansson,SWE,1991,Brentford,49,4,1,4
+567,Cheikhou Kouyaté,SEN,1989,Crystal Palace,71,2,1,2
+,,,,Nottingham,21,1,0,1
+,,,,West Ham,129,12,7,12
+568,Manuel Lanzini,ARG,1993,West Ham,155,27,15,22
+569,Roméo Lavia,BEL,2004,Southampton,29,1,0,1
+570,Lyanco,BRA,1997,Southampton,21,1,1,1
+571,Sekou Mara,FRA,2002,Southampton,22,1,2,1
+572,Joël Matip,CMR,1991,Liverpool,140,9,5,9
+573,Nampalys Mendy,SEN,1992,Leicester City,19,1,0,1
+574,Tyrone Mings,ENG,1993,Aston Villa,140,6,9,6
+575,Lucas Moura,BRA,1992,Tottenham,146,20,14,20
+576,Lewis O'Brien,ENG,1998,Nottingham,13,1,0,1
+577,Alex Oxlade-Chamberlain,ENG,1993,Arsenal,129,9,14,9
+,,,,Liverpool,101,11,10,11
+578,Ricardo Pereira,POR,1993,Leicester City,87,7,12,7
+579,Ivan Perišić,CRO,1989,Tottenham,34,1,8,1
+580,Dennis Praet,BEL,1994,Leicester City,64,3,3,3
+581,Christian Pulisic,USA,1998,Chelsea,98,20,9,20
+582,Marc Roca,ESP,1996,Leeds United,32,1,2,1
+583,Cristiano Ronaldo,POR,1985,Manchester Utd,236,103,37,89
+584,Allan Saint-Maximin,FRA,1997,Newcastle,111,12,18,12
+585,Ellis Simms,ENG,2001,Everton,11,1,0,1
+586,Oliver Skipp,ENG,2000,Tottenham,23,1,0,1
+587,Çağlar Söyüncü,TUR,1996,Leicester City,92,4,1,4
+588,Sam Surridge,ENG,1998,Nottingham,20,1,0,1
+589,Tetê,BRA,2000,Leicester City,13,1,0,1
+590,James Tomkins,ENG,1989,Crystal Palace,113,10,2,10
+,,,,West Ham,79,4,5,4
+591,Joel Ward,ENG,1989,Crystal Palace,102,5,1,5
+592,Joe Worrall,ENG,1997,Nottingham,30,1,0,1
+593,Sadio Mané,SEN,1992,Liverpool,196,90,29,90
+,,,,Southampton,67,21,9,21
+594,Teemu Pukki,FIN,1990,Norwich City,73,22,6,17
+595,Raphinha,BRA,1996,Leeds United,65,17,12,13
+596,Romelu Lukaku,BEL,1993,Chelsea,26,8,0,7
+,,,,Everton,141,68,23,64
+,,,,Manchester Utd,66,28,7,28
+,,,,West Brom,35,17,4,15
+597,Ademola Lookman,NGA,1997,Everton,8,1,0,1
+,,,,Fulham,34,4,4,4
+,,,,Leicester City,26,6,0,6
+598,Cucho,COL,1999,Watford,25,5,2,5
+599,Fabinho,BRA,1993,Liverpool,85,8,6,6
+600,Mason Greenwood,ENG,2001,Manchester Utd,80,22,4,22
+601,Marcos Alonso,ESP,1990,Bolton,5,1,0,1
+,,,,Chelsea,154,25,15,25
+602,Christian Benteke,BEL,1990,Aston Villa,89,42,8,36
+,,,,Crystal Palace,162,35,11,32
+,,,,Liverpool,29,9,3,8
+603,Alexandre Lacazette,FRA,1991,Arsenal,158,54,25,47
+604,Aymeric Laporte,ESP,1994,Manchester City,83,8,3,8
+605,Hakim Ziyech,MAR,1993,Chelsea,46,6,6,6
+606,Steven Bergwijn,NED,1997,Tottenham,60,7,5,7
+607,Sergi Canós,ESP,1997,Brentford,31,3,2,3
+608,Rico Henry,JAM,1997,Brentford,34,3,0,3
+609,Naby Keïta,GUI,1995,Liverpool,66,7,5,7
+610,Diego Llorente,ESP,1993,Leeds United,43,4,0,4
+611,Takumi Minamino,JPN,1995,Liverpool,20,4,0,4
+,,,,Southampton,10,2,0,2
+612,Divock Origi,BEL,1995,Liverpool,97,22,6,22
+613,Antonio Rüdiger,GER,1993,Chelsea,133,9,1,9
+614,Edinson Cavani,URU,1987,Manchester Utd,41,12,4,12
+615,Aaron Cresswell,ENG,1989,West Ham,173,10,14,10
+616,Fernandinho,BRA,1985,Manchester City,213,20,16,20
+617,Ryan Fraser,SCO,1994,Bournemouth,120,16,26,16
+,,,,Newcastle,27,2,3,2
+618,Joe Gelhardt,ENG,2002,Leeds United,20,2,2,2
+619,Mason Holgate,JAM,1996,Everton,53,3,1,3
+620,N'Golo Kanté,FRA,1991,Chelsea,153,11,10,11
+,,,,Leicester City,37,1,4,1
+621,Aaron Lennon,ENG,1987,Burnley,44,3,1,3
+,,,,Everton,39,7,0,7
+,,,,Tottenham,257,26,43,26
+622,Jesse Lingard,ENG,1992,Manchester Utd,148,20,9,19
+,,,,West Ham,16,9,4,8
+623,João Moutinho,POR,1986,Wolves,144,5,16,5
+624,Enock Mwepu,ZAM,1998,Brighton,18,2,4,2
+625,Ayoze Pérez,ESP,1993,Leicester City,72,12,8,11
+,,,,Newcastle,143,33,9,33
+626,Sergio Reguilón,ESP,1996,Tottenham,25,2,3,2
+627,Oriol Romeu,ESP,1991,Southampton,186,7,3,7
+628,Romain Saïss,MAR,1990,Wolves,110,9,1,9
+629,Davinson Sánchez,COL,1996,Tottenham,46,3,1,3
+630,Josh Sargent,USA,2000,Norwich City,26,2,1,2
+631,Jonjo Shelvey,ENG,1992,Liverpool,32,2,0,2
+,,,,Newcastle,126,11,10,11
+,,,,Swansea City,79,10,13,8
+632,Moussa Sissoko,FRA,1989,Newcastle,118,11,17,11
+,,,,Tottenham,62,3,2,3
+,,,,Watford,36,2,1,2
+633,Ferran Torres,ESP,2000,Manchester City,28,9,3,9
+634,Francisco Trincão,POR,1999,Wolves,28,2,1,2
+635,Matěj Vydra,CZE,1992,Burnley,82,8,7,8
+,,,,West Brom,23,3,3,3
+636,Adam Webster,ENG,1995,Brighton,82,6,1,6
+637,Wout Weghorst,NED,1992,Burnley,20,2,3,2
+638,Thiago Alcántara,ESP,1991,Liverpool,49,2,4,2
+639,Dele Alli,ENG,1996,Tottenham,166,51,33,48
+640,César Azpilicueta,ESP,1989,Chelsea,239,10,28,10
+641,Ashley Barnes,ENG,1989,Burnley,200,42,6,35
+642,Donny van de Beek,NED,1997,Everton,7,1,0,1
+,,,,Manchester Utd,27,2,1,2
+643,Calum Chambers,ENG,1995,Arsenal,38,3,1,3
+,,,,Aston Villa,11,1,0,1
+,,,,Fulham,31,2,0,2
+,,,,Middlesbrough,24,1,1,1
+644,Jack Cork,ENG,1989,Burnley,106,5,6,5
+,,,,Southampton,12,2,0,2
+,,,,Swansea City,50,2,2,2
+645,Stuart Dallas,NIR,1991,Leeds United,72,9,3,9
+646,Tom Davies,ENG,1998,Everton,93,6,4,6
+647,Kieran Dowell,ENG,1997,Norwich City,19,1,1,1
+648,Shane Duffy,IRL,1992,Brighton,72,7,1,7
+649,Jonny Evans,NIR,1988,Leicester City,108,5,4,5
+,,,,Manchester Utd,52,4,4,4
+,,,,West Brom,89,5,5,5
+650,Anwar El Ghazi,NED,1995,Aston Villa,71,15,5,9
+651,Dan Gosling,ENG,1990,Bournemouth,138,12,4,12
+,,,,Everton,22,4,0,4
+,,,,Newcastle,12,1,0,1
+,,,,Watford,4,1,0,1
+652,Grant Hanley,SCO,1991,Blackburn,30,2,0,2
+,,,,Norwich City,33,1,0,1
+653,Kortney Hause,ENG,1995,Aston Villa,32,3,0,3
+654,Isaac Hayden,JAM,1995,Newcastle,94,4,6,4
+655,Jeff Hendrick,IRL,1992,Burnley,122,9,5,9
+,,,,Newcastle,25,3,1,3
+656,Adam Idah,IRL,2001,Norwich City,17,1,1,1
+657,Hassane Kamara,CIV,1994,Watford,19,1,0,1
+658,Mateusz Klich,POL,1990,Leeds United,68,5,7,3
+659,Juraj Kucka,SVK,1987,Watford,26,1,1,1
+660,Pierre Lees-Melou,FRA,1993,Norwich City,33,1,0,1
+661,Shane Long,IRL,1987,Hull City,15,4,1,4
+,,,,Reading,50,5,2,5
+,,,,Southampton,187,28,15,28
+,,,,West Brom,81,19,6,18
+662,Matthew Lowton,ENG,1989,Aston Villa,37,2,3,2
+,,,,Burnley,59,2,3,2
+663,Javier Manquillo,ESP,1994,Newcastle,19,1,2,1
+,,,,Sunderland,20,1,0,1
+664,Arthur Masuaku,COD,1993,West Ham,13,1,1,1
+665,Kenny McLean,SCO,1992,Norwich City,68,2,1,2
+666,Tanguy Ndombele,FRA,1996,Tottenham,63,6,5,6
+667,Mark Noble,ENG,1987,West Ham,388,47,35,19
+668,Mathias Normann,NOR,1996,Norwich City,23,1,2,1
+669,Angelo Ogbonna,ITA,1988,West Ham,126,8,1,8
+670,Andrew Omobamidele,IRL,2002,Norwich City,5,1,0,1
+671,Nicolas Pépé,CIV,1995,Arsenal,80,16,9,14
+672,Paul Pogba,FRA,1993,Manchester Utd,154,29,38,22
+673,Milot Rashica,KVX,1996,Norwich City,31,1,2,1
+674,Nathan Redmond,ENG,1994,Norwich City,69,7,6,7
+,,,,Southampton,194,21,20,21
+675,Connor Roberts,WAL,1995,Burnley,21,1,1,1
+676,Tyler Roberts,WAL,1999,Leeds United,50,2,3,2
+677,Salomón Rondón,VEN,1989,Everton,20,1,1,1
+,,,,Newcastle,32,11,7,11
+,,,,West Brom,108,24,7,24
+678,Cédric Soares,POR,1991,Arsenal,26,2,1,2
+,,,,Southampton,18,1,2,1
+679,Matt Targett,ENG,1995,Aston Villa,45,2,3,2
+,,,,Southampton,16,1,3,1
+680,Nuno Tavares,POR,2000,Arsenal,22,1,1,1
+681,Nikola Vlašić,CRO,1997,West Ham,19,1,0,1
+682,Andriy Yarmolenko,UKR,1989,West Ham,51,8,1,8
+683,Gareth Bale,WAL,1989,Tottenham,150,53,22,53
+684,Matheus Pereira,BRA,1996,West Brom,33,11,6,7
+685,David McGoldrick,IRL,1987,Sheffield United,63,10,3,10
+686,James Rodríguez,COL,1991,Everton,23,6,4,6
+687,Gylfi Sigurðsson,ISL,1989,Everton,136,25,17,19
+,,,,Swansea City,124,34,29,28
+,,,,Tottenham,58,8,4,8
+688,Callum Robinson,IRL,1995,Sheffield United,16,1,1,1
+,,,,West Brom,28,5,0,5
+689,Sergio Agüero,ARG,1988,Manchester City,275,184,48,157
+690,Olivier Giroud,FRA,1986,Arsenal,180,73,24,71
+,,,,Chelsea,75,17,5,17
+691,Fábio Silva,POR,2002,Wolves,32,4,3,3
+692,Kyle Bartley,ENG,1991,West Brom,30,3,1,3
+693,Ivan Cavaleiro,POR,1993,Fulham,36,3,0,2
+,,,,Wolves,23,3,1,3
+694,Hélder Costa,ANG,1994,Leeds United,22,3,3,3
+,,,,Wolves,25,1,2,1
+695,Mbaye Diagne,SEN,1991,West Brom,16,3,2,3
+696,Sébastien Haller,CIV,1994,West Ham,48,10,1,10
+697,Josh Maja,NGA,1998,Fulham,15,3,0,2
+698,Billy Sharp,ENG,1986,Sheffield United,41,6,2,4
+699,Jannik Vestergaard,DEN,1992,Southampton,49,4,0,4
+700,Ashley Westwood,ENG,1990,Aston Villa,67,5,4,5
+,,,,Burnley,107,7,16,7
+701,Semi Ajayi,NGA,1993,West Brom,33,2,0,2
+702,Ezgjan Alioski,MKD,1992,Leeds United,36,2,3,2
+703,Michy Batshuayi,BEL,1993,Chelsea,48,8,3,8
+,,,,Crystal Palace,29,7,1,7
+704,Aaron Connolly,IRL,2000,Brighton,41,5,2,5
+705,Benjamin Mendy,FRA,1994,Manchester City,13,2,1,2
+706,Matt Phillips,SCO,1991,Blackpool,27,1,4,1
+,,,,QPR,25,3,8,3
+,,,,West Brom,90,8,11,8
+707,Jaïro Riedewald,NED,1996,Crystal Palace,33,2,0,2
+708,Hal Robson-Kanu,WAL,1989,Reading,25,7,1,6
+,,,,West Brom,69,7,2,7
+709,Trézéguet,EGY,1994,Aston Villa,55,8,2,8
+710,Georginio Wijnaldum,NED,1990,Liverpool,179,16,10,16
+,,,,Newcastle,38,11,5,10
+711,Toby Alderweireld,BEL,1989,Southampton,26,1,0,1
+,,,,Tottenham,126,8,4,8
+712,Alisson,BRA,1992,Liverpool,33,1,0,1
+713,Steven Alzate,COL,1998,Brighton,15,1,0,1
+714,Daniel Amartey,GHA,1994,Leicester City,36,2,1,2
+715,Fabián Balbuena,PAR,1991,West Ham,54,3,0,3
+716,Héctor Bellerín,ESP,1995,Arsenal,164,8,15,8
+717,Bernard,BRA,1992,Everton,73,5,5,5
+718,Robbie Brady,IRL,1992,Burnley,65,4,7,4
+,,,,Hull City,16,3,1,1
+,,,,Norwich City,36,3,2,3
+719,Joe Bryan,ENG,1993,Fulham,16,1,0,1
+720,Kean Bryan,ENG,1996,Sheffield United,13,1,0,1
+721,Oliver Burke,SCO,1997,Sheffield United,25,1,1,1
+722,Gary Cahill,ENG,1985,Aston Villa,7,1,0,1
+,,,,Bolton,117,13,5,13
+,,,,Chelsea,162,13,5,13
+,,,,Crystal Palace,20,1,1,1
+723,Andy Carroll,ENG,1989,Liverpool,42,6,2,6
+,,,,Newcastle,51,15,3,15
+,,,,West Ham,114,33,12,31
+724,Ciaran Clark,IRL,1989,Aston Villa,106,7,4,7
+,,,,Newcastle,67,8,1,8
+725,Scott Dann,ENG,1987,Birmingham City,20,2,1,2
+,,,,Blackburn,27,1,1,1
+,,,,Crystal Palace,138,13,5,13
+726,Keinan Davis,ENG,1998,Aston Villa,15,1,1,1
+727,Grady Diangana,COD,1998,West Brom,20,1,0,1
+728,Moussa Djenepo,MLI,1998,Southampton,45,3,2,3
+729,Paul Dummett,WAL,1991,Newcastle,56,3,0,3
+730,Jimmy Dunne,IRL,1997,Burnley,3,1,0,1
+731,Mohamed Elneny,EGY,1992,Arsenal,23,1,0,1
+732,Ryan Fredericks,ENG,1992,West Ham,29,2,1,2
+733,Darnell Furlong,ENG,1995,West Brom,35,1,3,1
+734,Dwight Gayle,ENG,1990,Crystal Palace,64,15,1,13
+,,,,Newcastle,73,11,6,11
+735,Karlan Grant,ENG,1997,Huddersfield,13,3,0,3
+,,,,West Brom,21,1,0,1
+736,Conor Hourihane,IRL,1991,Aston Villa,31,4,6,4
+737,Willian José,BRA,1991,Wolves,17,1,0,1
+738,Emil Krafth,SWE,1994,Newcastle,16,1,0,1
+739,Érik Lamela,ARG,1992,Tottenham,168,17,24,17
+740,Ruben Loftus-Cheek,ENG,1996,Chelsea,37,7,2,7
+,,,,Crystal Palace,24,2,3,2
+,,,,Fulham,30,1,0,1
+741,David Luiz,BRA,1987,Arsenal,53,3,1,3
+,,,,Chelsea,141,11,5,11
+742,Juan Mata,ESP,1988,Chelsea,69,18,25,18
+,,,,Manchester Utd,170,34,25,31
+743,Luka Milivojević,SRB,1991,Crystal Palace,150,28,6,6
+744,Wilfred Ndidi,NGA,1996,Leicester City,113,7,6,7
+745,Ben Osborn,ENG,1994,Sheffield United,24,1,0,1
+746,Kalvin Phillips,ENG,1995,Leeds United,29,1,2,1
+747,Nathaniel Phillips,ENG,1997,Liverpool,17,1,1,1
+748,Nélson Semedo,POR,1993,Wolves,34,1,1,1
+749,Nathan Tella,NGA,1999,Southampton,18,1,1,1
+750,Luke Thomas,ENG,2001,Leicester City,14,1,0,1
+751,Kyle Walker,ENG,1990,Aston Villa,15,1,3,1
+,,,,Manchester City,86,3,6,3
+,,,,Tottenham,96,4,6,4
+752,Troy Deeney,ENG,1988,Watford,163,47,20,29
+753,Todd Cantwell,ENG,1998,Norwich City,37,6,2,6
+754,Lys Mousset,FRA,1996,Bournemouth,47,3,0,3
+,,,,Sheffield United,30,6,4,6
+755,David Silva,ESP,1986,Manchester City,309,60,93,60
+756,John Fleck,SCO,1991,Sheffield United,30,5,2,5
+757,John Lundstram,ENG,1994,Sheffield United,34,5,3,5
+758,Wesley Moraes,BRA,1996,Aston Villa,21,5,1,5
+759,Robert Snodgrass,SCO,1987,Hull City,20,7,2,5
+,,,,Norwich City,67,12,8,12
+,,,,West Ham,57,7,10,7
+760,Gerard Deulofeu,ESP,1994,Everton,51,5,11,5
+,,,,Watford,65,15,10,14
+761,Patrick van Aanholt,NED,1990,Crystal Palace,104,13,5,12
+,,,,Sunderland,54,7,4,7
+762,Michael Obafemi,IRL,2000,Southampton,27,4,3,4
+763,Roberto Pereyra,ARG,1991,Watford,106,16,5,15
+764,Junior Stanislas,ENG,1989,Bournemouth,99,20,12,15
+,,,,West Ham,41,6,2,6
+765,George Baldock,GRE,1993,Sheffield United,38,2,3,2
+766,Patrick Cutrone,ITA,1998,Wolves,12,2,0,2
+767,John Egan,IRL,1992,Sheffield United,36,2,0,2
+768,Federico Fernández,ARG,1989,Newcastle,32,2,2,2
+,,,,Swansea City,62,2,2,2
+769,Andre Gray,JAM,1991,Burnley,32,9,3,7
+,,,,Watford,83,14,4,14
+770,Alireza Jahanbakhsh,IRN,1993,Brighton,10,2,0,2
+771,Moise Kean,ITA,2000,Everton,29,2,2,2
+772,Florian Lejeune,FRA,1991,Newcastle,6,2,0,2
+773,Matthew Longstaff,ENG,2000,Newcastle,9,2,0,2
+774,Aaron Mooy,AUS,1990,Brighton,31,2,2,2
+,,,,Huddersfield,65,7,4,5
+775,Nicolás Otamendi,ARG,1988,Manchester City,118,8,0,8
+776,Sokratis Papastathopoulos,GRE,1988,Arsenal,44,3,2,3
+777,Enda Stevens,IRL,1990,Sheffield United,38,2,4,2
+778,Jetro Willems,NED,1994,Newcastle,19,2,2,2
+779,Felipe Anderson,BRA,1993,West Ham,61,10,8,10
+780,Florin Andone,ROU,1993,Brighton,26,4,0,4
+781,Ryan Bertrand,ENG,1989,Southampton,150,7,9,6
+782,Hamza Choudhury,BAN,1997,Leicester City,20,1,1,1
+783,Tom Cleverley,ENG,1989,Aston Villa,31,3,0,3
+,,,,Everton,22,2,4,2
+,,,,Manchester Utd,44,3,2,3
+,,,,Watford,54,3,2,3
+,,,,Wigan Athletic,25,4,2,4
+784,Steve Cook,ENG,1991,Bournemouth,168,10,2,10
+785,Josip Drmić,SUI,1992,Norwich City,21,1,0,1
+786,Ahmed Elmohamady,EGY,1987,Aston Villa,18,1,1,1
+,,,,Hull City,76,4,7,4
+,,,,Sunderland,18,1,1,1
+787,Björn Engels,BEL,1994,Aston Villa,17,1,0,1
+788,Javier Hernández,MEX,1988,Manchester Utd,101,37,9,36
+,,,,West Ham,55,16,1,16
+789,Onel Hernández,CUB,1993,Norwich City,26,1,2,1
+790,Valentino Lazaro,AUT,1996,Newcastle,13,1,0,1
+791,Jamal Lewis,NIR,1998,Norwich City,28,1,0,1
+792,Adam Masina,MAR,1994,Watford,26,1,0,1
+793,Chris Mepham,WAL,1997,Bournemouth,12,1,0,1
+794,Glenn Murray,ENG,1983,Bournemouth,19,3,0,3
+,,,,Brighton,96,26,2,18
+,,,,Crystal Palace,31,8,4,6
+795,Mesut Özil,GER,1988,Arsenal,184,33,55,33
+796,Pedro,ESP,1987,Chelsea,137,29,17,29
+797,Davy Pröpper,NED,1991,Brighton,65,2,3,2
+798,Mbwana Samatta,TAN,1992,Aston Villa,14,1,0,1
+799,Xherdan Shaqiri,SUI,1991,Liverpool,31,7,3,7
+,,,,Stoke City,84,15,15,15
+800,Dennis Srbeny,GER,1994,Norwich City,8,1,0,1
+801,Alexander Tettey,NOR,1986,Norwich City,74,4,1,4
+802,Fikayo Tomori,ENG,1997,Chelsea,15,1,0,1
+803,Lucas Torreira,URU,1996,Arsenal,63,3,3,3
+804,Cenk Tosun,TUR,1991,Crystal Palace,5,1,0,1
+,,,,Everton,44,9,3,9
+805,Jan Vertonghen,BEL,1987,Tottenham,79,6,4,6
+806,Mario Vrančić,BIH,1989,Norwich City,20,1,0,1
+807,Connor Wickham,ENG,1993,Crystal Palace,35,8,4,7
+,,,,Sunderland,67,11,2,11
+808,Brandon Williams,ENG,2000,Manchester Utd,17,1,0,1
+809,DeAndre Yedlin,USA,1993,Newcastle,45,2,2,2
+810,Eden Hazard,BEL,1991,Chelsea,245,85,54,68
+811,Marko Arnautović,AUT,1989,Stoke City,125,22,23,18
+,,,,West Ham,59,21,10,20
+812,Leroy Sané,GER,1996,Manchester City,89,25,27,25
+813,Henrikh Mkhitaryan,ARM,1989,Arsenal,36,8,8,8
+,,,,Manchester Utd,39,5,6,5
+814,André Schürrle,GER,1990,Chelsea,44,11,2,11
+,,,,Fulham,24,6,0,6
+815,Ryan Babel,NED,1986,Fulham,16,5,3,5
+,,,,Liverpool,91,12,5,12
+816,Víctor Camarasa,ESP,1994,Cardiff City,32,5,4,4
+817,Gonzalo Higuaín,ARG,1987,Chelsea,14,5,0,5
+818,Álvaro Morata,ESP,1992,Chelsea,47,16,6,16
+819,Sol Bamba,CIV,1985,Cardiff City,28,4,1,4
+820,Nathaniel Mendez-Laing,GUA,1992,Cardiff City,20,4,1,3
+821,Callum Paterson,SCO,1994,Cardiff City,27,4,1,4
+822,Aaron Ramsey,WAL,1990,Arsenal,253,40,44,40
+823,Craig Cathcart,NIR,1989,Blackpool,30,1,0,1
+,,,,Watford,71,4,0,4
+824,Junior Hoilett,CAN,1990,Blackburn,58,12,6,12
+,,,,Cardiff City,32,3,1,3
+,,,,QPR,26,1,1,1
+825,José Holebas,GRE,1984,Watford,72,6,10,6
+826,Aboubakar Kamara,MTN,1995,Fulham,13,3,0,2
+827,Laurent Koscielny,FRA,1985,Arsenal,255,22,2,22
+828,James McArthur,SCO,1987,Crystal Palace,160,17,12,17
+,,,,Wigan Athletic,65,6,3,6
+829,Wes Morgan,JAM,1984,Leicester City,124,8,2,8
+830,Josh Murphy,ENG,1995,Cardiff City,29,3,2,3
+831,Lucas Pérez,ESP,1988,Arsenal,11,1,0,1
+,,,,West Ham,15,3,0,3
+832,Sam Vokes,WAL,1989,Burnley,87,17,4,15
+833,Charlie Austin,ENG,1989,QPR,35,18,6,15
+,,,,Southampton,71,16,3,13
+834,Ander Herrera,ESP,1989,Manchester Utd,106,12,14,11
+835,Joselu,ESP,1990,Newcastle,46,6,1,6
+,,,,Stoke City,22,4,1,4
+836,Anthony Knockaert,FRA,1991,Brighton,63,5,7,5
+837,Jürgen Locadia,CUW,1993,Brighton,32,3,1,3
+838,Steve Mounié,BEN,1994,Huddersfield,59,9,4,9
+839,Shkodran Mustafi,GER,1992,Arsenal,84,7,3,7
+840,Alex Pritchard,ENG,1993,Huddersfield,44,3,1,3
+841,Daniel Sturridge,ENG,1989,Bolton,12,8,0,8
+,,,,Chelsea,50,13,3,13
+,,,,Liverpool,116,50,15,49
+,,,,Manchester City,19,5,3,4
+842,Yan Valery,TUN,1999,Southampton,23,2,1,2
+843,Christian Atsu,GHA,1992,Newcastle,56,3,2,3
+844,Floyd Ayité,TOG,1988,Fulham,16,1,0,1
+845,Juninho Bacuna,CUW,1997,Huddersfield,21,1,0,1
+846,Leon Balogun,NGA,1988,Brighton,8,1,0,1
+847,Ryan Bennett,ENG,1990,Norwich City,31,2,0,2
+,,,,Wolves,34,1,0,1
+848,Étienne Capoue,FRA,1988,Tottenham,12,1,0,1
+,,,,Watford,93,9,4,9
+849,Charlie Daniels,ENG,1986,Bournemouth,127,9,11,7
+850,Danilo,BRA,1991,Manchester City,34,4,2,4
+851,Kiko Femenía,ESP,1991,Watford,52,2,2,2
+852,Juan Foyth,ARG,1998,Tottenham,12,1,0,1
+853,Manolo Gabbiadini,ITA,1991,Southampton,51,10,0,9
+854,Rachid Ghezzal,ALG,1992,Leicester City,19,1,0,1
+855,Ben Gibson,ENG,1993,Burnley,1,1,0,1
+,,,,Middlesbrough,38,1,1,1
+856,Jon Gorenc Stanković,SVN,1996,Huddersfield,11,1,0,1
+857,Aron Gunnarsson,ISL,1989,Cardiff City,51,2,3,2
+858,Kadeem Harris,ENG,1993,Cardiff City,13,1,0,1
+859,Jordon Ibe,ENG,1995,Bournemouth,51,3,7,3
+,,,,Liverpool,27,1,2,1
+860,Phil Jagielka,ENG,1982,Everton,204,14,7,14
+,,,,Sheffield United,38,4,1,2
+861,Beram Kayal,ISR,1988,Brighton,18,1,1,1
+862,Kenedy,BRA,1996,Chelsea,14,1,0,1
+,,,,Newcastle,38,3,3,3
+863,Vincent Kompany,BEL,1986,Manchester City,203,18,6,18
+864,Terence Kongolo,NED,1994,Huddersfield,32,1,1,1
+865,Fernando Llorente,ESP,1985,Swansea City,33,15,1,15
+,,,,Tottenham,36,2,4,2
+866,Dejan Lovren,CRO,1989,Liverpool,71,5,2,5
+,,,,Southampton,31,2,1,2
+867,Ainsley Maitland-Niles,ENG,1997,Arsenal,16,1,1,1
+868,Nemanja Matić,SRB,1988,Chelsea,104,4,12,4
+,,,,Manchester Utd,64,2,1,2
+869,Isaac Mbenza,BEL,1996,Huddersfield,22,1,1,1
+870,Max Meyer,GER,1995,Crystal Palace,29,1,2,1
+871,Nacho Monreal,ESP,1986,Arsenal,60,7,6,7
+872,Sean Morrison,ENG,1991,Cardiff City,34,1,3,1
+,,,,Reading,16,2,0,2
+873,Yoshinori Mutō,JPN,1992,Newcastle,17,1,0,1
+874,Domingos Quina,POR,1999,Watford,8,1,0,1
+875,Alexis Sánchez,CHI,1988,Arsenal,122,60,25,57
+,,,,Manchester Utd,32,3,6,3
+876,Christopher Schindler,GER,1990,Huddersfield,37,1,0,1
+877,Ken Sema,SWE,1993,Watford,17,1,2,1
+878,Jean Seri,CIV,1991,Fulham,32,1,2,1
+879,Chris Smalling,ENG,1989,Manchester Utd,140,12,0,12
+880,Adam Smith,ENG,1991,Bournemouth,119,5,9,5
+881,Dale Stephens,ENG,1989,Brighton,30,1,1,1
+882,Isaac Success,NGA,1996,Watford,49,2,2,2
+883,Luciano Vietto,ARG,1993,Fulham,20,1,4,1
+884,Victor Wanyama,KEN,1991,Southampton,62,4,2,4
+,,,,Tottenham,67,6,1,6
+885,Danny Ward,ENG,1991,Cardiff City,14,1,0,1
+886,Harry Winks,ENG,1996,Tottenham,47,2,1,2
+887,Kenneth Zohore,DEN,1994,Cardiff City,19,1,1,1
+888,Wayne Rooney,ENG,1985,Everton,98,25,10,22
+,,,,Manchester Utd,393,183,92,163
+889,Oumar Niasse,SEN,1990,Everton,22,8,2,8
+,,,,Hull City,17,4,1,4
+890,Mame Biram Diouf,SEN,1987,Blackburn,27,3,1,3
+,,,,Manchester Utd,5,1,0,1
+,,,,Stoke City,122,23,8,23
+891,Laurent Depoitre,BEL,1988,Huddersfield,33,6,1,6
+892,Shinji Okazaki,JPN,1986,Leicester City,93,14,3,14
+893,Dušan Tadić,SRB,1988,Southampton,134,21,28,17
+894,Peter Crouch,ENG,1981,Aston Villa,23,6,5,6
+,,,,Liverpool,85,22,12,22
+,,,,Portsmouth,38,10,5,10
+,,,,Southampton,27,12,6,11
+,,,,Stoke City,191,45,17,45
+,,,,Tottenham,72,12,12,12
+895,José Izquierdo,COL,1992,Brighton,32,5,3,5
+896,Eric Maxim Choupo-Moting,CMR,1989,Stoke City,30,5,5,5
+897,Jermain Defoe,ENG,1982,Bournemouth,24,4,1,4
+,,,,Portsmouth,31,16,4,12
+,,,,Sunderland,87,34,3,28
+,,,,Tottenham,276,91,19,87
+,,,,West Ham,73,18,6,18
+898,Marouane Fellaini,BEL,1987,Everton,138,25,14,25
+,,,,Manchester Utd,89,12,0,12
+899,André Ayew,GHA,1989,Swansea City,34,12,2,12
+,,,,West Ham,43,9,5,9
+900,Emre Can,GER,1994,Liverpool,115,10,6,10
+901,Sam Clucas,ENG,1990,Hull City,37,3,1,3
+,,,,Swansea City,29,3,1,3
+902,Steven Davis,NIR,1985,Aston Villa,63,5,2,5
+,,,,Southampton,123,12,11,12
+903,Vicente Iborra,ESP,1988,Leicester City,19,3,0,3
+904,Daryl Janmaat,NED,1989,Newcastle,69,3,10,3
+,,,,Watford,50,5,1,5
+905,Rajiv van La Parra,NED,1991,Huddersfield,33,3,0,2
+906,Victor Moses,NGA,1990,Chelsea,85,7,6,7
+,,,,Liverpool,19,1,0,1
+,,,,Stoke City,19,3,3,2
+,,,,West Ham,21,1,2,1
+,,,,Wigan Athletic,73,8,7,8
+907,Bakary Sako,MLI,1988,Crystal Palace,36,5,1,5
+908,Antonio Valencia,ECU,1985,Manchester Utd,189,17,34,17
+,,,,Wigan Athletic,84,7,7,7
+909,Joe Allen,WAL,1990,Liverpool,64,4,1,4
+,,,,Stoke City,72,8,8,8
+,,,,Swansea City,36,4,2,4
+910,Scott Arfield,CAN,1988,Burnley,86,5,4,5
+911,Leighton Baines,ENG,1984,Everton,312,29,52,10
+,,,,Wigan Athletic,35,3,0,2
+912,Tiemoué Bakayoko,FRA,1994,Chelsea,29,2,2,2
+913,Wilfried Bony,CIV,1988,Manchester City,36,6,4,6
+,,,,Stoke City,10,2,0,2
+,,,,Swansea City,69,27,6,22
+914,Sofiane Boufal,MAR,1993,Southampton,50,3,3,3
+915,Mohamed Diamé,SEN,1987,Hull City,12,4,0,4
+,,,,Newcastle,31,2,0,2
+,,,,West Ham,68,7,2,7
+,,,,Wigan Athletic,96,5,3,5
+916,Cesc Fàbregas,ESP,1987,Arsenal,212,35,70,32
+,,,,Chelsea,132,15,41,13
+917,Ahmed Hegazi,EGY,1991,West Brom,38,2,0,2
+918,Tomer Hemed,ISR,1987,Brighton,16,2,2,2
+919,Tom Ince,ENG,1992,Crystal Palace,8,1,1,1
+,,,,Huddersfield,33,2,0,2
+920,Christian Kabasele,BEL,1991,Watford,44,4,0,4
+921,Andy King,WAL,1988,Leicester City,83,6,1,6
+,,,,Swansea City,11,2,1,2
+922,Sead Kolašinac,BIH,1993,Arsenal,27,2,4,2
+923,Jake Livermore,ENG,1989,Hull City,92,5,5,5
+,,,,West Brom,34,2,2,2
+924,João Mário,POR,1993,West Ham,13,2,1,2
+925,Alfie Mawson,ENG,1994,Swansea City,65,6,1,6
+926,Badou Ndiaye,SEN,1990,Stoke City,13,2,1,2
+927,Pedro Obiang,EQG,1992,West Ham,43,3,1,3
+928,Diafra Sakho,SEN,1989,West Ham,62,18,3,18
+929,Ramadan Sobhi,EGY,1997,Stoke City,24,2,0,2
+930,Ki Sung-yueng,KOR,1989,Sunderland,27,3,1,2
+,,,,Swansea City,86,12,4,12
+931,Andrew Surman,ENG,1986,Bournemouth,25,2,5,2
+,,,,Norwich City,25,4,0,4
+932,Maya Yoshida,JPN,1988,Southampton,97,6,1,6
+933,Harry Arter,IRL,1989,Bournemouth,69,3,3,3
+934,Eric Bailly,CIV,1994,Manchester Utd,13,1,0,1
+935,Gareth Barry,ENG,1981,Aston Villa,313,41,37,23
+,,,,Everton,65,5,5,5
+,,,,Manchester City,132,6,14,6
+,,,,West Brom,25,1,1,1
+936,Yannick Bolasie,COD,1989,Crystal Palace,60,9,9,9
+,,,,Everton,29,2,4,2
+937,Miguel Britos,URU,1985,Watford,39,2,2,2
+938,André Carrillo,PER,1991,Watford,28,1,2,1
+939,Nacer Chadli,BEL,1989,Tottenham,88,15,10,15
+,,,,West Brom,36,6,4,5
+940,James Collins,WAL,1983,Aston Villa,91,5,0,5
+,,,,West Ham,73,6,0,6
+941,Steven Defour,BEL,1988,Burnley,45,2,4,2
+942,Fabian Delph,ENG,1989,Aston Villa,34,3,2,3
+,,,,Manchester City,46,4,2,4
+943,Mike van der Hoorn,NED,1992,Swansea City,32,2,0,2
+944,Danny Drinkwater,ENG,1990,Chelsea,12,1,0,1
+,,,,Leicester City,64,3,9,3
+945,Leroy Fer,NED,1990,Norwich City,29,3,1,3
+,,,,QPR,29,6,2,6
+,,,,Swansea City,54,7,3,7
+946,Sam Field,ENG,1998,West Brom,10,1,0,1
+947,Darren Fletcher,SCO,1984,Manchester Utd,162,18,17,18
+,,,,Stoke City,27,1,1,1
+,,,,West Brom,91,4,6,4
+948,Jesé,ESP,1993,Stoke City,13,1,1,1
+949,Elias Kachunga,COD,1992,Huddersfield,19,1,1,1
+950,Ragnar Klavan,EST,1985,Liverpool,19,1,0,1
+951,Joe Lolley,ENG,1992,Huddersfield,6,1,0,1
+952,Kevin Long,IRL,1990,Burnley,16,1,2,1
+953,James McClean,IRL,1989,Sunderland,59,7,5,7
+,,,,West Brom,99,4,4,4
+954,Per Mertesacker,GER,1984,Arsenal,75,6,0,6
+955,James Morrison,SCO,1986,Middlesbrough,52,3,7,3
+,,,,West Brom,244,29,25,27
+956,Luciano Narsingh,NED,1990,Swansea City,18,1,0,1
+957,Stefano Okaka,ITA,1989,Fulham,11,2,0,2
+,,,,Watford,34,5,2,5
+958,Henri Saivet,SEN,1990,Newcastle,1,1,0,1
+959,Mamadou Sakho,FRA,1990,Crystal Palace,19,1,2,1
+,,,,Liverpool,40,2,0,2
+960,Ryan Shawcross,ENG,1987,Stoke City,297,14,9,14
+961,Islam Slimani,ALG,1988,Leicester City,35,8,5,7
+962,Leonardo Ulloa,ARG,1986,Brighton,10,1,0,1
+,,,,Leicester City,82,18,4,15
+963,Molla Wagué,MLI,1991,Watford,6,1,0,1
+964,Stephen Ward,IRL,1985,Burnley,65,2,2,2
+,,,,Wolves,72,4,2,4
+965,Ashley Williams,WAL,1984,Everton,60,2,2,2
+,,,,Swansea City,107,4,3,4
+966,Jack Wilshere,ENG,1992,Arsenal,93,7,11,7
+,,,,Bolton,14,1,1,1
+967,Davide Zappacosta,ITA,1992,Chelsea,22,1,1,1
+968,Zlatan Ibrahimović,SWE,1981,Manchester Utd,28,17,5,15
+969,Álvaro Negredo,ESP,1985,Manchester City,32,9,3,9
+,,,,Middlesbrough,36,9,5,7
+970,Benik Afobe,COD,1993,Bournemouth,46,10,3,10
+971,Gareth McAuley,NIR,1979,West Brom,194,15,3,15
+972,Yaya Touré,CIV,1983,Manchester City,220,61,31,50
+973,Yohan Cabaye,FRA,1986,Crystal Palace,65,9,3,6
+,,,,Newcastle,79,17,10,16
+974,Abel Hernández,URU,1990,Hull City,49,8,4,7
+975,Kevin Mirallas,BEL,1987,Everton,146,29,21,29
+976,Nolito,ESP,1986,Manchester City,19,4,2,4
+977,Marten de Roon,NED,1991,Middlesbrough,33,4,0,4
+978,Cristhian Stuani,URU,1986,Middlesbrough,23,4,0,4
+979,Jonathan Walters,IRL,1983,Stoke City,226,43,19,32
+980,Victor Anichebe,NGA,1988,Everton,114,18,9,18
+,,,,Sunderland,18,3,0,3
+,,,,West Brom,45,6,4,6
+981,Chris Brunt,NIR,1984,West Brom,221,25,38,21
+982,Michael Dawson,ENG,1983,Hull City,50,4,0,4
+,,,,Tottenham,160,7,3,7
+983,Sofiane Feghouli,ALG,1989,West Ham,21,3,2,3
+984,Bojan Krkić,ESP,1990,Stoke City,52,14,2,9
+985,Wayne Routledge,ENG,1985,Swansea City,183,16,15,16
+986,Enner Valencia,ECU,1989,Everton,21,3,1,3
+,,,,West Ham,51,8,5,8
+987,Fabio Borini,ITA,1991,Liverpool,25,2,1,2
+,,,,Sunderland,82,14,4,10
+988,George Boyd,SCO,1985,Burnley,71,7,3,7
+,,,,Hull City,29,2,2,2
+989,Santi Cazorla,ESP,1984,Arsenal,114,25,31,17
+990,Adama Diomande,NOR,1990,Hull City,22,2,0,2
+991,Christian Fuchs,AUT,1986,Leicester City,36,2,3,2
+992,Robert Huth,GER,1984,Leicester City,82,6,1,6
+,,,,Middlesbrough,25,2,0,2
+,,,,Stoke City,136,13,3,13
+993,Vincent Janssen,NED,1994,Tottenham,27,2,2,1
+994,Younès Kaboul,FRA,1986,Portsmouth,39,4,1,4
+,,,,Tottenham,88,6,3,6
+,,,,Watford,22,2,0,2
+995,Lazar Marković,SRB,1994,Hull City,12,2,0,2
+,,,,Liverpool,19,2,1,2
+996,Ahmed Musa,NGA,1992,Leicester City,21,2,1,2
+997,M'Baye Niang,SEN,1994,Watford,16,2,2,2
+998,Martin Olsson,SWE,1988,Blackburn,50,3,1,3
+,,,,Norwich City,24,1,2,1
+,,,,Swansea City,15,2,0,2
+999,Dimitri Payet,FRA,1987,West Ham,48,11,18,11
+1000,Marc Pugh,ENG,1987,Bournemouth,47,5,4,5
+1001,Gastón Ramírez,URU,1990,Hull City,22,1,2,1
+,,,,Middlesbrough,24,2,3,2
+,,,,Southampton,44,6,6,6
+1002,Andrea Ranocchia,ITA,1988,Hull City,16,2,2,2
+1003,Winston Reid,NZL,1988,West Ham,142,6,2,6
+1004,Danny Rose,ENG,1990,Sunderland,27,1,1,1
+,,,,Tottenham,93,8,12,8
+1005,Charlie Adam,SCO,1985,Blackpool,35,12,8,5
+,,,,Liverpool,28,2,6,1
+,,,,Stoke City,133,19,11,16
+1006,Daniel Ayala,ESP,1990,Middlesbrough,14,1,0,1
+1007,Joey Barton,ENG,1982,Burnley,14,1,0,1
+,,,,Manchester City,130,15,15,13
+,,,,Newcastle,64,6,13,2
+,,,,QPR,59,4,6,4
+1008,Borja Bastón,ESP,1992,Swansea City,18,1,0,1
+1009,Daley Blind,NED,1990,Manchester Utd,83,4,5,4
+1010,Jonathan Calleri,ARG,1993,West Ham,16,1,0,1
+1011,Fraizer Campbell,ENG,1987,Cardiff City,37,6,2,6
+,,,,Crystal Palace,32,5,0,5
+,,,,Sunderland,55,6,5,6
+,,,,Tottenham,10,1,0,1
+1012,Tom Carroll,ENG,1992,Swansea City,17,1,2,1
+,,,,Tottenham,19,1,0,1
+1013,Jordy Clasie,NED,1991,Southampton,16,1,1,1
+1014,Gaël Clichy,FRA,1985,Arsenal,31,1,0,1
+,,,,Manchester City,48,2,3,2
+1015,Mousa Dembélé,BEL,1987,Fulham,60,5,5,5
+,,,,Tottenham,143,7,7,7
+1016,Stewart Downing,ENG,1984,Aston Villa,63,9,8,9
+,,,,Liverpool,29,3,5,3
+,,,,Middlesbrough,149,18,32,16
+,,,,West Ham,69,7,10,7
+1017,Rudy Gestede,BEN,1988,Aston Villa,32,5,2,5
+,,,,Middlesbrough,16,1,0,1
+1018,Josh Harrop,ENG,1995,Manchester Utd,1,1,0,1
+1019,Tom Huddlestone,ENG,1986,Hull City,67,4,2,3
+,,,,Tottenham,96,8,14,8
+1020,Didier Ibrahim Ndong,GAB,1994,Sunderland,31,1,0,1
+1021,Odion Ighalo,NGA,1989,Watford,55,16,3,16
+1022,Billy Jones,ENG,1987,Sunderland,51,2,1,2
+,,,,West Brom,27,1,2,1
+1023,Wahbi Khazri,TUN,1991,Sunderland,35,3,1,3
+1024,Aleksandar Kolarov,SRB,1985,Manchester City,165,11,21,11
+1025,Lamine Koné,CIV,1989,Sunderland,45,3,1,3
+1026,Grant Leadbitter,ENG,1986,Middlesbrough,13,1,0,1
+,,,,Sunderland,54,4,4,4
+1027,Joe Ledley,WAL,1987,Crystal Palace,83,6,2,6
+1028,Shaun Maloney,SCO,1983,Aston Villa,30,5,1,5
+,,,,Hull City,9,1,2,1
+,,,,Wigan Athletic,49,9,10,7
+1029,Dean Marney,ENG,1984,Burnley,21,1,2,1
+,,,,Hull City,16,1,3,1
+,,,,Tottenham,5,2,1,2
+1030,Bruno Martins Indi,NED,1992,Stoke City,35,1,0,1
+1031,Ryan Mason,ENG,1991,Hull City,16,1,1,1
+,,,,Tottenham,53,2,4,2
+1032,James McCarthy,IRL,1990,Everton,103,6,7,6
+,,,,Wigan Athletic,82,7,4,7
+1033,David Meyler,IRL,1989,Hull City,78,4,3,4
+1034,Marc Muniesa,ESP,1992,Stoke City,10,1,0,1
+1035,Alfred N'Diaye,SEN,1990,Hull City,15,1,0,1
+1036,Kyle Naughton,ENG,1988,Swansea City,31,1,0,1
+1037,Matthew Pennington,ENG,1994,Everton,3,1,0,1
+1038,Sebastian Prödl,AUT,1987,Watford,54,3,1,3
+1039,Àngel Rangel,ESP,1982,Swansea City,51,4,1,4
+1040,Marcos Rojo,ARG,1990,Manchester Utd,21,1,0,1
+1041,Morgan Schneiderlin,FRA,1989,Everton,14,1,0,1
+,,,,Manchester Utd,29,1,0,1
+,,,,Southampton,95,11,2,11
+1042,John Terry,ENG,1980,Chelsea,486,41,12,41
+1043,Pablo Zabaleta,ARG,1985,Manchester City,190,9,17,9
+1044,Juan Zúñiga,COL,1985,Watford,21,1,0,1
+1045,Graziano Pellè,ITA,1985,Southampton,68,23,8,23
+1046,Dieumerci Mbokani,COD,1985,Norwich City,29,7,1,7
+1047,Bafétimbi Gomis,FRA,1985,Swansea City,64,13,0,12
+1048,Arouna Koné,CIV,1983,Everton,37,6,5,6
+,,,,Wigan Athletic,34,11,5,11
+1049,Saido Berahino,BDI,1993,West Brom,101,23,2,18
+1050,Steven Fletcher,SCO,1987,Burnley,35,8,5,8
+,,,,Sunderland,94,23,3,23
+,,,,Wolves,61,22,4,21
+1051,Ramiro Funes Mori,ARG,1991,Everton,28,4,1,4
+1052,Wes Hoolahan,IRL,1982,Norwich City,112,12,19,11
+1053,Joel Campbell,CRC,1992,Arsenal,19,3,2,3
+1054,Papiss Cissé,SEN,1985,Newcastle,117,37,6,35
+1055,Craig Gardner,ENG,1986,Aston Villa,36,5,0,5
+,,,,Birmingham City,42,9,1,8
+,,,,Sunderland,81,11,4,6
+,,,,West Brom,69,6,7,6
+1056,Jonny Howson,ENG,1988,Norwich City,104,8,6,8
+1057,Cameron Jerome,ENG,1986,Birmingham City,99,21,10,21
+,,,,Crystal Palace,28,2,1,2
+,,,,Norwich City,34,3,2,3
+,,,,Stoke City,49,7,4,7
+1058,Jeremain Lens,NED,1987,Sunderland,20,3,3,3
+1059,Russell Martin,SCO,1986,Norwich City,94,8,1,8
+1060,Steven Naismith,SCO,1986,Everton,103,19,4,19
+,,,,Norwich City,13,1,1,1
+1061,Oscar,BRA,1991,Chelsea,122,21,18,19
+1062,Duncan Watmore,ENG,1994,Sunderland,23,3,1,3
+1063,Mauro Zárate,ARG,1987,Birmingham City,14,4,1,4
+,,,,West Ham,22,5,1,5
+1064,Almen Abdi,SUI,1986,Watford,32,2,0,2
+1065,Ibrahim Afellay,NED,1986,Stoke City,31,2,2,2
+1066,Damien Delaney,IRL,1981,Crystal Palace,69,3,4,3
+1067,Fernando,BRA,1987,Manchester City,49,4,2,4
+1068,José Fonte,POR,1983,Southampton,100,7,1,7
+1069,Carles Gil,ESP,1992,Aston Villa,23,2,0,2
+1070,Giannelli Imbula,COD,1992,Stoke City,14,2,0,2
+1071,Branislav Ivanović,SRB,1984,Chelsea,232,22,19,22
+1072,Carl Jenkinson,ENG,1992,Arsenal,14,1,2,1
+,,,,West Ham,20,2,0,2
+1073,Adam Johnson,ENG,1987,Manchester City,73,11,12,11
+,,,,Middlesbrough,32,2,0,2
+,,,,Sunderland,122,19,17,16
+1074,Memphis,NED,1994,Manchester Utd,29,2,0,2
+1075,Samir Nasri,FRA,1987,Arsenal,85,18,7,17
+,,,,Manchester City,128,18,30,18
+1076,Alberto Paloschi,ITA,1990,Swansea City,10,2,0,2
+1077,Jason Puncheon,ENG,1986,Blackpool,11,3,0,3
+,,,,Crystal Palace,102,15,11,14
+,,,,Southampton,32,6,1,6
+1078,Ramires,BRA,1987,Chelsea,159,17,8,17
+1079,Stéphane Sessègnon,BEN,1984,Sunderland,85,17,15,16
+,,,,West Brom,79,8,6,8
+1080,Scott Sinclair,ENG,1989,Aston Villa,36,3,0,2
+,,,,Swansea City,39,9,4,5
+,,,,Wigan Athletic,18,1,0,1
+1081,Ben Watson,ENG,1985,Watford,35,2,0,2
+,,,,Wigan Athletic,77,10,2,6
+1082,Rolando Aarons,ENG,1995,Newcastle,14,2,1,2
+1083,Emmanuel Adebayor,TOG,1984,Arsenal,104,46,15,41
+,,,,Crystal Palace,12,1,1,1
+,,,,Manchester City,34,15,3,14
+,,,,Tottenham,92,35,17,31
+1084,Gabriel Agbonlahor,ENG,1986,Aston Villa,322,74,34,74
+1085,Vurnon Anita,CUW,1989,Newcastle,62,2,4,2
+1086,Leandro Bacuna,CUW,1991,Aston Villa,66,6,1,6
+1087,Modou Barrow,GAM,1992,Swansea City,22,1,2,1
+1088,Sébastien Bassong,CMR,1986,Norwich City,66,4,2,4
+,,,,Tottenham,40,2,0,2
+1089,Lee Chung-yong,KOR,1988,Bolton,65,7,9,7
+,,,,Crystal Palace,13,1,0,1
+1090,Nathaniel Clyne,ENG,1991,Liverpool,33,1,0,1
+,,,,Southampton,69,3,3,3
+1091,Jack Colback,ENG,1989,Newcastle,64,5,7,5
+,,,,Sunderland,68,4,3,4
+1092,Fabricio Coloccini,ARG,1982,Newcastle,93,4,0,4
+1093,Matteo Darmian,ITA,1989,Manchester Utd,28,1,0,1
+1094,Ritchie De Laet,BEL,1988,Leicester City,12,1,0,1
+,,,,Norwich City,6,1,0,1
+1095,Nathan Dyer,ENG,1987,Leicester City,12,1,0,1
+,,,,Swansea City,130,17,11,17
+1096,Tommy Elphick,ENG,1987,Bournemouth,12,1,0,1
+1097,Radamel Falcao,COL,1986,Chelsea,10,1,0,1
+,,,,Manchester Utd,26,4,4,4
+1098,Kieran Gibbs,ENG,1989,Arsenal,31,2,0,2
+1099,Lewis Grabban,ENG,1988,Norwich City,6,1,0,1
+1100,Max Gradel,CIV,1987,Bournemouth,14,1,2,1
+1101,Adnan Januzaj,BEL,1995,Manchester Utd,32,5,3,5
+1102,Matthew Jarvis,ENG,1986,Norwich City,19,1,1,1
+,,,,West Ham,64,4,3,4
+,,,,Wolves,108,15,13,15
+1103,Nikica Jelavić,CRO,1985,Everton,50,16,3,15
+,,,,Hull City,42,12,1,12
+,,,,West Ham,13,1,2,1
+1104,Timm Klose,SUI,1988,Norwich City,10,1,0,1
+1105,Rickie Lambert,ENG,1982,Liverpool,25,2,2,2
+,,,,Southampton,75,28,15,22
+,,,,West Brom,19,1,1,0
+1106,Miguel Layún,MEX,1988,Watford,3,1,0,1
+1107,Joleon Lescott,ENG,1982,Aston Villa,30,1,0,1
+,,,,Everton,112,14,4,14
+,,,,Manchester City,97,7,3,7
+,,,,West Brom,34,1,2,1
+1108,Yann M'Vila,FRA,1990,Sunderland,37,1,4,1
+1109,Modibo Maïga,MLI,1987,West Ham,34,4,4,4
+1110,Cuco Martina,CUW,1989,Southampton,15,1,1,1
+1111,Alberto Moreno,ESP,1992,Liverpool,60,3,4,3
+1112,Dame N'Doye,SEN,1985,Hull City,15,5,1,5
+,,,,Sunderland,11,1,0,1
+1113,Jonas Olsson,SWE,1983,West Brom,158,8,6,8
+1114,Alexandre Pato,BRA,1989,Chelsea,2,1,0,0
+1115,Gabriel Paulista,BRA,1990,Arsenal,21,1,0,1
+1116,Loïc Rémy,FRA,1987,Chelsea,32,8,0,8
+,,,,Newcastle,26,14,3,14
+,,,,QPR,14,6,0,5
+1117,Micah Richards,ENG,1988,Aston Villa,24,1,1,1
+,,,,Manchester City,132,7,8,7
+1118,Jack Rodwell,ENG,1991,Everton,40,4,2,4
+,,,,Manchester City,11,2,0,2
+,,,,Sunderland,45,4,0,4
+1119,Bastian Schweinsteiger,GER,1984,Manchester Utd,18,1,0,1
+1120,Martin Škrtel,SVK,1984,Liverpool,207,16,3,16
+1121,Kolo Touré,CIV,1981,Arsenal,157,9,7,9
+,,,,Liverpool,14,1,0,1
+,,,,Manchester City,53,2,0,2
+1122,Steven Whittaker,SCO,1984,Norwich City,41,3,1,3
+1123,Robin van Persie,NED,1983,Arsenal,194,96,39,87
+,,,,Manchester Utd,86,48,14,42
+1124,Steven Gerrard,ENG,1980,Liverpool,492,120,92,87
+1125,Frank Lampard,ENG,1978,Chelsea,429,147,90,106
+,,,,Manchester City,32,6,1,6
+,,,,West Ham,133,24,11,22
+1126,Esteban Cambiasso,ARG,1980,Leicester City,31,5,1,5
+1127,Mile Jedinak,AUS,1984,Crystal Palace,62,6,4,2
+1128,Stevan Jovetić,MNE,1989,Manchester City,30,8,4,8
+1129,David Nugent,ENG,1985,Burnley,30,6,2,6
+,,,,Leicester City,29,5,2,4
+,,,,Portsmouth,16,3,1,3
+1130,Didier Drogba,CIV,1978,Chelsea,254,104,55,100
+1131,Edin Džeko,BIH,1986,Manchester City,130,50,11,50
+1132,Jordi Gómez,ESP,1985,Sunderland,29,4,2,1
+,,,,Wigan Athletic,96,10,1,8
+1133,Brown Ideye,NGA,1988,West Brom,24,4,2,4
+1134,Morgan Amalfitano,FRA,1985,West Brom,28,4,3,4
+,,,,West Ham,24,3,1,3
+1135,Ángel Di María,ARG,1988,Manchester Utd,27,3,10,3
+1136,Samuel Eto'o,CMR,1981,Chelsea,21,9,2,9
+,,,,Everton,14,3,1,3
+1137,Sebastian Larsson,SWE,1985,Birmingham City,103,14,13,13
+,,,,Sunderland,137,12,11,12
+1138,Steven Nzonzi,FRA,1988,Blackburn,86,5,5,5
+,,,,Stoke City,109,6,3,6
+1139,Eduardo Vargas,CHI,1989,QPR,21,3,2,3
+1140,Andreas Weimann,AUT,1991,Aston Villa,112,17,8,17
+1141,Bobby Zamora,ENG,1981,Fulham,91,20,16,18
+,,,,QPR,66,9,5,9
+,,,,West Ham,79,18,11,18
+1142,Sammy Ameobi,ENG,1992,Newcastle,25,2,2,2
+1143,Marouane Chamakh,MAR,1984,Arsenal,40,8,4,8
+,,,,Crystal Palace,50,7,2,6
+1144,James Chester,WAL,1989,Hull City,47,3,0,3
+1145,Carlton Cole,ENG,1983,Aston Villa,27,3,4,3
+,,,,Charlton Athletic,21,4,0,4
+,,,,Chelsea,16,4,2,4
+,,,,West Ham,216,41,17,40
+1146,Eljero Elia,NED,1987,Southampton,16,2,0,2
+1147,Yoan Gouffran,FRA,1986,Newcastle,81,11,4,11
+1148,Brede Hangeland,NOR,1981,Crystal Palace,14,2,1,2
+,,,,Fulham,106,8,2,8
+1149,Andrej Kramarić,CRO,1991,Leicester City,13,2,2,2
+1150,Niko Kranjčar,CRO,1984,Portsmouth,79,9,7,9
+,,,,QPR,22,2,1,2
+,,,,Tottenham,49,9,7,9
+1151,Leon Osman,ENG,1981,Everton,341,44,27,44
+1152,Tomáš Rosický,CZE,1980,Arsenal,149,19,14,19
+1153,Sone Aluko,NGA,1989,Hull City,42,2,3,2
+1154,Mario Balotelli,ITA,1990,Liverpool,16,1,0,1
+,,,,Manchester City,54,20,1,15
+1155,Rémy Cabella,FRA,1990,Newcastle,31,1,2,1
+1156,Michael Carrick,ENG,1981,Manchester Utd,235,16,21,16
+,,,,Tottenham,35,2,6,2
+,,,,West Ham,101,5,9,5
+1157,Lee Cattermole,ENG,1988,Middlesbrough,69,3,3,3
+,,,,Sunderland,52,2,0,2
+,,,,Wigan Athletic,33,1,2,1
+1158,Steven Caulker,SLE,1991,Cardiff City,38,5,0,5
+,,,,QPR,35,1,0,1
+,,,,Tottenham,18,2,1,2
+1159,Joe Cole,ENG,1981,Aston Villa,12,1,1,1
+,,,,Chelsea,170,27,25,27
+,,,,Liverpool,26,3,1,3
+,,,,West Ham,119,15,6,15
+1160,Mathieu Debuchy,FRA,1985,Arsenal,10,1,0,1
+,,,,Newcastle,29,1,3,1
+1161,Martín Demichelis,ARG,1980,Manchester City,58,3,1,3
+1162,Graham Dorrans,SCO,1987,West Brom,113,8,9,7
+1163,Mathieu Flamini,FRA,1984,Arsenal,121,10,5,10
+1164,Danny Graham,ENG,1985,Hull City,18,1,1,1
+,,,,Middlesbrough,11,1,0,1
+,,,,Sunderland,14,1,0,1
+,,,,Swansea City,54,15,3,14
+1165,Jonás Gutiérrez,ARG,1983,Newcastle,118,7,8,7
+1166,Clint Hill,ENG,1978,QPR,19,1,0,1
+1167,Alan Hutton,SCO,1984,Aston Villa,30,1,0,1
+,,,,Tottenham,21,2,1,2
+1168,Glen Johnson,ENG,1984,Chelsea,19,3,1,3
+,,,,Liverpool,131,8,9,8
+,,,,Portsmouth,58,4,7,4
+1169,Siem de Jong,NED,1989,Newcastle,4,1,0,1
+1170,Michael Kightly,ENG,1986,Burnley,17,1,2,1
+,,,,Stoke City,22,3,1,3
+,,,,Wolves,18,3,1,3
+1171,Paul Konchesky,ENG,1981,Charlton Athletic,92,5,5,5
+,,,,Fulham,63,2,3,2
+,,,,Leicester City,26,1,1,1
+,,,,West Ham,37,1,4,1
+1172,Aiden McGeady,IRL,1986,Everton,16,1,2,1
+1173,Paul McShane,IRL,1986,Hull City,37,2,0,2
+1174,Jefferson Montero,ECU,1989,Swansea City,30,1,7,1
+1175,Kevin Nolan,ENG,1982,Bolton,241,39,13,39
+,,,,Newcastle,30,12,1,11
+,,,,West Ham,97,18,8,18
+1176,Gabriel Obertan,FRA,1989,Newcastle,36,2,5,2
+1177,Jores Okore,DEN,1992,Aston Villa,23,1,0,1
+1178,Nélson Oliveira,POR,1991,Swansea City,10,1,0,1
+1179,Stephen Quinn,IRL,1986,Hull City,28,1,3,1
+,,,,Sheffield United,15,2,2,2
+1180,Emmanuel Rivière,FRA,1990,Newcastle,23,1,1,1
+1181,Carlos Sánchez,COL,1986,Aston Villa,28,1,0,1
+1182,Sandro,BRA,1989,QPR,17,1,0,1
+,,,,Tottenham,58,3,2,3
+1183,Roberto Soldado,ESP,1985,Tottenham,52,7,6,3
+1184,Steven Taylor,ENG,1986,Newcastle,119,12,3,12
+1185,Silvestre Varela,POR,1985,West Brom,7,1,0,1
+1186,Ross Wallace,SCO,1985,Burnley,15,1,0,1
+,,,,Sunderland,21,2,2,2
+1187,Marcin Wasilewski,POL,1980,Leicester City,25,1,0,1
+1188,Mike Williamson,ENG,1983,Newcastle,31,1,1,1
+1189,James Wilson,ENG,1995,Manchester Utd,14,3,0,3
+1190,Luis Suárez,URU,1987,Liverpool,110,69,23,69
+1191,Lukas Podolski,GER,1985,Arsenal,53,19,11,19
+1192,Jordon Mutch,ENG,1991,Cardiff City,35,7,5,7
+1193,Steve Sidwell,ENG,1982,Aston Villa,16,3,0,3
+,,,,Fulham,92,14,6,13
+,,,,Reading,35,4,6,4
+1194,Gary Hooper,ENG,1988,Norwich City,32,6,2,5
+1195,Paulinho,BRA,1988,Tottenham,30,6,2,6
+1196,Demba Ba,SEN,1985,Chelsea,33,7,1,7
+,,,,Newcastle,54,29,2,26
+,,,,West Ham,12,7,0,7
+1197,Ashkan Dejagah,IRN,1986,Fulham,22,5,2,5
+1198,Peter Odemwingie,NGA,1981,Cardiff City,15,1,0,1
+,,,,Stoke City,15,5,1,5
+,,,,West Brom,87,30,12,27
+1199,Fernando Torres,ESP,1984,Chelsea,110,20,17,19
+,,,,Liverpool,102,65,12,65
+1200,Oussama Assaidi,MAR,1988,Stoke City,19,4,0,4
+1201,Dimitar Berbatov,BUL,1981,Fulham,51,19,4,13
+,,,,Manchester Utd,108,48,18,46
+,,,,Tottenham,69,27,18,26
+1202,Emanuele Giaccherini,ITA,1985,Sunderland,24,4,4,4
+1203,Jonathan de Guzmán,NED,1987,Swansea City,71,9,9,9
+1204,Libor Kozák,CZE,1989,Aston Villa,14,4,0,4
+1205,Jesús Navas,ESP,1985,Manchester City,30,4,7,4
+1206,Kieran Richardson,ENG,1984,Fulham,45,5,3,5
+,,,,Manchester Utd,37,2,1,2
+,,,,Sunderland,133,14,10,14
+,,,,West Brom,12,3,1,3
+1207,Hatem Ben Arfa,FRA,1987,Newcastle,76,13,10,10
+1208,Darren Bent,ENG,1984,Aston Villa,54,21,2,19
+,,,,Charlton Athletic,68,31,5,25
+,,,,Fulham,24,3,2,3
+,,,,Ipswich Town,5,1,0,1
+,,,,Sunderland,58,32,1,24
+,,,,Tottenham,60,18,5,17
+1209,Chico Flores,ESP,1987,Swansea City,31,3,0,3
+1210,Bradley Johnson,ENG,1987,Norwich City,97,6,8,6
+1211,Pajtim Kasami,SUI,1992,Fulham,29,3,0,3
+1212,Ravel Morrison,JAM,1993,West Ham,16,3,2,3
+1213,Dani Osvaldo,ITA,1986,Southampton,13,3,0,3
+1214,Peter Whittingham,ENG,1984,Aston Villa,13,1,0,1
+,,,,Cardiff City,32,3,5,2
+1215,Daniel Agger,DEN,1984,Liverpool,127,9,6,9
+1216,Karim El Ahmadi,MAR,1985,Aston Villa,51,3,1,3
+1217,Shola Ameobi,NGA,1981,Newcastle,273,43,20,38
+1218,Nicolas Anelka,FRA,1979,Arsenal,61,23,11,23
+,,,,Bolton,53,21,6,11
+,,,,Chelsea,125,38,17,37
+,,,,Liverpool,20,4,2,4
+,,,,Manchester City,89,37,11,30
+,,,,West Brom,12,2,0,2
+1219,Mikel Arteta,ESP,1982,Arsenal,94,14,5,7
+,,,,Everton,174,28,36,18
+1220,Phil Bardsley,SCO,1985,Sunderland,109,7,1,7
+1221,Craig Bellamy,WAL,1979,Blackburn,27,13,2,12
+,,,,Cardiff City,22,2,1,2
+,,,,Coventry City,34,6,1,4
+,,,,Liverpool,54,13,5,13
+,,,,Manchester City,40,13,8,13
+,,,,Newcastle,93,27,13,27
+,,,,West Ham,24,7,1,7
+1222,Nicklas Bendtner,DEN,1988,Arsenal,107,24,11,23
+,,,,Sunderland,28,8,5,7
+1223,Thievy Bifouma,CGO,1992,West Brom,6,2,0,2
+1224,Cala,ESP,1989,Cardiff City,7,2,0,2
+1225,Geoff Cameron,USA,1985,Stoke City,37,2,1,2
+1226,Curtis Davies,SLE,1985,Aston Villa,49,3,1,3
+,,,,Hull City,37,2,1,2
+,,,,West Brom,33,2,0,2
+1227,Matty Fryatt,ENG,1986,Hull City,10,2,0,2
+1228,Pablo Hernández,ESP,1985,Swansea City,57,5,13,5
+1229,Stephen Ireland,IRL,1986,Aston Villa,24,1,3,1
+,,,,Manchester City,114,16,16,16
+,,,,Stoke City,25,2,2,2
+1230,Robert Koren,SVN,1980,Hull City,22,2,0,2
+,,,,West Brom,35,1,2,1
+1231,Roland Lamah,BEL,1987,Swansea City,9,2,2,2
+1232,Michu,ESP,1986,Swansea City,52,20,4,20
+1233,Youssouf Mulumbu,COD,1987,West Brom,134,12,9,12
+1234,Bryan Oviedo,CRC,1990,Everton,9,2,2,2
+1235,Scott Parker,ENG,1980,Charlton Athletic,106,8,7,6
+,,,,Chelsea,11,1,0,1
+,,,,Fulham,29,2,1,2
+,,,,Newcastle,55,4,2,4
+,,,,West Ham,109,9,8,9
+1236,Hugo Rodallega,COL,1985,Fulham,42,5,3,5
+,,,,Wigan Athletic,112,24,9,23
+1237,Yannick Sagbo,CIV,1988,Hull City,28,2,1,2
+1238,Ricardo Vaz Tê,POR,1986,Bolton,22,3,4,3
+,,,,West Ham,32,5,4,5
+1239,Jozy Altidore,USA,1989,Hull City,28,1,3,1
+,,,,Sunderland,31,1,1,1
+1240,Fernando Amorebieta,VEN,1985,Fulham,23,1,0,1
+1241,Barry Bannan,SCO,1989,Aston Villa,28,1,2,0
+,,,,Crystal Palace,15,1,1,1
+1242,Asmir Begović,BIH,1987,Stoke City,32,1,0,1
+1243,Kim Bo-kyung,KOR,1989,Cardiff City,28,1,0,1
+1244,Vlad Chiricheș,ROU,1989,Tottenham,17,1,0,1
+1245,Chris David,NED,1993,Fulham,1,1,0,1
+1246,Guy Demel,CIV,1981,West Ham,32,1,0,1
+1247,Johan Elmander,SWE,1981,Bolton,92,18,9,18
+,,,,Norwich City,29,1,4,1
+1248,Marvin Emnes,NED,1988,Swansea City,7,1,0,1
+1249,Patrice Evra,FRA,1981,Manchester Utd,126,7,11,7
+1250,Jon Flanagan,ENG,1993,Liverpool,23,1,1,1
+1251,Danny Gabbidon,WAL,1979,Crystal Palace,23,1,0,1
+1252,Sam Gallagher,ENG,1995,Southampton,18,1,0,1
+1253,Serge Gnabry,GER,1995,Arsenal,8,1,0,1
+1254,John Heitinga,NED,1983,Everton,57,2,0,2
+,,,,Fulham,14,1,1,1
+1255,Grant Holt,ENG,1981,Aston Villa,10,1,0,1
+,,,,Norwich City,70,23,5,20
+1256,Lewis Holtby,GER,1990,Fulham,13,1,3,1
+,,,,Tottenham,13,1,0,1
+1257,Kenwyne Jones,TRI,1984,Cardiff City,11,1,1,1
+,,,,Stoke City,81,13,2,13
+,,,,Sunderland,94,26,11,25
+1258,Phil Jones,ENG,1992,Manchester Utd,55,2,4,2
+1259,Alexander Kačaniklić,SWE,1991,Fulham,43,5,2,5
+1260,Diego Lugano,URU,1980,West Brom,9,1,0,1
+1261,Antonio Luna,ESP,1991,Aston Villa,17,1,0,1
+1262,Adrian Mariappa,JAM,1986,Crystal Palace,24,1,1,1
+,,,,Reading,29,1,0,1
+1263,Mats Møller Dæhli,NOR,1995,Cardiff City,13,1,0,1
+1264,Craig Noone,ENG,1987,Cardiff City,17,1,1,1
+1265,Stuart O'Keefe,ENG,1991,Crystal Palace,12,1,0,1
+1266,John O'Shea,IRL,1981,Manchester Utd,137,10,5,10
+,,,,Sunderland,67,3,0,3
+1267,John Obi Mikel,NGA,1987,Chelsea,24,1,1,1
+1268,Jermaine Pennant,ENG,1983,Arsenal,5,3,1,3
+,,,,Birmingham City,38,2,6,2
+,,,,Leeds United,36,2,6,2
+,,,,Liverpool,52,3,6,3
+,,,,Stoke City,37,4,8,4
+1269,Steven Pienaar,RSA,1982,Everton,176,21,29,21
+1270,Erik Pieters,NED,1988,Stoke City,36,1,2,1
+1271,Anthony Pilkington,IRL,1988,Norwich City,75,14,5,14
+1272,Liam Ridgewell,ENG,1984,Aston Villa,68,7,1,7
+,,,,Birmingham City,102,8,4,8
+,,,,West Brom,46,2,1,2
+1273,Liam Rosenior,ENG,1984,Hull City,29,1,2,1
+1274,Bryan Ruiz,CRC,1985,Fulham,68,8,13,8
+1275,Bacary Sagna,FRA,1983,Arsenal,118,4,11,4
+1276,Philippe Senderos,SUI,1985,Arsenal,37,4,0,4
+,,,,Fulham,33,2,2,2
+1277,Ricky van Wolfswinkel,NED,1989,Norwich City,25,1,1,1
+1278,Claudio Yacob,ARG,1987,West Brom,27,1,0,1
+1279,Adam le Fondre,ENG,1986,Reading,34,12,1,9
+1280,Carlos Tevez,ARG,1984,Manchester City,113,58,24,46
+,,,,Manchester Utd,63,19,9,19
+,,,,West Ham,26,7,3,6
+1281,Clint Dempsey,USA,1983,Fulham,184,50,15,48
+,,,,Tottenham,29,7,4,7
+1282,Shinji Kagawa,JPN,1989,Manchester Utd,20,6,3,6
+1283,Franco Di Santo,ARG,1989,Blackburn,22,1,1,1
+,,,,Wigan Athletic,92,13,5,13
+1284,Gervinho,CIV,1987,Arsenal,46,9,9,9
+1285,Jimmy Kébé,MLI,1984,Reading,18,5,1,5
+1286,Mladen Petrić,CRO,1981,Fulham,23,5,1,4
+1287,Pavel Pogrebnyak,RUS,1983,Fulham,12,6,0,6
+,,,,Reading,29,5,0,5
+1288,Adel Taarabt,MAR,1989,QPR,58,7,7,7
+1289,Emmerson Boyce,BRB,1979,Wigan Athletic,113,11,2,11
+1290,Zoltán Gera,HUN,1979,Fulham,86,5,4,5
+,,,,West Brom,69,12,6,12
+1291,Djibril Cissé,FRA,1981,Liverpool,49,13,2,10
+,,,,QPR,26,9,0,9
+,,,,Sunderland,35,10,0,9
+1292,Damien Duff,IRL,1979,Blackburn,112,21,15,21
+,,,,Chelsea,81,14,20,14
+,,,,Fulham,115,15,15,15
+,,,,Newcastle,52,4,2,4
+1293,Garath McCleary,JAM,1987,Reading,31,3,2,3
+1294,Luke Moore,ENG,1986,Aston Villa,80,14,2,13
+,,,,Swansea City,37,5,2,5
+,,,,West Brom,21,1,0,1
+1295,Rafael,BRA,1990,Manchester Utd,52,5,4,5
+1296,Michael Turner,ENG,1983,Hull City,38,4,0,4
+,,,,Norwich City,26,3,0,3
+,,,,Sunderland,29,2,0,2
+1297,Chris Baird,NIR,1982,Fulham,48,4,1,4
+1298,Alexander Büttner,NED,1989,Manchester Utd,5,2,1,2
+1299,Jack Collison,WAL,1988,West Ham,59,7,4,7
+1300,José Enrique,ESP,1986,Liverpool,29,2,4,2
+1301,Marc-Antoine Fortuné,FRA,1981,West Brom,80,11,6,11
+1302,Javi García,ESP,1987,Manchester City,24,2,0,2
+1303,Ryan Giggs,WAL,1973,Manchester Utd,620,109,162,107
+1304,Noel Hunt,IRL,1982,Reading,24,2,0,2
+1305,Jermaine Jenas,ENG,1983,Newcastle,94,9,7,9
+,,,,QPR,12,2,0,2
+,,,,Tottenham,135,21,17,21
+1306,Jamie Mackie,SCO,1985,QPR,60,9,2,9
+1307,Callum McManaman,ENG,1991,Wigan Athletic,20,2,0,2
+1308,Charles N'Zogbia,FRA,1986,Aston Villa,51,4,8,4
+,,,,Newcastle,82,9,11,9
+,,,,Wigan Athletic,83,15,12,15
+1309,Joey O'Brien,IRL,1986,West Ham,33,2,4,2
+1310,Iván Ramis,ESP,1984,Wigan Athletic,16,2,0,2
+1311,Ron Vlaar,NED,1985,Aston Villa,27,2,0,2
+1312,Anderson,BRA,1988,Manchester Utd,59,5,6,5
+1313,Benoît Assou-Ekotto,CMR,1984,Tottenham,79,4,6,4
+1314,Jean Beausejour,CHI,1984,Birmingham City,17,2,0,2
+,,,,Wigan Athletic,34,1,7,1
+1315,Elliott Bennett,ENG,1988,Norwich City,56,2,7,2
+1316,Gaël Bigirimana,BDI,1993,Newcastle,13,1,0,1
+1317,Jay Bothroyd,ENG,1982,Blackburn,11,1,0,1
+,,,,Charlton Athletic,18,2,0,2
+,,,,QPR,25,3,1,3
+1318,Gary Caldwell,SCO,1982,Wigan Athletic,77,6,1,6
+1319,Ashley Cole,ENG,1980,Arsenal,112,8,9,8
+,,,,Chelsea,119,7,6,7
+1320,Carlos Cuéllar,ESP,1981,Aston Villa,36,2,1,2
+,,,,Sunderland,26,1,2,1
+1321,Urby Emanuelson,NED,1986,Fulham,13,1,0,1
+1322,Roger Espinoza,HON,1986,Wigan Athletic,12,1,2,1
+1323,Rio Ferdinand,ENG,1978,Leeds United,23,2,0,2
+,,,,Manchester Utd,133,7,2,7
+,,,,West Ham,15,2,0,2
+1324,Maynor Figueroa,HON,1983,Wigan Athletic,139,4,6,4
+1325,Danny Fox,SCO,1986,Burnley,14,1,1,1
+,,,,Southampton,20,1,1,1
+1326,William Gallas,FRA,1977,Arsenal,101,12,0,12
+,,,,Chelsea,130,12,3,12
+,,,,Tottenham,19,1,0,1
+1327,Darron Gibson,IRL,1987,Everton,34,2,3,2
+,,,,Manchester Utd,18,3,2,3
+1328,Kaspars Gorkšs,LVA,1981,Reading,14,1,0,1
+1329,Esteban Granero,ESP,1987,QPR,24,1,1,1
+1330,Danny Guthrie,ENG,1987,Newcastle,40,3,3,2
+,,,,Reading,21,1,1,1
+1331,Ángelo Henríquez,CHI,1994,Wigan Athletic,4,1,0,1
+1332,Brett Holman,AUS,1984,Aston Villa,27,1,3,1
+1333,Simeon Jackson,CAN,1987,Norwich City,35,4,2,4
+1334,Kei Kamara,SLE,1984,Norwich City,11,1,1,1
+1335,Jem Karacan,TUR,1989,Reading,21,1,1,1
+1336,Giorgos Karagounis,GRE,1977,Fulham,25,1,0,1
+1337,Mikele Leigertwood,ATG,1982,Crystal Palace,20,1,0,1
+,,,,Reading,30,1,0,1
+1338,Marko Marin,GER,1989,Chelsea,6,1,1,1
+1339,Sylvain Marveaux,FRA,1986,Newcastle,22,1,4,1
+1340,Steve Morison,WAL,1983,Norwich City,53,10,4,10
+1341,Nani,POR,1986,Manchester Utd,135,26,43,26
+1342,Ryan Nelsen,NZL,1977,Blackburn,91,8,4,8
+,,,,QPR,21,1,0,1
+1343,Gary O'Neil,ENG,1983,Middlesbrough,29,4,1,4
+,,,,Portsmouth,98,11,8,11
+,,,,West Ham,24,1,3,1
+1344,Michael Owen,ENG,1979,Liverpool,216,118,30,107
+,,,,Manchester Utd,30,5,0,5
+,,,,Newcastle,68,26,1,23
+,,,,Stoke City,8,1,0,1
+1345,James Perch,ENG,1985,Newcastle,27,1,0,1
+1346,Nick Powell,ENG,1994,Manchester Utd,2,1,0,1
+1347,Sascha Riether,GER,1983,Fulham,35,1,4,1
+1348,Nuri Şahin,TUR,1988,Liverpool,7,1,1,1
+1349,Davide Santon,ITA,1991,Newcastle,31,1,2,1
+1350,Paul Scholes,ENG,1974,Manchester Utd,499,107,55,106
+1351,Itay Shechter,ISR,1987,Swansea City,18,1,0,1
+1352,Matthew Taylor,ENG,1981,Bolton,123,23,9,20
+,,,,Portsmouth,114,16,9,12
+,,,,West Ham,28,1,2,1
+1353,Dwight Tiendalli,NED,1985,Swansea City,14,1,0,1
+1354,Matt Upson,ENG,1979,Birmingham City,60,3,1,3
+,,,,Stoke City,15,2,0,2
+,,,,West Ham,62,4,0,4
+1355,David Vaughan,WAL,1983,Blackpool,35,2,2,2
+,,,,Sunderland,46,3,1,3
+1356,Nemanja Vidić,SRB,1981,Manchester Utd,169,15,3,15
+1357,Dean Whitehead,ENG,1982,Stoke City,63,3,1,3
+,,,,Sunderland,64,4,8,2
+1358,Shaun Wright-Phillips,ENG,1981,Chelsea,54,4,8,4
+,,,,Manchester City,156,27,19,27
+,,,,QPR,20,1,1,1
+1359,Yakubu Aiyegbeni,NGA,1982,Blackburn,30,17,2,13
+,,,,Everton,82,25,8,24
+,,,,Middlesbrough,71,25,10,18
+,,,,Portsmouth,67,29,6,23
+1360,Rafael van der Vaart,NED,1983,Tottenham,61,24,15,19
+1361,Heiðar Helguson,ISL,1977,Bolton,6,2,0,2
+,,,,Fulham,57,12,5,8
+,,,,QPR,16,8,2,6
+,,,,Watford,16,6,2,6
+1362,Ivan Klasnić,CRO,1980,Bolton,78,20,6,19
+1363,Kevin Davies,ENG,1977,Blackburn,21,1,2,1
+,,,,Bolton,316,68,45,63
+,,,,Southampton,107,19,8,19
+1364,Thomas Vermaelen,BEL,1985,Arsenal,62,13,2,13
+1365,Yossi Benayoun,ISR,1980,Arsenal,19,4,1,4
+,,,,Chelsea,7,1,0,1
+,,,,Liverpool,92,18,11,18
+,,,,West Ham,63,8,9,8
+1366,Leon Best,IRL,1986,Newcastle,29,10,2,10
+1367,Mark Davies,ENG,1988,Bolton,59,5,3,5
+1368,Kevin Doyle,IRL,1983,Reading,68,19,3,16
+,,,,Wolves,93,18,12,15
+1369,Chris Eagles,ENG,1985,Bolton,34,4,6,4
+,,,,Burnley,34,2,3,2
+,,,,Manchester Utd,2,1,0,1
+1370,Mauro Formica,ARG,1988,Blackburn,34,4,1,4
+1371,Luka Modrić,CRO,1985,Tottenham,127,13,15,12
+1372,Martin Petrov,BUL,1979,Bolton,59,7,11,3
+,,,,Manchester City,50,9,11,9
+1373,Stiliyan Petrov,BUL,1979,Aston Villa,148,9,7,9
+1374,Maxi Rodríguez,ARG,1981,Liverpool,57,15,4,15
+1375,Royston Drenthe,NED,1987,Everton,21,3,5,3
+1376,David Edwards,WAL,1986,Wolves,61,5,2,5
+1377,Matthew Etherington,ENG,1981,Stoke City,96,13,21,10
+,,,,Tottenham,23,1,3,1
+,,,,West Ham,64,7,6,7
+1378,Morten Gamst Pedersen,NOR,1981,Blackburn,260,34,39,34
+1379,Stephen Hunt,IRL,1981,Hull City,27,6,4,5
+,,,,Reading,72,9,9,7
+,,,,Wolves,44,6,3,3
+1380,Andrew Johnson,ENG,1981,Crystal Palace,37,21,3,11
+,,,,Everton,61,17,6,16
+,,,,Fulham,78,13,7,13
+1381,Robbie Keane,IRL,1980,Aston Villa,6,3,0,3
+,,,,Coventry City,31,12,4,12
+,,,,Leeds United,46,13,7,12
+,,,,Liverpool,19,5,4,5
+,,,,Tottenham,231,91,22,76
+,,,,West Ham,9,2,0,2
+1382,Danny Murphy,ENG,1977,Charlton Athletic,56,7,15,6
+,,,,Fulham,132,18,10,6
+,,,,Liverpool,153,25,24,20
+,,,,Tottenham,12,1,1,1
+1383,David N'Gog,FRA,1989,Bolton,33,3,4,3
+,,,,Liverpool,63,9,1,9
+1384,Nigel Reo-Coker,ENG,1984,Aston Villa,26,1,0,1
+,,,,Bolton,37,3,0,3
+,,,,West Ham,66,6,5,6
+1385,Louis Saha,FRA,1978,Everton,97,27,2,24
+,,,,Fulham,74,26,7,10
+,,,,Manchester Utd,86,28,9,17
+,,,,Newcastle,11,1,1,1
+,,,,Tottenham,10,3,1,3
+1386,Paul Scharner,AUT,1980,West Brom,62,7,3,7
+,,,,Wigan Athletic,116,14,6,14
+1387,Apostolos Vellios,GRE,1992,Everton,13,3,0,3
+1388,Antolín Alcaraz,PAR,1982,Wigan Athletic,59,3,1,3
+1389,Keith Andrews,IRL,1980,Blackburn,65,5,0,4
+,,,,West Brom,14,2,1,2
+1390,Ákos Buzsáky,HUN,1982,QPR,18,2,2,2
+1391,Tim Cahill,AUS,1979,Everton,226,56,22,56
+1392,Rory Delap,IRL,1976,Derby County,67,11,4,11
+,,,,Southampton,92,5,8,5
+,,,,Stoke City,97,6,5,6
+,,,,Sunderland,6,1,0,1
+1393,Ji Dong-won,KOR,1991,Sunderland,19,2,2,2
+1394,David Dunn,ENG,1979,Birmingham City,47,6,5,5
+,,,,Blackburn,193,31,16,23
+1395,David Goodwillie,SCO,1989,Blackburn,20,2,0,2
+1396,Park Ji-sung,KOR,1981,Manchester Utd,134,19,18,19
+1397,Dirk Kuyt,NED,1980,Liverpool,208,51,27,43
+1398,Leroy Lita,ENG,1984,Reading,47,8,4,8
+,,,,Swansea City,16,2,1,2
+1399,Florent Malouda,FRA,1980,Chelsea,149,35,20,35
+1400,Raul Meireles,POR,1983,Chelsea,28,2,3,2
+,,,,Liverpool,33,5,5,5
+1401,Jamie O'Hara,ENG,1986,Portsmouth,26,2,4,2
+,,,,Tottenham,32,2,0,2
+,,,,Wolves,33,5,2,5
+1402,Rubén Rochina,ESP,1991,Blackburn,18,2,0,2
+1403,Christopher Samba,CGO,1984,Blackburn,161,16,6,16
+1404,André Santos,BRA,1983,Arsenal,15,2,0,2
+1405,Tommy Smith,ENG,1980,Portsmouth,16,1,1,1
+,,,,QPR,17,2,0,2
+,,,,Watford,54,3,6,3
+1406,Ryan Taylor,ENG,1984,Newcastle,31,2,3,2
+,,,,Wigan Athletic,45,6,5,6
+1407,Stephen Warnock,ENG,1981,Aston Villa,35,2,2,2
+,,,,Blackburn,87,5,8,5
+,,,,Liverpool,20,1,0,1
+1408,David Wheater,ENG,1987,Bolton,24,2,2,2
+,,,,Middlesbrough,68,5,1,5
+1409,Luke Young,ENG,1979,Aston Villa,57,2,1,2
+,,,,Charlton Athletic,97,4,4,4
+,,,,Middlesbrough,35,1,1,1
+,,,,QPR,23,2,1,2
+1410,Andrey Arshavin,RUS,1981,Arsenal,98,23,20,22
+1411,Leon Barnett,ENG,1985,Norwich City,17,1,1,1
+1412,José Bosingwa,POR,1982,Chelsea,61,3,5,3
+1413,Dedryck Boyata,BEL,1990,Bolton,14,1,0,1
+1414,Titus Bramble,ENG,1981,Ipswich Town,26,1,0,1
+,,,,Newcastle,43,3,2,3
+,,,,Sunderland,8,1,0,1
+,,,,Wigan Athletic,96,5,1,5
+1415,Wes Brown,ENG,1979,Manchester Utd,65,3,2,3
+,,,,Sunderland,20,1,0,1
+1416,DJ Campbell,ENG,1981,Blackpool,31,13,1,13
+,,,,QPR,11,1,0,1
+1417,Sebastián Coates,URU,1990,Liverpool,7,1,0,1
+1418,Albert Crusat,ESP,1982,Wigan Athletic,15,1,0,1
+1419,Shaun Derry,ENG,1977,QPR,29,1,0,1
+1420,Samba Diakité,MLI,1989,QPR,9,1,0,1
+1421,Mahamadou Diarra,MLI,1981,Fulham,11,1,1,1
+1422,Richard Dunne,IRL,1979,Aston Villa,63,4,0,4
+,,,,Manchester City,136,7,3,7
+1423,Sylvan Ebanks-Blake,ENG,1986,Wolves,76,10,6,9
+1424,Alejandro Faurlín,ARG,1986,QPR,20,1,0,1
+1425,Magaye Gueye,FRA,1990,Everton,17,1,2,1
+1426,Thierry Henry,FRA,1977,Arsenal,258,175,74,151
+1427,Chris Herd,AUS,1989,Aston Villa,19,1,0,1
+1428,Emile Heskey,ENG,1978,Aston Villa,92,9,4,9
+,,,,Birmingham City,68,14,8,14
+,,,,Leicester City,123,33,17,26
+,,,,Liverpool,150,39,19,36
+,,,,Wigan Athletic,82,15,5,15
+1429,Tim Howard,USA,1979,Everton,38,1,0,1
+1430,Salomon Kalou,CIV,1985,Chelsea,156,37,23,37
+1431,Eric Lichaj,USA,1988,Aston Villa,10,1,1,1
+1432,Fabrice Muamba,ENG,1988,Birmingham City,37,2,1,2
+,,,,Bolton,92,3,1,3
+1433,Andrea Orlandi,ESP,1984,Swansea City,3,1,0,1
+1434,Roman Pavlyuchenko,RUS,1981,Tottenham,78,21,7,21
+1435,Darren Pratley,JAM,1985,Bolton,25,1,0,1
+1436,Steven Reid,IRL,1981,Blackburn,62,6,6,6
+,,,,West Brom,45,2,7,2
+1437,Sam Ricketts,WAL,1981,Bolton,20,1,1,1
+1438,Orlando Sá,POR,1988,Fulham,7,1,0,1
+1439,Stefan Savić,MNE,1991,Manchester City,11,1,0,1
+1440,Ryan Shotton,ENG,1988,Stoke City,23,1,1,1
+1441,Alexandre Song,CMR,1987,Arsenal,122,7,14,7
+1442,Grétar Steinsson,ISL,1982,Bolton,83,4,5,4
+1443,Denis Stracqualursi,ARG,1987,Everton,20,1,1,1
+1444,Taye Taiwo,NGA,1985,QPR,15,1,2,1
+1445,Somen Tchoyi,CMR,1983,West Brom,41,7,1,7
+1446,Jerome Thomas,ENG,1983,Charlton Athletic,69,7,6,6
+,,,,West Brom,62,4,6,4
+1447,Simon Vukčević,MNE,1986,Blackburn,7,1,1,1
+1448,Glenn Whelan,IRL,1984,Stoke City,89,4,4,4
+1449,Aaron Wilbraham,ENG,1979,Norwich City,11,1,1,1
+1450,Ronald Zubar,FRA,1985,Wolves,53,3,2,3
+1451,Asamoah Gyan,GHA,1985,Sunderland,31,10,4,10
+1452,Jermaine Beckford,JAM,1983,Everton,32,8,2,8
+1453,Peter Løvenkrands,DEN,1980,Newcastle,37,9,3,9
+1454,Frédéric Piquionne,FRA,1978,Portsmouth,34,5,2,5
+,,,,West Ham,34,6,3,5
+1455,Gary Taylor-Fletcher,ENG,1981,Blackpool,31,6,4,6
+1456,Marlon Harewood,ENG,1979,Aston Villa,23,5,0,5
+,,,,Blackpool,16,5,1,5
+,,,,Nottingham,23,1,1,1
+,,,,West Ham,69,17,5,15
+1457,Nikola Kalinić,CRO,1988,Blackburn,44,7,2,7
+1458,Jason Roberts,GRN,1978,Blackburn,124,24,15,24
+,,,,Portsmouth,10,1,0,1
+,,,,West Brom,32,3,1,3
+,,,,Wigan Athletic,34,8,3,7
+1459,Luke Varney,ENG,1982,Blackpool,30,5,3,5
+1460,Nikola Žigić,SRB,1980,Birmingham City,25,5,3,5
+1461,Lee Bowyer,ENG,1977,Birmingham City,64,9,3,9
+,,,,Leeds United,203,38,26,38
+,,,,Newcastle,79,6,6,6
+,,,,West Ham,15,4,2,4
+1462,Simon Davies,WAL,1979,Everton,30,1,1,1
+,,,,Fulham,114,13,19,13
+,,,,Tottenham,97,13,10,13
+1463,Brett Emerton,AUS,1979,Blackburn,187,13,26,13
+1464,Ricardo Fuller,JAM,1979,Portsmouth,31,1,1,1
+,,,,Stoke City,97,18,6,16
+1465,Benjani,ZIM,1978,Blackburn,18,3,0,3
+,,,,Manchester City,21,4,1,4
+,,,,Portsmouth,70,19,6,19
+1466,Michael Essien,GHA,1982,Chelsea,149,17,9,17
+1467,Victor Obinna,NGA,1987,West Ham,25,3,3,3
+1468,Alex,BRA,1982,Chelsea,83,7,2,7
+1469,Alex Baptiste,ENG,1986,Blackpool,21,2,0,2
+1470,Valon Behrami,SUI,1985,West Ham,58,4,1,4
+1471,Diniyar Bilyaletdinov,RUS,1985,Everton,49,8,3,8
+1472,Abou Diaby,FRA,1986,Arsenal,108,14,10,14
+1473,Sylvain Distin,FRA,1977,Everton,38,2,0,2
+,,,,Manchester City,113,5,0,5
+1474,George Elokobi,CMR,1986,Wolves,27,2,2,2
+1475,Dickson Etuhu,NGA,1982,Fulham,49,3,2,3
+,,,,Sunderland,20,1,1,1
+1476,Kevin Foley,IRL,1984,Wolves,33,2,2,2
+1477,Danny Higginbotham,GIB,1978,Derby County,37,1,0,0
+,,,,Southampton,21,1,0,1
+,,,,Stoke City,62,4,4,3
+,,,,Sunderland,21,3,0,3
+1478,Thomas Hitzlsperger,GER,1982,Aston Villa,98,8,13,8
+,,,,West Ham,11,2,4,2
+1479,Stuart Holden,USA,1985,Bolton,26,2,2,2
+1480,Roger Johnson,ENG,1983,Birmingham City,38,2,1,2
+1481,Diomansy Kamara,SEN,1980,Fulham,59,12,1,12
+,,,,Portsmouth,25,4,0,4
+,,,,West Brom,26,1,2,1
+1482,Sotirios Kyrgiakos,GRE,1979,Liverpool,30,3,0,3
+1483,Nenad Milijaš,SRB,1983,Wolves,42,4,6,4
+1484,Carlos Vela,MEX,1989,Arsenal,29,3,0,3
+,,,,West Brom,8,2,1,2
+1485,Patrick Vieira,FRA,1976,Arsenal,279,28,33,28
+,,,,Manchester City,28,3,1,3
+1486,Boudewijn Zenden,NED,1976,Chelsea,43,4,7,4
+,,,,Liverpool,7,2,0,2
+,,,,Middlesbrough,67,9,5,8
+,,,,Sunderland,47,4,3,4
+1487,Robbie Blake,ENG,1976,Birmingham City,11,2,0,1
+,,,,Bolton,8,1,0,1
+,,,,Bradford City,49,6,1,3
+,,,,Burnley,31,2,3,2
+1488,John Carew,NOR,1979,Aston Villa,103,37,9,35
+,,,,Stoke City,10,1,1,1
+1489,Tamir Cohen,ISR,1984,Bolton,49,6,3,6
+1490,Manuel da Costa,MAR,1986,West Ham,31,3,0,3
+1491,Simon Cox,IRL,1987,West Brom,19,1,0,1
+1492,Jody Craddock,ENG,1975,Sunderland,55,2,0,2
+,,,,Wolves,80,7,3,7
+1493,Nathan Delfouneso,ENG,1991,Aston Villa,20,2,0,2
+1494,Johan Djourou,SUI,1987,Arsenal,22,1,0,1
+1495,Neal Eardley,WAL,1988,Blackpool,31,1,0,1
+1496,Emmanuel Eboué,CIV,1983,Arsenal,66,5,6,4
+1497,Ian Evatt,ENG,1981,Blackpool,38,1,3,1
+1498,Fábio,BRA,1990,Manchester Utd,11,1,0,1
+1499,Keith Fahey,IRL,1983,Birmingham City,24,1,1,1
+1500,Abdoulaye Faye,SEN,1978,Bolton,59,3,1,3
+,,,,Newcastle,22,1,0,1
+,,,,Stoke City,81,6,0,6
+1501,Gaël Givet,FRA,1981,Blackburn,63,3,2,3
+1502,Steve Gohouri,CIV,1981,Wigan Athletic,32,2,1,2
+1503,Elliot Grandin,FRA,1987,Blackpool,23,1,3,1
+1504,Adlène Guedioura,ALG,1985,Wolves,24,2,1,2
+1505,Alexander Hleb,BLR,1981,Arsenal,89,7,10,7
+,,,,Birmingham City,19,1,2,1
+1506,Aaron Hughes,NIR,1979,Fulham,38,1,0,1
+,,,,Newcastle,84,4,3,4
+1507,Pablo Ibáñez,ESP,1981,West Brom,10,1,0,1
+1508,Gonzalo Jara,CHI,1985,West Brom,29,1,0,1
+1509,David Jones,ENG,1984,Derby County,14,1,0,1
+,,,,Wolves,32,2,2,2
+1510,Nigel de Jong,NED,1984,Manchester City,32,1,1,1
+1511,Gaël Kakuta,COD,1991,Fulham,7,1,0,1
+1512,Zat Knight,ENG,1980,Aston Villa,40,2,1,2
+,,,,Bolton,69,2,0,2
+,,,,Fulham,58,3,0,3
+1513,Federico Macheda,ITA,1991,Manchester Utd,16,4,2,4
+1514,Phil Neville,ENG,1977,Everton,103,4,8,4
+,,,,Manchester Utd,112,5,1,5
+1515,Nedum Onuoha,ENG,1986,Manchester City,49,3,3,3
+,,,,Sunderland,31,1,1,1
+1516,Brett Ormerod,ENG,1976,Blackpool,19,1,2,1
+,,,,Southampton,71,11,6,11
+1517,Kevin Phillips,ENG,1973,Aston Villa,23,4,4,4
+,,,,Birmingham City,33,5,0,5
+,,,,Southampton,64,23,4,22
+,,,,Sunderland,139,61,16,51
+1518,Cristian Riveros,PAR,1982,Sunderland,12,1,0,1
+1519,Conor Sammon,IRL,1986,Wigan Athletic,7,1,0,1
+1520,Tuncay Şanlı,TUR,1982,Middlesbrough,67,15,6,15
+,,,,Stoke City,44,5,4,5
+1521,Freddie Sears,ENG,1989,West Ham,18,2,0,2
+1522,Jonathan Spector,USA,1986,West Ham,14,1,0,1
+1523,Sébastien Squillaci,FRA,1980,Arsenal,22,1,0,1
+1524,Ronnie Stam,NED,1984,Wigan Athletic,25,1,0,1
+1525,Cheick Tioté,CIV,1986,Newcastle,26,1,1,1
+1526,Jelle Van Damme,BEL,1983,Wolves,6,1,1,1
+1527,Marc Wilson,IRL,1987,Stoke City,28,1,1,1
+1528,Aruna Dindane,CIV,1980,Portsmouth,19,8,2,7
+1529,Graham Alexander,SCO,1971,Burnley,33,7,1,1
+1530,Alessandro Diamanti,ITA,1983,West Ham,27,7,3,3
+1531,Jimmy Bullard,ENG,1978,Fulham,39,6,7,5
+,,,,Hull City,14,5,0,1
+,,,,Wigan Athletic,36,4,4,4
+1532,Guillermo Franco,MEX,1976,West Ham,23,5,3,5
+1533,James McFadden,SCO,1983,Birmingham City,48,9,7,5
+,,,,Everton,86,11,2,11
+1534,Michael Ballack,GER,1976,Chelsea,105,16,10,14
+1535,Denílson,BRA,1988,Arsenal,57,7,8,7
+1536,Wade Elliott,ENG,1978,Burnley,38,4,4,4
+1537,Ilan,BRA,1980,West Ham,11,4,0,4
+1538,Martin Paterson,NIR,1987,Burnley,23,4,2,4
+1539,Eduardo da Silva,CRO,1983,Arsenal,41,8,7,8
+1540,Steven Thompson,SCO,1978,Burnley,20,4,0,4
+1541,James Beattie,ENG,1978,Everton,76,13,6,9
+,,,,Southampton,186,68,24,58
+,,,,Stoke City,38,10,4,8
+1542,Nadir Belhadj,ALG,1982,Portsmouth,48,5,5,5
+1543,Christian Benítez,ECU,1986,Birmingham City,30,3,5,3
+1544,Kevin-Prince Boateng,GHA,1987,Portsmouth,22,3,2,2
+1545,Geovanni,BRA,1980,Hull City,60,11,0,10
+,,,,Manchester City,19,3,1,3
+1546,El Hadji Diouf,SEN,1981,Blackburn,40,4,2,4
+,,,,Bolton,114,21,16,19
+,,,,Liverpool,29,3,2,3
+1547,Jan Vennegoor of Hesselink,NED,1978,Hull City,31,3,2,3
+1548,Dave Kitson,ENG,1980,Reading,47,12,4,12
+,,,,Stoke City,18,3,1,3
+1549,Erik Nevland,NOR,1977,Fulham,52,9,6,9
+1550,Roque Santa Cruz,PAR,1981,Blackburn,57,23,7,23
+,,,,Manchester City,19,3,0,3
+1551,Michael Brown,ENG,1977,Portsmouth,24,2,4,2
+,,,,Tottenham,41,2,4,2
+1552,Deco,POR,1977,Chelsea,43,5,4,5
+1553,Landon Donovan,USA,1982,Everton,10,2,3,2
+1554,Craig Fagan,ENG,1982,Hull City,47,5,5,4
+1555,Caleb Folan,IRL,1982,Hull City,23,3,0,3
+,,,,Wigan Athletic,13,2,0,2
+1556,Nwankwo Kanu,NGA,1976,Arsenal,119,30,18,29
+,,,,Portsmouth,101,17,8,17
+,,,,West Brom,53,7,3,7
+1557,Ledley King,ENG,1980,Tottenham,155,10,6,10
+1558,Radoslav Kováč,CZE,1979,West Ham,40,3,2,3
+1559,Andy Reid,IRL,1982,Charlton Athletic,16,2,0,2
+,,,,Sunderland,66,4,12,4
+,,,,Tottenham,13,1,1,1
+1560,Mamady Sidibé,MLI,1979,Stoke City,46,5,3,5
+1561,Hassan Yebda,ALG,1984,Portsmouth,18,2,0,1
+1562,Kamil Zayatte,GUI,1985,Hull City,55,3,2,3
+1563,Alberto Aquilani,ITA,1984,Liverpool,18,1,6,1
+1564,Will Atkinson,ENG,1988,Hull City,2,1,0,1
+1565,David Bentley,ENG,1984,Blackburn,102,13,17,13
+,,,,Norwich City,26,2,3,2
+,,,,Tottenham,40,2,3,2
+1566,André Bikey,CMR,1985,Burnley,28,1,0,1
+,,,,Reading,22,3,0,3
+1567,Luís Boa Morte,POR,1977,Fulham,151,26,24,26
+,,,,Southampton,14,1,1,1
+,,,,West Ham,15,2,2,2
+1568,George Boateng,NED,1975,Aston Villa,103,4,1,4
+,,,,Coventry City,46,5,6,5
+,,,,Hull City,29,1,1,1
+,,,,Middlesbrough,119,7,7,7
+1569,Steven Caldwell,SCO,1980,Burnley,13,1,0,1
+,,,,Leeds United,13,1,1,1
+,,,,Newcastle,14,1,0,1
+1570,Pascal Chimbonda,FRA,1979,Blackburn,24,1,1,1
+,,,,Tottenham,65,3,8,3
+,,,,Wigan Athletic,37,2,3,2
+1571,Vedran Ćorluka,CRO,1986,Manchester City,3,1,0,1
+,,,,Tottenham,29,1,2,1
+1572,Mark Cullen,ENG,1992,Hull City,3,1,0,1
+1573,Andy Dawson,ENG,1978,Hull City,60,2,3,2
+1574,Salif Diao,SEN,1977,Liverpool,26,1,1,1
+,,,,Stoke City,16,1,1,1
+1575,David Elm,SWE,1983,Fulham,10,1,1,1
+1576,Julien Faubert,FRA,1983,West Ham,33,1,3,1
+1577,Ricardo Gardner,JAM,1978,Bolton,113,10,7,10
+1578,Javier Garrido,ESP,1985,Manchester City,22,2,1,2
+1579,Kamel Ghilas,ALG,1984,Hull City,13,1,1,1
+1580,Jonathan Greening,ENG,1979,Fulham,23,1,1,1
+,,,,Middlesbrough,99,4,4,4
+,,,,West Brom,72,4,5,4
+1581,Eiður Guðjohnsen,ISL,1978,Chelsea,186,54,27,53
+,,,,Tottenham,11,1,0,1
+1582,Zavon Hines,ENG,1988,West Ham,13,1,0,1
+1583,Hermann Hreiðarsson,ISL,1974,Charlton Athletic,67,3,4,3
+,,,,Crystal Palace,30,2,0,2
+,,,,Ipswich Town,74,2,5,2
+,,,,Portsmouth,72,6,1,6
+,,,,Wimbledon,24,1,0,1
+1584,Luis Jiménez,CHI,1984,West Ham,11,1,2,0
+1585,Andy Keogh,IRL,1986,Wolves,13,1,1,1
+1586,Kevin Kilbane,IRL,1977,Everton,68,4,4,4
+,,,,Hull City,21,1,1,1
+,,,,Sunderland,108,8,5,8
+,,,,Wigan Athletic,66,2,7,2
+1587,Jason Koumas,WAL,1979,West Brom,32,4,5,4
+,,,,Wigan Athletic,38,2,4,1
+1588,Liam Lawrence,IRL,1981,Stoke City,45,4,5,3
+,,,,Sunderland,29,3,0,3
+1589,Stefan Maierhofer,AUT,1982,Wolves,8,1,0,1
+1590,Benni McCarthy,RSA,1977,Blackburn,109,37,6,24
+1591,Kevin McDonald,SCO,1988,Burnley,26,1,1,1
+1592,John Mensah,GHA,1982,Sunderland,16,1,0,1
+1593,Fran Mérida,ESP,1990,Arsenal,4,1,0,1
+1594,Steven Mouyokolo,CGO,1987,Hull City,21,1,0,1
+1595,Garry O'Connor,SCO,1983,Birmingham City,33,3,0,3
+1596,Seyi Olofinjana,NGA,1980,Hull City,19,1,0,1
+,,,,Stoke City,18,2,0,2
+1597,Wilson Palacios,HON,1984,Tottenham,33,1,1,1
+1598,Danny Pugh,ENG,1982,Stoke City,7,1,0,1
+1599,Jason Scotland,TRI,1979,Wigan Athletic,32,1,2,1
+1600,Mikaël Silvestre,FRA,1977,Arsenal,26,3,1,3
+,,,,Manchester Utd,146,6,12,6
+1601,Richard Stearman,ENG,1987,Wolves,16,1,0,1
+1602,John Utaka,NGA,1982,Portsmouth,65,7,6,7
+1603,James Vaughan,ENG,1988,Everton,32,7,0,7
+1604,Danny Webber,ENG,1981,Portsmouth,17,1,1,1
+,,,,Sheffield United,21,3,0,3
+1605,Joseph Yobo,NGA,1980,Everton,169,8,2,8
+1606,Robinho,BRA,1984,Manchester City,31,14,5,13
+1607,Amr Zaki,EGY,1983,Wigan Athletic,29,10,1,6
+1608,Obafemi Martins,NGA,1984,Newcastle,88,28,7,26
+1609,Roman Bednář,CZE,1983,West Brom,26,6,1,5
+1610,Elano,BRA,1981,Manchester City,62,14,12,8
+1611,Jô,BRA,1987,Everton,12,5,1,4
+,,,,Manchester City,9,1,2,1
+1612,Marlon King,JAM,1980,Hull City,20,5,2,3
+,,,,Middlesbrough,13,2,0,2
+,,,,Watford,13,4,1,3
+,,,,Wigan Athletic,15,1,0,0
+1613,Afonso Alves,BRA,1981,Middlesbrough,42,10,2,9
+1614,Felipe Caicedo,ECU,1988,Manchester City,17,4,0,4
+1615,Daniel Cousin,GAB,1977,Hull City,27,4,1,4
+1616,David Di Michele,ITA,1976,West Ham,30,4,3,4
+1617,Mido,EGY,1983,Middlesbrough,25,6,0,6
+,,,,Tottenham,48,14,6,13
+,,,,Wigan Athletic,12,2,0,1
+1618,Xabi Alonso,ESP,1981,Liverpool,143,14,17,12
+1619,Juliano Belletti,BRA,1976,Chelsea,43,5,1,5
+1620,Ishmael Miller,ENG,1987,West Brom,15,3,1,3
+1621,Albert Riera,ESP,1982,Liverpool,28,3,3,3
+,,,,Manchester City,15,1,0,1
+1622,Diego Tristán,ESP,1976,West Ham,14,3,1,3
+1623,Jérémie Aliadière,FRA,1983,Arsenal,3,1,0,1
+,,,,Middlesbrough,58,7,8,7
+1624,Dean Ashton,ENG,1983,Norwich City,16,7,3,6
+,,,,West Ham,46,15,0,15
+1625,Fábio Aurélio,BRA,1979,Liverpool,40,3,5,3
+1626,Henri Camara,SEN,1977,Southampton,13,4,0,4
+,,,,Wigan Athletic,69,20,4,19
+,,,,Wolves,30,7,3,7
+1627,Michael Chopra,ENG,1983,Newcastle,13,1,1,1
+,,,,Sunderland,39,8,0,7
+1628,Matt Derbyshire,ENG,1986,Blackburn,62,10,2,10
+1629,Manucho,ANG,1983,Hull City,13,2,0,2
+1630,Bernard Mendy,FRA,1981,Hull City,28,2,2,2
+1631,André Ooijer,NED,1974,Blackburn,32,2,2,2
+1632,Álvaro Arbeloa,ESP,1983,Liverpool,38,2,2,2
+1633,Ian Ashbee,ENG,1976,Hull City,31,1,1,1
+1634,Nick Barmby,ENG,1974,Everton,116,18,25,18
+,,,,Hull City,21,1,1,1
+,,,,Leeds United,19,4,2,4
+,,,,Liverpool,26,2,3,2
+,,,,Middlesbrough,42,8,8,8
+,,,,Tottenham,87,20,11,19
+1635,Chris Basham,ENG,1988,Bolton,11,1,0,1
+1636,Matthew Bates,ENG,1986,Middlesbrough,17,1,0,1
+1637,Craig Beattie,SCO,1984,West Brom,7,1,0,1
+1638,Valeri Bojinov,BUL,1986,Manchester City,8,1,1,1
+1639,Juan Carlos Menseguez,ARG,1984,West Brom,7,1,0,1
+1640,Ricardo Carvalho,POR,1978,Chelsea,113,7,3,7
+1641,Danny Collins,WAL,1980,Sunderland,94,3,3,3
+1642,Calum Davenport,ENG,1983,Tottenham,10,1,0,1
+,,,,West Ham,7,1,1,1
+1643,Sean Davis,ENG,1979,Fulham,52,8,3,8
+,,,,Portsmouth,71,3,4,3
+1644,Andrea Dossena,ITA,1981,Liverpool,16,1,0,1
+1645,David Edgar,CAN,1987,Newcastle,14,2,1,2
+1646,Ched Evans,WAL,1988,Manchester City,16,1,1,1
+1647,Gelson Fernandes,SUI,1986,Manchester City,43,3,0,3
+1648,Richard Garcia,AUS,1981,Hull City,23,1,1,1
+1649,David Healy,NIR,1979,Fulham,30,4,0,4
+,,,,Sunderland,10,1,1,1
+1650,Sami Hyypiä,FIN,1973,Liverpool,318,22,8,22
+1651,Olivier Kapo,FRA,1980,Birmingham City,26,5,0,4
+,,,,Wigan Athletic,19,1,1,1
+1652,Tugay Kerimoğlu,TUR,1970,Blackburn,212,11,13,11
+1653,Seol Ki-hyeon,KOR,1979,Fulham,4,1,0,1
+,,,,Reading,27,4,4,4
+1654,Martin Laursen,DEN,1977,Aston Villa,69,8,4,8
+1655,Lucas Leiva,BRA,1987,Liverpool,25,1,2,1
+1656,Steed Malbranque,FRA,1980,Fulham,172,32,33,26
+,,,,Sunderland,36,1,8,1
+,,,,Tottenham,62,6,6,6
+1657,Hayden Mullins,ENG,1979,West Ham,47,3,0,3
+1658,Lucas Neill,AUS,1978,Blackburn,134,5,3,4
+,,,,West Ham,34,1,1,1
+1659,Andy O'Brien,IRL,1979,Bolton,34,1,1,1
+,,,,Bradford City,36,1,0,1
+,,,,Newcastle,94,6,0,6
+1660,Emanuel Pogatetz,AUT,1983,Middlesbrough,86,4,6,4
+1661,Sébastien Puygrenier,FRA,1982,Bolton,7,1,0,1
+1662,Jay Simpson,ENG,1988,West Brom,13,1,0,1
+1663,Armand Traoré,SEN,1989,Portsmouth,19,1,0,1
+1664,Dean Windass,ENG,1969,Bradford City,62,13,4,13
+,,,,Hull City,5,1,0,1
+,,,,Middlesbrough,35,3,0,3
+1665,Jonathan Woodgate,ENG,1980,Leeds United,91,5,2,5
+,,,,Tottenham,46,2,0,2
+1666,Xisco,ESP,1986,Newcastle,5,1,0,1
+1667,Mikael Forssell,FIN,1981,Birmingham City,89,29,5,26
+,,,,Chelsea,32,5,2,5
+1668,Marcus Bent,ENG,1978,Charlton Athletic,43,3,2,3
+,,,,Crystal Palace,16,5,1,5
+,,,,Everton,55,7,4,7
+,,,,Ipswich Town,25,9,1,9
+,,,,Leicester City,33,9,3,9
+,,,,Wigan Athletic,31,7,2,7
+1669,Mark Viduka,AUS,1975,Leeds United,130,59,17,54
+,,,,Middlesbrough,72,26,8,26
+,,,,Newcastle,26,7,1,7
+1670,James Harper,ENG,1980,Reading,76,9,3,9
+1671,Darius Vassell,ENG,1980,Aston Villa,145,35,8,33
+,,,,Manchester City,95,17,11,17
+1672,Andriy Shevchenko,UKR,1976,Chelsea,47,9,7,8
+1673,Andriy Voronin,UKR,1979,Liverpool,19,5,2,5
+1674,Rolando Bianchi,ITA,1983,Manchester City,19,4,1,4
+1675,Brian McBride,USA,1972,Everton,8,4,1,4
+,,,,Fulham,140,32,8,32
+1676,Kenny Miller,SCO,1979,Derby County,30,4,1,4
+,,,,Wolves,25,2,1,2
+1677,Sulley Muntari,GHA,1984,Portsmouth,29,4,3,3
+1678,Antoine Sibierski,FRA,1974,Manchester City,92,11,6,10
+,,,,Newcastle,26,3,2,3
+,,,,Wigan Athletic,30,4,0,3
+1679,Nolberto Solano,PER,1974,Aston Villa,36,8,5,8
+,,,,Newcastle,217,37,51,31
+,,,,West Ham,23,4,1,4
+1680,Nicky Butt,ENG,1975,Birmingham City,24,3,0,3
+,,,,Manchester Utd,250,21,18,20
+,,,,Newcastle,84,5,4,5
+1681,Denny Landzaat,NED,1976,Wigan Athletic,52,5,1,4
+1682,Gary McSheffrey,ENG,1982,Birmingham City,32,3,3,0
+1683,Daryl Murphy,IRL,1983,Sunderland,46,4,3,4
+1684,Matt Oakley,ENG,1977,Derby County,19,3,0,3
+,,,,Southampton,183,12,9,12
+1685,Nicky Shorey,ENG,1981,Reading,73,4,14,4
+1686,Emanuel Villa,ARG,1982,Derby County,16,3,0,3
+1687,Julio Arca,ARG,1981,Middlesbrough,45,4,5,4
+,,,,Sunderland,73,4,11,4
+1688,Anton Ferdinand,ENG,1985,West Ham,58,4,2,4
+1689,Geremi,CMR,1978,Chelsea,59,4,5,4
+,,,,Middlesbrough,33,7,8,7
+,,,,Newcastle,27,2,7,2
+1690,Stelios Giannakopoulos,GRE,1974,Bolton,114,20,11,20
+1691,Owen Hargreaves,ENG,1981,Manchester Utd,23,2,2,2
+1692,Ívar Ingimarsson,ISL,1977,Reading,72,4,2,4
+1693,Michael Johnson,ENG,1988,Manchester City,23,2,2,2
+1694,Freddie Ljungberg,SWE,1977,Arsenal,198,46,26,46
+,,,,West Ham,25,2,3,2
+1695,Jay McEveley,SCO,1985,Derby County,29,2,0,2
+1696,Olof Mellberg,SWE,1977,Aston Villa,173,8,3,8
+1697,Émile Mpenza,BEL,1978,Manchester City,25,5,1,5
+1698,Claudio Pizarro,PER,1978,Chelsea,21,2,1,2
+1699,Alexey Smertin,RUS,1975,Fulham,15,2,1,2
+1700,Giles Barnes,JAM,1988,Derby County,21,1,1,1
+1701,Emre Belözoğlu,TUR,1980,Newcastle,58,5,8,4
+1702,Habib Beye,SEN,1977,Newcastle,29,1,2,1
+1703,Carlos Bocanegra,USA,1979,Fulham,101,8,0,8
+1704,Hameur Bouazza,ALG,1985,Fulham,20,1,1,1
+,,,,Watford,32,5,3,4
+1705,Wilfred Bouma,NED,1978,Aston Villa,38,1,1,1
+1706,Daniel Braaten,NOR,1982,Bolton,6,1,0,1
+1707,Caçapa,BRA,1976,Newcastle,19,1,0,1
+1708,Sol Campbell,ENG,1974,Arsenal,135,8,4,8
+,,,,Portsmouth,63,2,2,2
+,,,,Tottenham,90,10,2,10
+1709,Iván Campo,ESP,1974,Bolton,145,13,7,13
+1710,Lee Carsley,IRL,1974,Coventry City,21,2,1,1
+,,,,Derby County,56,2,1,1
+,,,,Everton,161,11,10,11
+1711,Kalifa Cissé,MLI,1984,Reading,22,1,1,1
+1712,Lassana Diarra,FRA,1985,Portsmouth,12,1,0,1
+1713,Robert Earnshaw,WAL,1981,Derby County,22,1,0,1
+,,,,West Brom,43,12,1,10
+1714,Kelvin Etuhu,NGA,1988,Manchester City,6,1,1,1
+1715,Anthony Gardner,ENG,1980,Tottenham,16,2,0,2
+1716,Gilberto,BRA,1976,Tottenham,6,1,0,1
+1717,Steve Howard,ENG,1976,Derby County,20,1,3,1
+1718,Ben Hutchinson,ENG,1987,Middlesbrough,8,1,0,1
+1719,Stern John,TRI,1976,Birmingham City,59,9,5,8
+,,,,Sunderland,1,1,0,1
+1720,Javier Mascherano,ARG,1984,Liverpool,25,1,1,1
+1721,Marek Matějovský,CZE,1981,Reading,14,1,0,1
+1722,Gavin McCann,ENG,1978,Aston Villa,82,3,2,3
+,,,,Bolton,31,1,0,1
+,,,,Sunderland,76,8,8,8
+1723,George McCartney,NIR,1981,West Ham,38,1,4,1
+1724,Tyrone Mears,JAM,1983,Derby County,25,1,1,1
+1725,Liam Miller,IRL,1981,Sunderland,24,1,2,1
+1726,David Murphy,ENG,1984,Birmingham City,14,1,2,1
+1727,Lewin Nyatanga,WAL,1988,Derby County,2,1,0,1
+1728,Noé Pamarot,FRA,1979,Portsmouth,41,3,0,3
+,,,,Tottenham,23,1,1,1
+1729,Rade Prica,SWE,1980,Sunderland,6,1,0,1
+1730,Chris Riggott,ENG,1980,Derby County,31,3,2,3
+,,,,Middlesbrough,36,5,0,5
+1731,Fábio Rochemback,BRA,1981,Middlesbrough,68,5,10,5
+1732,Gilberto Silva,BRA,1976,Arsenal,122,17,8,12
+1733,Mohamed Sissoko,MLI,1985,Liverpool,9,1,0,1
+1734,Gary Speed,WAL,1969,Bolton,121,14,11,7
+,,,,Everton,58,16,1,9
+,,,,Leeds United,143,22,17,22
+,,,,Newcastle,213,29,14,28
+1735,Anthony Stokes,IRL,1988,Sunderland,20,1,0,1
+1736,Alan Stubbs,ENG,1971,Bolton,25,4,2,4
+,,,,Everton,93,6,0,6
+,,,,Sunderland,10,1,0,1
+1737,Andy Todd,ENG,1974,Blackburn,60,4,0,4
+,,,,Bolton,12,2,0,2
+,,,,Charlton Athletic,23,1,0,1
+,,,,Derby County,19,1,1,1
+1738,Dwight Yorke,TRI,1971,Aston Villa,178,60,27,52
+,,,,Birmingham City,13,2,0,2
+,,,,Blackburn,56,12,5,11
+,,,,Manchester Utd,96,48,18,48
+,,,,Sunderland,20,1,0,1
+1739,Robert Hulse,ENG,1979,Sheffield United,29,8,1,8
+1740,Ole Gunnar Solskjær,NOR,1973,Manchester Utd,219,91,35,91
+1741,Shabani Nonda,COD,1977,Blackburn,25,7,2,6
+1742,Kieron Dyer,ENG,1978,Newcastle,179,23,24,22
+1743,Jon Stead,ENG,1983,Blackburn,42,8,1,8
+,,,,Sheffield United,14,5,0,5
+,,,,Sunderland,30,1,0,1
+1744,Lee McCulloch,SCO,1978,Wigan Athletic,59,9,6,9
+1745,Juan Pablo Ángel,COL,1975,Aston Villa,175,44,14,39
+1746,Georgios Samaras,GRE,1985,Manchester City,50,8,7,7
+1747,Darren Ambrose,ENG,1984,Charlton Athletic,54,6,3,6
+,,,,Newcastle,36,5,2,5
+1748,Júlio Baptista,BRA,1981,Arsenal,24,3,2,3
+1749,DaMarcus Beasley,USA,1982,Manchester City,18,3,1,3
+1750,Andy Cole,ENG,1971,Blackburn,83,27,14,27
+,,,,Fulham,31,12,4,11
+,,,,Manchester City,22,9,5,9
+,,,,Manchester Utd,195,93,33,77
+,,,,Newcastle,58,43,17,34
+,,,,Portsmouth,18,3,1,3
+1751,Bernardo Corradi,ITA,1976,Manchester City,25,3,2,3
+1752,Robbie Fowler,ENG,1975,Leeds United,30,14,3,12
+,,,,Liverpool,266,128,30,110
+,,,,Manchester City,80,21,6,17
+1753,Damien Francis,JAM,1979,Norwich City,32,7,1,7
+,,,,Watford,32,3,0,3
+,,,,Wigan Athletic,20,1,2,1
+1754,Luis García,ESP,1978,Liverpool,77,18,11,18
+1755,Brynjar Gunnarsson,ISL,1975,Reading,23,3,0,3
+1756,Darius Henderson,ENG,1981,Watford,35,3,0,2
+1757,Talal El Karkouri,MAR,1976,Charlton Athletic,68,8,1,8
+1758,Christian Nadé,FRA,1984,Sheffield United,25,3,1,3
+1759,Patrik Berger,CZE,1973,Aston Villa,13,2,2,2
+,,,,Liverpool,146,28,17,26
+,,,,Portsmouth,52,8,10,8
+1760,Jay DeMerit,USA,1979,Watford,32,2,0,2
+1761,Manuel Fernandes,POR,1986,Everton,9,2,1,2
+1762,Jimmy Floyd Hasselbaink,NED,1972,Charlton Athletic,25,2,3,2
+,,,,Chelsea,136,69,27,57
+,,,,Leeds United,69,34,19,32
+,,,,Middlesbrough,58,22,9,21
+1763,Keith Gillespie,NIR,1975,Blackburn,48,3,6,3
+,,,,Manchester Utd,9,1,0,
+,,,,Newcastle,106,11,13,9
+,,,,Sheffield United,31,2,2,2
+1764,Mark González,CHI,1984,Liverpool,25,2,0,2
+1765,Claus Jensen,DEN,1977,Charlton Athletic,122,16,16,15
+,,,,Fulham,23,4,4,4
+1766,Lomana LuaLua,COD,1980,Newcastle,31,5,3,5
+,,,,Portsmouth,87,19,6,18
+1767,Pedro Mendes,POR,1979,Portsmouth,40,5,3,5
+,,,,Tottenham,24,1,1,1
+1768,Vincenzo Montella,ITA,1974,Fulham,10,2,0,1
+1769,Linvoy Primus,ENG,1973,Portsmouth,71,3,0,3
+1770,Tamás Priskin,HUN,1986,Watford,16,2,0,2
+1771,Tomasz Radzinski,CAN,1973,Everton,91,25,10,25
+,,,,Fulham,103,10,11,10
+1772,Arjen Robben,NED,1984,Chelsea,67,15,16,15
+1773,Teddy Sheringham,ENG,1966,Manchester Utd,104,31,25,30
+,,,,Nottingham,3,1,0,
+,,,,Portsmouth,32,9,4,8
+,,,,Tottenham,236,97,44,68
+,,,,West Ham,43,8,3,7
+1774,Teemu Tainio,FIN,1979,Tottenham,45,3,4,3
+1775,Andranik Teymourian,IRN,1983,Bolton,16,2,0,2
+1776,Svetoslav Todorov,BUL,1978,Portsmouth,28,6,1,6
+,,,,West Ham,8,1,1,1
+1777,Michael Tonge,ENG,1983,Sheffield United,27,2,0,2
+1778,Moritz Volz,GER,1983,Fulham,29,2,1,2
+1779,John Arne Riise,NOR,1980,Liverpool,177,21,17,21
+1780,Milan Baroš,CZE,1981,Aston Villa,42,9,4,9
+,,,,Liverpool,66,19,6,17
+1781,Kepa Blanco,ESP,1984,West Ham,8,1,0,1
+1782,Jamie Carragher,ENG,1978,Liverpool,71,3,3,3
+1783,Philippe Christanval,FRA,1978,Fulham,20,1,0,1
+1784,Malcolm Christie,ENG,1979,Derby County,90,22,4,22
+,,,,Middlesbrough,37,7,1,7
+1785,David Cotterill,WAL,1987,Wigan Athletic,17,1,0,1
+1786,Amdy Faye,SEN,1977,Charlton Athletic,28,1,0,1
+1787,Paul Gallagher,SCO,1984,Blackburn,58,6,5,6
+1788,Hossam Ghaly,EGY,1981,Tottenham,21,1,2,1
+1789,Matt Holland,IRL,1974,Charlton Athletic,126,11,4,11
+,,,,Ipswich Town,76,6,8,6
+1790,Justin Hoyte,TRI,1984,Arsenal,22,1,0,1
+,,,,Sunderland,27,1,0,1
+1791,Bryan Hughes,ENG,1976,Birmingham City,48,5,2,5
+,,,,Charlton Athletic,74,5,4,5
+1792,Paul Huntington,ENG,1987,Newcastle,11,1,0,1
+1793,Matt Jackson,ENG,1971,Everton,27,3,1,3
+,,,,Wigan Athletic,20,1,0,1
+1794,Collins John,NED,1985,Fulham,93,20,3,19
+1795,Colin Kazim-Richards,TUR,1986,Sheffield United,27,1,3,1
+1796,Harry Kewell,AUS,1978,Leeds United,178,45,29,45
+,,,,Liverpool,83,12,8,11
+1797,Ulises de la Cruz,ECU,1974,Aston Villa,20,1,2,1
+,,,,Reading,9,1,1,1
+1798,Henrik Larsson,SWE,1971,Manchester Utd,7,1,0,1
+1799,Massimo Maccarone,ITA,1979,Middlesbrough,81,18,8,14
+1800,Gavin Mahon,ENG,1977,Watford,34,1,0,1
+1801,Claude Makélélé,FRA,1973,Chelsea,65,2,2,2
+1802,Ľubomír Michalík,SVK,1983,Bolton,4,1,0,1
+1803,Chris Morgan,ENG,1977,Sheffield United,24,1,1,1
+1804,Arnold Mvuemba,COD,1985,Portsmouth,7,1,0,1
+1805,Gary Naysmith,SCO,1978,Everton,92,6,8,6
+1806,John Oster,WAL,1978,Everton,31,1,1,1
+,,,,Reading,25,1,2,1
+1807,Ian Pearce,ENG,1974,Blackburn,17,2,0,2
+,,,,Fulham,22,1,0,1
+,,,,West Ham,117,8,5,8
+1808,Henrik Pedersen,DEN,1975,Bolton,132,22,5,22
+1809,Franck Queudrue,FRA,1978,Fulham,29,1,3,1
+,,,,Middlesbrough,119,11,14,11
+1810,Douglas Rinaldi,BRA,1979,Watford,7,1,1,1
+1811,Paul Robinson,ENG,1978,West Brom,30,1,0,1
+,,,1979,Tottenham,38,1,1,1
+1812,Danny Shittu,NGA,1980,Watford,30,1,0,1
+1813,Ibrahima Sonko,SEN,1981,Reading,23,1,0,1
+1814,Paul Stalteri,CAN,1977,Tottenham,39,2,1,2
+1815,Chris Sutton,ENG,1973,Aston Villa,8,1,2,1
+,,,,Birmingham City,10,1,1,1
+,,,,Blackburn,117,47,23,41
+,,,,Chelsea,28,1,2,1
+,,,,Norwich City,79,33,12,32
+1816,Hatem Trabelsi,TUN,1977,Manchester City,20,1,1,1
+1817,David Unsworth,ENG,1973,Everton,291,33,12,15
+,,,,Portsmouth,15,2,3,0
+,,,,West Ham,32,2,2,2
+,,,,Wigan Athletic,10,1,0,0
+1818,Abel Xavier,POR,1972,Liverpool,10,1,2,1
+,,,,Middlesbrough,14,1,0,1
+1819,Zheng Zhi,CHN,1980,Charlton Athletic,12,1,0,1
+1820,Ruud van Nistelrooy,NED,1976,Manchester Utd,150,95,14,76
+1821,Hernán Crespo,ARG,1975,Chelsea,49,20,1,20
+1822,Alan Shearer,ENG,1970,Blackburn,138,112,28,93
+,,,,Newcastle,303,148,36,111
+1823,Shefki Kuqi,FIN,1976,Blackburn,33,7,4,7
+1824,Robert Pirès,FRA,1973,Arsenal,189,62,41,58
+1825,José Antonio Reyes,ESP,1983,Arsenal,69,16,21,16
+1826,Paul Dickov,SCO,1972,Arsenal,10,3,2,3
+,,,,Blackburn,50,14,2,10
+,,,,Leicester City,47,15,4,13
+,,,,Manchester City,21,4,2,4
+1827,Nathan Ellington,ENG,1981,West Brom,31,5,0,4
+1828,Jiří Jarošík,CZE,1977,Birmingham City,24,5,1,5
+1829,Fernando Morientes,ESP,1976,Liverpool,41,8,5,8
+1830,Geoff Horsfield,ENG,1973,Birmingham City,31,5,2,5
+,,,,West Brom,47,7,3,7
+1831,Andreas Johansson,SWE,1978,Wigan Athletic,16,4,0,4
+1832,Kevin Campbell,ENG,1970,Arsenal,97,22,12,22
+,,,,Everton,139,45,16,45
+,,,,Nottingham,38,9,8,9
+,,,,West Brom,45,6,1,6
+1833,Radhi Jaïdi,TUN,1975,Bolton,43,8,3,8
+1834,Anthony Le Tallec,FRA,1984,Sunderland,27,3,0,3
+1835,Tommy Miller,ENG,1979,Sunderland,29,3,2,3
+1836,Trevor Sinclair,ENG,1973,Manchester City,64,5,5,5
+,,,,QPR,102,10,15,10
+,,,,West Ham,177,37,25,36
+1837,Dennis Bergkamp,NED,1969,Arsenal,315,87,94,80
+1838,Jared Borgetti,MEX,1973,Bolton,19,2,0,2
+1839,Papa Bouba Diop,SEN,1978,Fulham,51,8,0,8
+1840,Pascal Cygan,FRA,1974,Arsenal,30,3,0,3
+1841,Stephen Elliott,IRL,1984,Sunderland,15,2,0,2
+1842,Gaizka Mendieta,ESP,1974,Middlesbrough,48,4,6,4
+1843,Walter Pandiani,URU,1976,Birmingham City,31,6,2,5
+1844,Stuart Parnaby,ENG,1982,Middlesbrough,20,2,0,2
+1845,Dennis Rommedahl,DEN,1978,Charlton Athletic,47,4,4,4
+1846,Darío Silva,URU,1972,Portsmouth,13,2,0,2
+1847,David Sommeil,GLP,1974,Manchester City,48,4,1,4
+1848,David Thompson,ENG,1977,Blackburn,34,5,4,5
+,,,,Coventry City,25,3,3,3
+,,,,Liverpool,46,5,5,5
+,,,,Wigan Athletic,10,2,1,2
+1849,Martin Albrechtsen,DEN,1980,West Brom,31,1,0,1
+1850,Shaun Bartlett,RSA,1972,Charlton Athletic,123,25,6,25
+1851,Gary Breen,IRL,1973,Coventry City,61,2,3,2
+,,,,Sunderland,35,1,1,1
+1852,Chris Brown,ENG,1984,Sunderland,13,1,1,1
+1853,Darren Carter,ENG,1983,Birmingham City,15,2,1,2
+,,,,West Brom,20,1,0,1
+1854,Jamie Clapham,ENG,1975,Birmingham City,16,1,1,1
+,,,,Ipswich Town,67,4,5,4
+1855,Lee Clark,ENG,1972,Fulham,53,5,6,5
+,,,,Newcastle,123,8,8,8
+1856,Neil Clement,ENG,1978,West Brom,102,7,1,7
+1857,David Connolly,IRL,1977,Wigan Athletic,17,1,0,1
+1858,Lee Croft,ENG,1985,Manchester City,21,1,1,1
+1859,Andrés D'Alessandro,ARG,1981,Portsmouth,13,1,2,1
+1860,Edgar Davids,NED,1973,Tottenham,31,1,1,1
+1861,Asier del Horno,ESP,1981,Chelsea,25,1,5,1
+1862,Mark Delaney,WAL,1976,Aston Villa,40,2,3,2
+1863,Jason Euell,JAM,1977,Charlton Athletic,139,34,9,28
+,,,,Wimbledon,105,22,7,22
+1864,Khalilou Fadiga,SEN,1974,Bolton,8,1,0,1
+1865,Duncan Ferguson,SCO,1971,Everton,232,60,23,52
+,,,,Newcastle,30,8,1,6
+1866,Carl Fletcher,WAL,1980,West Ham,12,1,0,1
+1867,Andy Gray,ENG,1964,Tottenham,19,2,0,2
+,,SCO,1977,Sunderland,21,1,1,1
+1868,Julian Gray,ENG,1979,Birmingham City,53,3,2,3
+1869,Lee Hendrie,ENG,1977,Aston Villa,243,27,25,26
+1870,Azar Karadas,NOR,1981,Portsmouth,17,1,0,1
+1871,Zurab Khizanishvili,GEO,1981,Blackburn,26,1,0,1
+1872,Ognjen Koroman,SRB,1978,Portsmouth,3,1,0,1
+1873,Kevin Kyle,SCO,1981,Sunderland,13,1,0,1
+1874,Albert Luque,ESP,1978,Newcastle,14,1,0,1
+1875,Alan Mahon,IRL,1978,Blackburn,13,1,0,1
+,,,,Wigan Athletic,6,1,0,1
+1876,Williams Martínez,URU,1982,West Brom,2,1,0,1
+1877,Mario Melchiot,NED,1976,Birmingham City,57,2,2,2
+,,,,Chelsea,60,4,0,4
+1878,Neil Mellor,ENG,1982,Liverpool,9,2,0,2
+,,,,Wigan Athletic,3,1,1,1
+1879,Danny Mills,ENG,1977,Charlton Athletic,36,2,2,2
+,,,,Leeds United,78,3,4,3
+,,,,Manchester City,18,1,0,1
+1880,Hidetoshi Nakata,JPN,1977,Bolton,21,1,2,1
+1881,Shaun Newton,ENG,1975,West Ham,26,1,0,1
+1882,Jay-Jay Okocha,NGA,1973,Bolton,89,14,7,9
+1883,Chris Perry,ENG,1973,Charlton Athletic,76,3,0,3
+,,,,Tottenham,87,3,0,3
+,,,,Wimbledon,72,2,2,2
+1884,Nigel Quashie,SCO,1978,Portsmouth,21,1,0,
+,,,,Southampton,13,1,2,
+,,,,West Brom,9,1,0,
+1885,Claudio Reyna,USA,1973,Manchester City,62,4,3,4
+,,,,Sunderland,17,3,1,3
+1886,Laurent Robert,FRA,1975,Newcastle,129,22,29,22
+,,,,Portsmouth,17,1,3,1
+1887,Giuseppe Rossi,ITA,1987,Manchester Utd,5,1,0,1
+1888,Robbie Savage,WAL,1974,Birmingham City,82,11,11,4
+,,,,Blackburn,34,1,3,1
+,,,,Leicester City,137,8,5,7
+1889,Florent Sinama Pongolle,FRA,1984,Blackburn,10,1,1,1
+,,,,Liverpool,31,4,1,4
+1890,Alan Smith,ENG,1962,Arsenal,75,9,9,9
+,,,1980,Leeds United,172,38,23,37
+,,,,Manchester Utd,52,7,6,7
+1891,Jhon Viáfara,COL,1978,Portsmouth,14,1,0,1
+1892,Zvonimir Vukić,SRB,1979,Portsmouth,9,1,2,1
+1893,Steve Watson,ENG,1974,Everton,67,14,6,14
+,,,,Newcastle,147,11,7,11
+,,,,West Brom,30,1,0,1
+1894,David Weir,SCO,1970,Everton,175,9,7,9
+1895,Bradley Wright-Phillips,ENG,1985,Manchester City,32,2,0,2
+1896,Frédéric Kanouté,MLI,1977,Tottenham,59,14,7,14
+,,,,West Ham,84,29,9,29
+1897,Leon McKenzie,ENG,1978,Norwich City,37,7,4,7
+1898,Darren Huckerby,ENG,1976,Coventry City,93,28,7,28
+,,,,Leeds United,33,2,3,2
+,,,,Manchester City,29,2,1,1
+,,,,Norwich City,37,6,6,4
+1899,Patrick Kluivert,NED,1976,Newcastle,25,6,1,6
+1900,Thomas Gravesen,DEN,1976,Everton,141,11,24,9
+1901,Joseph-Désiré Job,CMR,1977,Middlesbrough,87,17,9,17
+1902,Jonatan Johansson,FIN,1975,Charlton Athletic,144,27,9,27
+1903,Mateja Kežman,SRB,1979,Chelsea,25,4,0,3
+1904,Tiago Mendes,POR,1981,Chelsea,34,4,3,4
+1905,Clinton Morrison,IRL,1979,Birmingham City,86,14,7,14
+,,,,Crystal Palace,1,1,0,1
+1906,Szilárd Németh,SVK,1977,Middlesbrough,112,23,7,23
+1907,Aki Riihilahti,FIN,1976,Crystal Palace,31,4,4,4
+1908,Anders Svensson,SWE,1976,Southampton,97,10,8,10
+1909,Mathias Svensson,SWE,1974,Charlton Athletic,22,5,1,5
+,,,,Norwich City,22,4,3,4
+1910,Darren Anderton,ENG,1972,Birmingham City,20,3,1,3
+,,,,Tottenham,264,34,60,29
+1911,Danny Granville,ENG,1975,Crystal Palace,35,3,0,3
+1912,Francis Jeffers,ENG,1981,Arsenal,22,4,1,4
+,,,,Charlton Athletic,20,3,3,3
+,,,,Everton,48,18,12,18
+1913,Joonas Kolkka,FIN,1974,Crystal Palace,23,3,2,3
+1914,Kiki Musampa,NED,1977,Manchester City,14,3,2,3
+1915,Steve Stone,ENG,1971,Aston Villa,80,4,9,4
+,,,,Nottingham,113,16,16,13
+,,,,Portsmouth,55,5,6,5
+1916,Arjan de Zeeuw,NED,1970,Portsmouth,68,4,3,4
+1917,David Bellion,FRA,1982,Manchester Utd,24,4,1,4
+,,,,Sunderland,11,1,0,1
+1918,Igor Bišćan,CRO,1978,Liverpool,19,2,0,2
+1919,Paul Bosvelt,NED,1970,Manchester City,28,2,0,2
+1920,Gary Doherty,IRL,1980,Norwich City,20,2,0,2
+,,,,Tottenham,37,4,1,4
+1921,Barry Ferguson,SCO,1978,Blackburn,36,3,2,3
+1922,Jonathan Fortune,ENG,1980,Charlton Athletic,85,5,0,5
+1923,Edu Gaspar,BRA,1978,Arsenal,74,7,4,6
+1924,Fitz Hall,ENG,1980,Crystal Palace,36,2,0,2
+1925,Michael Hughes,NIR,1971,Crystal Palace,36,2,2,2
+,,,,West Ham,50,5,9,5
+,,,,Wimbledon,79,8,10,7
+1926,Andreas Jakobsson,SWE,1972,Southampton,27,2,0,2
+1927,Matt Jansen,ENG,1977,Blackburn,72,17,8,17
+,,,,Crystal Palace,8,3,0,3
+1928,Stephen Kelly,IRL,1983,Tottenham,17,2,0,2
+1929,Tony Popovic,AUS,1973,Crystal Palace,23,2,1,2
+1930,Timothée Atouba,CMR,1982,Tottenham,18,1,0,1
+1931,Tal Ben Haim,ISR,1982,Bolton,21,1,0,1
+1932,Eyal Berkovic,ISR,1972,Manchester City,27,1,8,1
+,,,,Portsmouth,22,2,5,2
+,,,,Southampton,28,4,7,4
+,,,,West Ham,65,10,19,10
+1933,Dexter Blackstock,ATG,1986,Southampton,9,1,0,1
+1934,Stephen Carr,IRL,1976,Newcastle,26,1,1,1
+,,,,Tottenham,94,7,7,7
+1935,Simon Charlton,ENG,1971,Norwich City,24,1,0,1
+,,,,Southampton,58,2,1,2
+1936,Scott Dobie,SCO,1978,West Brom,36,6,0,6
+1937,Adam Drury,ENG,1978,Norwich City,33,1,2,1
+1938,Erik Edman,SWE,1978,Tottenham,28,1,2,1
+1939,Robbie Elliott,ENG,1973,Newcastle,87,11,6,11
+1940,Les Ferdinand,ENG,1966,Bolton,12,1,1,1
+,,,,Leicester City,29,12,2,12
+,,,,Newcastle,68,41,14,41
+,,,,QPR,110,60,22,58
+,,,,Tottenham,118,33,9,33
+,,,,West Ham,14,2,1,2
+1941,Steve Finnan,IRL,1976,Liverpool,33,1,1,1
+1942,Craig Fleming,ENG,1971,Norwich City,38,1,2,1
+1943,Willo Flood,IRL,1985,Manchester City,9,1,0,1
+1944,Dougie Freedman,SCO,1974,Crystal Palace,20,1,0,1
+,,,,Nottingham,31,9,2,9
+1945,Gabriel Heinze,ARG,1978,Manchester Utd,26,1,1,1
+1946,Fernando Hierro,ESP,1968,Bolton,29,1,1,1
+1947,Mark Hudson,ENG,1982,Crystal Palace,7,1,0,1
+1948,Muzzy Izzet,TUR,1974,Birmingham City,10,1,1,1
+,,,,Leicester City,222,33,26,26
+1949,Ryan Jarvis,ENG,1986,Norwich City,4,1,0,1
+1950,Roy Keane,IRL,1971,Manchester Utd,300,33,30,33
+,,,,Nottingham,40,6,2,6
+1951,Lauren,CMR,1977,Arsenal,105,7,5,5
+1952,Graeme Le Saux,ENG,1968,Blackburn,120,7,16,7
+,,,,Chelsea,81,4,15,4
+,,,,Southampton,25,1,3,1
+1953,Sylvain Legwinski,FRA,1973,Fulham,83,8,3,8
+1954,Kevin Lisbie,JAM,1978,Charlton Athletic,80,14,4,14
+1955,Jon Macken,IRL,1977,Manchester City,38,2,5,2
+1956,Paul McVeigh,NIR,1977,Norwich City,17,1,0,1
+,,,,Tottenham,3,1,0,1
+1957,Noureddine Naybet,MAR,1970,Tottenham,27,1,0,1
+1958,Darren Powell,ENG,1976,Crystal Palace,6,1,0,1
+1959,David Prutton,ENG,1981,Southampton,50,2,4,2
+1960,Michael Reiziger,NED,1973,Middlesbrough,17,1,1,1
+1961,Youssef Safri,MAR,1977,Norwich City,18,1,0,1
+1962,Craig Short,ENG,1968,Blackburn,60,3,0,3
+,,,,Everton,46,4,1,4
+1963,Nicola Ventola,ITA,1978,Crystal Palace,3,1,0,1
+1964,Ronnie Wallwork,ENG,1977,West Brom,20,1,0,1
+1965,Reto Ziegler,SUI,1986,Tottenham,23,1,1,1
+1966,Youri Djorkaeff,FRA,1968,Bolton,75,19,8,18
+1967,Juninho Paulista,BRA,1973,Middlesbrough,125,29,18,29
+1968,Adrian Mutu,ROU,1979,Chelsea,25,6,4,6
+1969,Paulo Wanchope,CRC,1976,Derby County,72,23,11,22
+,,,,Manchester City,49,15,5,15
+,,,,West Ham,35,12,5,12
+1970,Carl Cort,GUY,1977,Newcastle,21,7,3,7
+,,,,Wimbledon,72,16,9,16
+,,,,Wolves,16,5,2,5
+1971,Alex Rae,SCO,1969,Sunderland,67,7,9,6
+,,,,Wolves,33,5,3,5
+1972,James Scowcroft,ENG,1975,Ipswich Town,34,4,3,4
+,,,,Leicester City,59,10,5,10
+1973,Colin Cameron,SCO,1972,Wolves,30,4,0,3
+1974,Paolo Di Canio,ITA,1968,Charlton Athletic,31,4,12,1
+,,,,Sheffield Weds,41,15,6,15
+,,,,West Ham,118,48,31,36
+1975,Diego Forlán,URU,1979,Manchester Utd,49,10,6,10
+1976,Barry Hayles,JAM,1972,Fulham,75,13,7,13
+1977,Steffen Iversen,NOR,1976,Tottenham,130,36,18,36
+,,,,Wolves,16,4,0,4
+1978,Lorenzo Amoruso,ITA,1971,Blackburn,12,3,0,3
+1979,Markus Babbel,GER,1972,Blackburn,25,3,3,3
+,,,,Liverpool,38,3,3,3
+1980,Stéphane Dalmat,FRA,1979,Tottenham,22,3,1,3
+1981,Michael Duberry,ENG,1975,Chelsea,15,1,0,1
+,,,,Leeds United,32,4,0,4
+1982,Dion Dublin,ENG,1969,Aston Villa,155,48,16,33
+,,,,Coventry City,145,61,24,53
+,,,,Manchester Utd,12,2,0,2
+1983,Garry Flitcroft,ENG,1972,Blackburn,129,11,6,11
+,,,,Manchester City,90,13,8,13
+1984,Ionel Ganea,ROU,1973,Wolves,16,3,0,3
+1985,Bruno N'Gotty,FRA,1971,Bolton,82,5,1,5
+1986,Gus Poyet,URU,1967,Chelsea,105,36,16,35
+,,,,Tottenham,82,18,8,18
+1987,Vladimír Šmicer,CZE,1973,Liverpool,90,10,20,10
+1988,Dejan Stefanović,SRB,1974,Portsmouth,32,3,0,3
+,,,,Sheffield Weds,49,4,1,4
+1989,Graham Stuart,ENG,1970,Charlton Athletic,103,14,11,11
+,,,,Chelsea,39,9,7,9
+,,,,Everton,136,22,14,20
+1990,Michael Tarnat,GER,1969,Manchester City,32,3,5,3
+1991,Sylvain Wiltord,FRA,1974,Arsenal,106,31,16,31
+1992,Bruno Cheyrou,FRA,1978,Liverpool,12,2,0,2
+1993,Stephen Clemence,ENG,1978,Birmingham City,50,4,3,4
+,,,,Tottenham,49,2,8,2
+1994,Vratislav Greško,SVK,1977,Blackburn,24,2,0,2
+1995,Léandre Griffit,FRA,1984,Southampton,5,2,0,2
+1996,Jesper Grønkjær,DEN,1977,Chelsea,75,7,7,7
+1997,Dietmar Hamann,GER,1973,Liverpool,144,8,13,8
+,,,,Newcastle,23,4,1,4
+1998,Junichi Inamoto,JPN,1979,Fulham,41,4,3,4
+1999,Paul Ince,ENG,1967,Liverpool,65,14,10,14
+,,,,Manchester Utd,116,19,13,19
+,,,,Middlesbrough,93,7,4,7
+,,,,Wolves,32,2,2,2
+2000,Seth Johnson,ENG,1979,Derby County,66,2,9,2
+,,,,Leeds United,34,3,4,3
+2001,Jeff Kenna,IRL,1970,Birmingham City,54,3,2,3
+,,,,Blackburn,9,1,0,
+,,,,Southampton,70,4,7,4
+2002,Mark Kennedy,IRL,1976,Wolves,31,2,5,2
+2003,Matthew Kilgallon,ENG,1984,Leeds United,8,2,0,2
+2004,José Kléberson,BRA,1979,Manchester Utd,12,2,3,2
+2005,Stan Lazaridis,AUS,1972,Birmingham City,60,4,11,4
+,,,,West Ham,50,3,6,3
+2006,Dominic Matteo,SCO,1974,Leeds United,33,2,0,2
+,,,,Liverpool,31,2,3,2
+2007,Gary Neville,ENG,1975,Manchester Utd,127,5,10,5
+2008,Marians Pahars,LVA,1976,Southampton,129,42,14,39
+2009,Michael Ricketts,ENG,1978,Bolton,59,18,2,12
+,,,,Middlesbrough,32,3,1,0
+2010,Jlloyd Samuel,TRI,1981,Aston Villa,38,2,4,2
+2011,Michael Svensson,SWE,1975,Southampton,60,4,2,4
+2012,Marcus Allbäck,SWE,1973,Aston Villa,34,6,1,6
+2013,Celestine Babayaro,NGA,1978,Chelsea,53,5,4,5
+2014,Dino Baggio,ITA,1971,Blackburn,9,1,0,1
+2015,Eirik Bakke,NOR,1977,Leeds United,129,8,6,8
+2016,Olivier Bernard,FRA,1979,Newcastle,81,6,3,6
+2017,Nathan Blake,WAL,1972,Blackburn,14,4,0,4
+,,,,Bolton,53,13,5,13
+,,,,Sheffield United,12,5,0,5
+,,,,Wolves,13,1,2,1
+2018,Wayne Bridge,ENG,1980,Chelsea,33,1,4,1
+,,,,Southampton,53,2,4,2
+2019,Paul Butler,IRL,1972,Sunderland,32,1,1,1
+,,,,Wolves,37,1,0,1
+2020,Zoumana Camara,FRA,1979,Leeds United,13,1,0,1
+2021,Jason Dodd,ENG,1970,Southampton,239,10,18,10
+2022,Jonathan Douglas,IRL,1981,Blackburn,14,1,0,1
+2023,Christophe Dugarry,FRA,1972,Birmingham City,30,6,1,6
+2024,Fabrice Fernandes,FRA,1979,Southampton,75,5,5,5
+2025,Hayden Foxe,AUS,1977,Portsmouth,10,1,0,1
+2026,Per Frandsen,DEN,1970,Bolton,134,8,11,8
+2027,Brad Friedel,USA,1971,Blackburn,36,1,0,1
+2028,Martin Grainger,ENG,1972,Birmingham City,4,1,1,1
+2029,Ian Harte,IRL,1977,Leeds United,197,28,29,18
+2030,Craig Hignett,ENG,1970,Blackburn,23,5,3,5
+,,,,Leicester City,13,1,0,1
+,,,,Middlesbrough,65,13,6,10
+2031,Steve Howey,ENG,1971,Leicester City,13,1,0,1
+,,,,Manchester City,60,8,1,8
+,,,,Newcastle,66,3,2,3
+2032,Nicky Hunt,ENG,1983,Bolton,31,1,1,1
+2033,Johnnie Jackson,ENG,1982,Tottenham,11,1,2,1
+2034,Sun Jihai,CHN,1977,Manchester City,61,3,7,3
+2035,Ronny Johnsen,NOR,1969,Aston Villa,23,1,0,1
+,,,,Manchester Utd,65,7,1,7
+2036,Damien Johnson,NIR,1978,Birmingham City,65,2,4,2
+,,,,Blackburn,28,2,1,2
+2037,Claus Lundekvam,NOR,1973,Southampton,31,1,2,1
+2038,Mbulelo Mabizela,RSA,1980,Tottenham,6,1,0,1
+2039,Carlos Marinelli,ARG,1982,Middlesbrough,21,3,3,3
+2040,Steve Marlet,FRA,1974,Fulham,55,12,4,11
+2041,Stephen McPhail,IRL,1979,Leeds United,36,3,4,3
+2042,Stefan Moore,ENG,1983,Aston Villa,28,2,0,2
+2043,Ivica Mornar,CRO,1974,Portsmouth,8,1,0,1
+2044,Lilian Nalis,FRA,1971,Leicester City,20,1,0,1
+2045,Lee Naylor,ENG,1980,Wolves,38,1,0,1
+2046,Alpay Özalan,TUR,1973,Aston Villa,6,1,0,1
+2047,Mark Pembridge,WAL,1970,Everton,66,4,9,4
+,,,,Fulham,12,1,0,1
+,,,,Sheffield Weds,93,12,12,11
+2048,Hélder Postiga,POR,1982,Tottenham,19,1,1,1
+2049,Jamie Redknapp,ENG,1973,Liverpool,231,30,22,8
+,,,,Tottenham,34,4,1,
+2050,Rohan Ricketts,ENG,1982,Tottenham,24,1,1,1
+2051,Lamine Sakho,SEN,1977,Leeds United,17,1,1,1
+2052,Facundo Sava,ARG,1974,Fulham,26,6,1,6
+2053,Riccardo Scimeca,ENG,1975,Aston Villa,18,2,0,2
+,,,,Leicester City,29,1,2,1
+2054,Juan Sebastián Verón,ARG,1975,Chelsea,7,1,0,1
+,,,,Manchester Utd,51,8,4,8
+2055,Frank Sinclair,JAM,1971,Chelsea,90,6,0,6
+,,,,Leicester City,45,2,1,2
+2056,Gareth Southgate,ENG,1970,Aston Villa,159,7,2,6
+,,,,Crystal Palace,75,6,8,6
+,,,,Middlesbrough,100,4,2,4
+2057,Jordan Stewart,ENG,1982,Leicester City,25,1,2,1
+2058,Mauricio Taricco,ARG,1973,Tottenham,53,2,1,2
+2059,Martin Taylor,ENG,1979,Birmingham City,12,1,0,1
+,,,,Blackburn,33,2,0,2
+2060,Ben Thatcher,WAL,1975,Leicester City,29,1,1,1
+2061,Gianfranco Zola,ITA,1966,Chelsea,229,59,42,58
+2062,Marc-Vivien Foé,CMR,1975,Manchester City,35,9,0,9
+,,,,West Ham,25,1,2,1
+2063,Shaun Goater,BER,1970,Manchester City,51,13,2,13
+2064,David Beckham,ENG,1975,Manchester Utd,261,62,80,60
+2065,Danny Dichio,ENG,1974,QPR,38,13,5,13
+,,,,Sunderland,15,1,1,1
+,,,,West Brom,28,5,0,5
+2066,Tore André Flo,NOR,1973,Chelsea,112,34,10,34
+,,,,Sunderland,29,4,1,4
+2067,Mario Stanić,CRO,1972,Chelsea,57,7,4,7
+2068,Ali Benarbia,ALG,1968,Manchester City,33,3,6,3
+2069,Paul Devlin,SCO,1972,Birmingham City,32,3,1,1
+2070,Ugo Ehiogu,ENG,1972,Aston Villa,206,12,6,12
+,,,,Middlesbrough,82,7,1,7
+2071,Øyvind Leonhardsen,NOR,1970,Aston Villa,19,3,2,3
+,,,,Liverpool,37,7,3,7
+,,,,Tottenham,47,7,5,7
+,,,,Wimbledon,76,13,7,13
+2072,Hugo Viana,POR,1983,Newcastle,23,3,5,3
+2073,Igor Bališ,SVK,1970,West Brom,28,2,0,1
+2074,Alen Bokšić,CRO,1970,Middlesbrough,68,22,6,18
+2075,Marcel Desailly,FRA,1968,Chelsea,112,6,2,6
+2076,Delroy Facey,GRN,1980,Bolton,9,2,1,2
+2077,Mark Fish,RSA,1974,Bolton,22,2,0,2
+,,,,Charlton Athletic,47,3,0,3
+2078,Joey Guðjónsson,ISL,1980,Aston Villa,11,2,2,2
+2079,Jovan Kirovski,USA,1976,Birmingham City,17,2,0,2
+2080,Radostin Kishishev,BUL,1974,Charlton Athletic,34,2,0,2
+2081,Derek McInnes,SCO,1971,West Brom,29,2,3,2
+2082,Darren Moore,JAM,1974,West Brom,29,2,1,2
+2083,Michael Proctor,ENG,1980,Sunderland,21,2,1,2
+2084,Dean Richards,ENG,1974,Southampton,63,3,0,3
+,,,,Tottenham,50,4,1,4
+2085,Richard Rufus,ENG,1975,Charlton Athletic,99,6,3,6
+2086,Hakan Şükür,TUR,1971,Blackburn,9,2,1,2
+2087,Jo Tessem,NOR,1972,Southampton,107,12,2,12
+2088,Christian Ziege,GER,1972,Liverpool,16,1,2,1
+,,,,Middlesbrough,29,6,6,5
+,,,,Tottenham,39,7,10,7
+2089,Chris Bart-Williams,ENG,1974,Charlton Athletic,29,2,2,1
+,,,,Nottingham,40,4,1,4
+,,,,Sheffield Weds,109,16,14,16
+2090,Henning Berg,NOR,1969,Blackburn,167,6,7,6
+,,,,Manchester Utd,49,2,0,2
+2091,Guðni Bergsson,ISL,1965,Bolton,130,8,4,8
+2092,Giovanni van Bronckhorst,NED,1975,Arsenal,41,2,2,2
+2093,Aliou Cissé,SEN,1976,Birmingham City,21,1,0,1
+2094,Agustín Delgado,ECU,1974,Southampton,6,1,0,1
+2095,Martin Djetou,FRA,1974,Fulham,25,1,1,1
+2096,Gareth Farrelly,IRL,1975,Bolton,8,1,0,1
+,,,,Everton,26,1,0,1
+2097,Corrado Grabbi,ITA,1975,Blackburn,25,2,3,2
+2098,Michael Gray,ENG,1974,Sunderland,102,5,5,5
+2099,Sean Gregan,ENG,1974,West Brom,36,1,0,1
+2100,Andy Griffin,ENG,1979,Newcastle,30,2,1,2
+2101,Jon Harley,ENG,1979,Chelsea,17,2,0,2
+,,,,Fulham,11,1,0,1
+2102,Niclas Jensen,DEN,1974,Manchester City,33,1,0,1
+2103,Andy Johnson,WAL,1974,Norwich City,2,1,0,1
+,,,,West Brom,32,1,1,1
+2104,Teddy Lučić,SWE,1973,Leeds United,17,1,0,1
+2105,Chris Marsden,ENG,1969,Southampton,72,6,4,6
+2106,Lee Marshall,ENG,1979,West Brom,9,1,0,1
+2107,Jason McAteer,IRL,1971,Blackburn,13,1,1,1
+,,,,Liverpool,58,3,8,3
+,,,,Sunderland,35,3,4,3
+2108,Emmanuel Petit,FRA,1970,Arsenal,85,9,17,9
+,,,,Chelsea,51,2,8,2
+2109,Darren Purse,ENG,1977,Birmingham City,20,1,0,1
+2110,Gary Rowett,ENG,1974,Charlton Athletic,12,1,0,1
+,,,,Derby County,70,2,4,2
+,,,,Leicester City,38,2,1,2
+2111,Marcus Stewart,ENG,1972,Ipswich Town,62,25,8,22
+,,,,Sunderland,19,1,0,1
+2112,Sean Thornton,IRL,1983,Sunderland,11,1,0,1
+2113,Noel Whelan,ENG,1974,Coventry City,134,31,10,23
+,,,,Leeds United,23,7,1,7
+,,,,Middlesbrough,61,6,1,6
+2114,Jason Wilcox,ENG,1971,Blackburn,192,27,39,27
+,,,,Leeds United,45,4,4,4
+2115,Pierre Womé,CMR,1979,Fulham,14,1,1,1
+2116,Egil Østenstad,NOR,1972,Blackburn,17,1,3,1
+,,,,Southampton,96,28,6,28
+2117,Fabrizio Ravanelli,ITA,1968,Derby County,31,9,3,8
+,,,,Middlesbrough,33,16,4,13
+2118,Brian Deane,ENG,1968,Leeds United,138,32,22,32
+,,,,Leicester City,15,6,1,6
+,,,,Middlesbrough,87,18,7,17
+,,,,Sheffield United,41,15,10,14
+2119,Finidi George,NGA,1971,Ipswich Town,25,6,2,6
+2120,Niall Quinn,IRL,1966,Manchester City,121,30,23,30
+,,,,Sunderland,121,29,14,29
+2121,Alun Armstrong,ENG,1975,Ipswich Town,53,12,2,12
+,,,,Middlesbrough,18,2,1,2
+2122,Fredi Bobic,GER,1971,Bolton,16,4,2,4
+2123,Samuele Dalla Bona,ITA,1981,Chelsea,53,6,3,6
+2124,Jari Litmanen,FIN,1971,Liverpool,26,5,1,4
+2125,Steve Lomas,NIR,1974,Manchester City,53,5,6,5
+,,,,West Ham,123,9,10,9
+2126,Lee Morris,ENG,1980,Derby County,15,4,1,4
+2127,Branko Strupar,BEL,1970,Derby County,36,15,0,14
+2128,Clarence Acuña,CHI,1975,Newcastle,42,6,0,6
+2129,Nick Chadwick,ENG,1982,Everton,9,3,0,3
+2130,Nikos Dabizas,GRE,1973,Newcastle,105,10,0,10
+2131,Paul Kitson,ENG,1971,Newcastle,33,10,3,10
+,,,,West Ham,51,18,4,18
+2132,Sixto Peralta,ARG,1979,Ipswich Town,22,3,2,3
+2133,Dean Sturridge,ENG,1973,Derby County,128,32,10,32
+,,,,Leicester City,22,6,3,6
+2134,Ian Taylor,ENG,1968,Aston Villa,220,28,14,27
+,,,,Sheffield Weds,14,1,0,
+2135,Rod Wallace,ENG,1969,Bolton,19,3,2,3
+,,,,Leeds United,178,42,18,42
+2136,Ade Akinbiyi,NGA,1974,Leicester City,58,11,3,11
+2137,Niclas Alexandersson,SWE,1971,Everton,51,4,5,4
+,,,,Sheffield Weds,69,8,7,8
+2138,Steve Brown,ENG,1972,Charlton Athletic,14,2,0,2
+2139,Colin Cooper,ENG,1967,Middlesbrough,77,5,1,5
+,,,,Nottingham,108,8,3,8
+2140,Mustapha Hadji,MAR,1971,Aston Villa,23,2,2,2
+,,,,Coventry City,62,12,10,12
+2141,Dean Holdsworth,ENG,1968,Bolton,51,5,0,5
+,,,,Wimbledon,164,58,15,54
+2142,Hassan Kachloul,MAR,1973,Aston Villa,22,2,1,2
+,,,,Southampton,86,14,8,14
+2143,Paul Merson,ENG,1968,Arsenal,160,28,23,27
+,,,,Aston Villa,117,18,18,18
+2144,Joe-Max Moore,USA,1971,Everton,31,8,1,8
+2145,Robbie Mustoe,ENG,1968,Middlesbrough,144,11,6,11
+2146,Yordi,ESP,1975,Blackburn,7,2,0,2
+2147,Laurent Blanc,FRA,1965,Manchester Utd,29,1,0,1
+2148,Jesper Blomqvist,SWE,1974,Everton,15,1,0,1
+,,,,Manchester Utd,25,1,3,1
+2149,Deon Burton,JAM,1976,Derby County,118,22,11,21
+2150,Benito Carbone,ITA,1971,Aston Villa,24,3,5,3
+,,,,Bradford City,31,5,4,5
+,,,,Derby County,13,1,3,1
+,,,,Middlesbrough,13,1,5,1
+,,,,Sheffield Weds,96,25,18,19
+2151,Gianluca Festa,ITA,1969,Middlesbrough,100,8,2,8
+2152,Quinton Fortune,RSA,1977,Manchester Utd,27,5,1,5
+2153,Thomas Gaardsøe,DEN,1979,Ipswich Town,4,1,0,1
+2154,Paul Gascoigne,ENG,1967,Everton,18,1,0,1
+,,,,Middlesbrough,34,4,3,3
+2155,Scot Gemmill,SCO,1971,Everton,81,5,5,5
+,,,,Nottingham,83,3,10,3
+2156,Bjarne Goldbæk,DEN,1968,Chelsea,23,5,2,5
+,,,,Fulham,13,1,1,1
+2157,Bo Hansen,DEN,1972,Bolton,17,1,1,1
+2158,Mark Hughes,WAL,1963,Blackburn,21,1,0,1
+,,,,Chelsea,95,25,14,24
+,,,,Everton,9,1,1,1
+,,,,Manchester Utd,111,35,15,34
+,,,,Southampton,52,2,3,2
+2159,Don Hutchison,SCO,1971,Everton,75,10,11,10
+,,,,Liverpool,31,7,3,7
+,,,,Sunderland,32,8,6,8
+,,,,West Ham,59,12,6,12
+2160,Allan Johnston,SCO,1973,Middlesbrough,17,1,0,1
+,,,,Sunderland,6,1,0,1
+2161,Matt Jones,WAL,1980,Leicester City,10,1,0,1
+2162,Tahar El Khalej,MAR,1968,Southampton,57,3,1,3
+2163,Georgi Kinkladze,GEO,1973,Derby County,65,3,9,3
+,,,,Manchester City,37,4,4,4
+2164,Rob Lee,ENG,1966,Newcastle,189,34,29,32
+2165,Patrick M'Boma,CMR,1970,Sunderland,9,1,0,1
+2166,Charlie MacDonald,ENG,1981,Charlton Athletic,2,1,0,1
+2167,Youl Mawéné,CGO,1979,Derby County,17,1,0,1
+2168,John McGreal,ENG,1972,Ipswich Town,55,2,1,2
+2169,Richard Naylor,ENG,1977,Ipswich Town,27,3,6,3
+2170,Stefan Oakes,ENG,1978,Leicester City,43,2,5,2
+2171,Matt Piper,ENG,1981,Leicester City,16,1,1,1
+2172,Alessandro Pistone,ITA,1975,Everton,25,1,1,1
+,,,,Newcastle,15,1,0,1
+2173,Chris Powell,ENG,1969,Charlton Athletic,36,1,1,1
+,,,,Derby County,37,1,2,1
+2174,Darryl Powell,JAM,1971,Derby County,114,5,3,5
+2175,Serhiy Rebrov,UKR,1974,Tottenham,59,10,7,9
+2176,Martijn Reuser,NED,1975,Ipswich Town,50,7,6,7
+2177,John Robinson,WAL,1971,Charlton Athletic,87,6,4,6
+2178,Marvin Robinson,ENG,1980,Derby County,2,1,0,1
+2179,Sébastien Schemmel,FRA,1975,West Ham,35,1,6,1
+2180,Peter Schmeichel,DEN,1963,Aston Villa,29,1,0,1
+2181,Stefan Schwarz,SWE,1969,Arsenal,34,2,2,2
+,,,,Sunderland,67,3,9,3
+2182,Nicky Southall,ENG,1972,Bolton,18,1,1,1
+2183,Jon Stevenson,ENG,1982,Leicester City,6,1,0,1
+2184,Robbie Stockdale,SCO,1979,Middlesbrough,39,2,1,2
+2185,Paul Telfer,SCO,1971,Coventry City,96,6,6,6
+,,,,Southampton,28,1,2,1
+2186,Emerson Thome,BRA,1972,Sheffield Weds,38,1,2,1
+,,,,Sunderland,43,2,0,2
+2187,Mark Venus,ENG,1967,Ipswich Town,54,4,8,4
+2188,Dennis Wise,ENG,1966,Chelsea,239,33,35,27
+,,,,Leicester City,17,1,0,1
+2189,Jermaine Wright,ENG,1975,Ipswich Town,66,3,3,3
+2190,Julian Joachim,ENG,1974,Aston Villa,141,39,12,38
+,,,,Leicester City,15,3,2,3
+2191,John Hartson,WAL,1975,Arsenal,53,14,4,14
+,,,,Coventry City,12,6,0,6
+,,,,West Ham,60,24,11,19
+,,,,Wimbledon,30,11,5,9
+2192,Gary McAllister,SCO,1964,Coventry City,105,20,15,11
+,,,,Leeds United,151,25,23,17
+,,,,Liverpool,30,5,5,4
+2193,Danny Cadamarteri,ENG,1979,Everton,89,13,6,13
+2194,Andy Hunt,ENG,1970,Charlton Athletic,42,10,2,10
+2195,Christian Karembeu,FRA,1970,Middlesbrough,33,4,4,4
+2196,Ray Parlour,ENG,1973,Arsenal,210,21,18,21
+2197,Hámilton Ricard,COL,1974,Middlesbrough,97,31,9,26
+2198,Ashley Ward,ENG,1970,Barnsley,29,8,2,8
+,,,,Blackburn,17,5,1,5
+,,,,Bradford City,33,4,4,4
+,,,,Derby County,30,8,2,8
+,,,,Norwich City,25,8,3,7
+2199,John Aloisi,AUS,1976,Coventry City,41,10,4,10
+2200,Michael Ball,ENG,1979,Everton,116,8,5,2
+2201,Olivier Dacourt,FRA,1974,Everton,30,2,0,2
+,,,,Leeds United,33,3,3,3
+2202,David Ginola,FRA,1967,Aston Villa,27,3,4,3
+,,,,Newcastle,58,6,12,6
+,,,,Tottenham,100,12,26,12
+2203,Stephen Glass,SCO,1976,Newcastle,42,7,2,7
+2204,Arnar Gunnlaugsson,ISL,1973,Leicester City,17,3,1,3
+2205,Alf-Inge Haaland,NOR,1972,Leeds United,61,8,1,8
+,,,,Manchester City,35,3,1,3
+,,,,Nottingham,55,7,1,7
+2206,Eoin Jess,SCO,1970,Bradford City,17,3,4,3
+,,,,Coventry City,12,1,1,1
+2207,Willem Korsten,NED,1975,Leeds United,7,2,0,2
+,,,,Tottenham,14,3,0,3
+2208,Chris Armstrong,ENG,1971,Crystal Palace,75,23,8,23
+,,,,Tottenham,141,48,8,47
+2209,Craig Burley,SCO,1971,Chelsea,79,7,6,7
+,,,,Derby County,42,7,3,5
+2210,Luke Chadwick,ENG,1980,Manchester Utd,16,2,0,2
+2211,Stan Collymore,ENG,1971,Aston Villa,45,7,7,7
+,,,,Bradford City,7,2,0,2
+,,,,Leicester City,11,5,1,5
+,,,,Liverpool,61,26,15,26
+,,,,Nottingham,37,22,6,21
+2212,Daniel Cordone,ARG,1974,Newcastle,21,2,1,2
+2213,Darren Eadie,ENG,1975,Leicester City,24,2,1,2
+,,,,Norwich City,41,5,3,5
+2214,Matt Elliott,SCO,1968,Leicester City,161,22,11,20
+2215,Stefano Eranio,ITA,1966,Derby County,51,7,8,3
+2216,John Eustace,ENG,1979,Coventry City,48,3,2,2
+2217,Kevin Gallacher,SCO,1966,Blackburn,139,46,18,46
+,,,,Coventry City,20,6,2,6
+,,,,Newcastle,39,4,0,4
+2218,Kevin Horlock,NIR,1972,Manchester City,14,2,1,1
+2219,Wayne Jacobs,ENG,1969,Bradford City,21,2,0,2
+2220,Mark Kinsella,IRL,1972,Charlton Athletic,70,5,4,5
+2221,Stuart Pearce,ENG,1962,Nottingham,123,18,5,9
+,,,,West Ham,34,2,1,2
+2222,Dan Petrescu,ROU,1967,Bradford City,17,1,1,1
+,,,,Chelsea,150,18,28,16
+,,,,Sheffield Weds,29,3,2,3
+,,,,Southampton,9,2,1,2
+2223,Cédric Roussel,BEL,1978,Coventry City,38,8,6,8
+2224,Tim Sherwood,ENG,1969,Blackburn,235,25,22,25
+,,,,Tottenham,74,12,5,12
+2225,Davor Šuker,CRO,1968,Arsenal,22,8,1,8
+,,,,West Ham,11,2,0,2
+2226,Sylvinho,BRA,1974,Arsenal,55,3,5,3
+2227,Gerry Taggart,NIR,1970,Bolton,11,1,0,1
+,,,,Leicester City,55,8,4,8
+2228,Idan Tal,ISR,1975,Everton,22,2,0,2
+2229,Danny Tiatto,AUS,1973,Manchester City,33,2,3,2
+2230,Gerard Wiekens,NED,1973,Manchester City,34,2,0,2
+2231,Fabian Wilnis,NED,1970,Ipswich Town,29,2,3,2
+2232,Tony Adams,ENG,1966,Arsenal,154,12,6,12
+2233,Christian Bassedas,ARG,1973,Newcastle,22,1,0,1
+2234,Peter Beagrie,ENG,1965,Bradford City,54,8,6,3
+,,,,Everton,51,7,2,3
+,,,,Manchester City,46,3,12,2
+2235,Trevor Benjamin,JAM,1979,Leicester City,21,1,0,1
+2236,Paul Boertien,ENG,1979,Derby County,8,1,1,1
+2237,Mark Burchill,SCO,1980,Ipswich Town,7,1,1,1
+2238,Horacio Carbonari,ARG,1974,Derby County,85,8,0,8
+2239,Patrice Carteron,FRA,1970,Sunderland,8,1,1,1
+2240,Callum Davidson,SCO,1976,Blackburn,34,1,1,1
+,,,,Leicester City,28,1,1,1
+2241,Lee Dixon,ENG,1964,Arsenal,166,10,12,10
+2242,Mark Draper,ENG,1970,Aston Villa,90,7,10,7
+,,,,Leicester City,39,5,2,5
+,,,,Southampton,22,1,1,1
+2243,Marc Edworthy,ENG,1972,Coventry City,24,1,0,1
+2244,Trond Egil Soltvedt,NOR,1967,Coventry City,57,3,6,3
+,,,,Southampton,30,2,4,2
+2245,Alain Goma,FRA,1972,Newcastle,19,1,1,1
+2246,Dean Gordon,ENG,1973,Crystal Palace,78,4,4,3
+,,,,Middlesbrough,58,4,5,4
+2247,Gilles Grimandi,FRA,1970,Arsenal,80,4,3,4
+2248,Steve Guppy,ENG,1969,Leicester City,133,9,31,9
+2249,Þórður Guðjónsson,ISL,1973,Derby County,10,1,0,1
+2250,Matt Le Tissier,ENG,1968,Southampton,266,101,63,77
+2251,Jim Magilton,NIR,1969,Ipswich Town,33,1,5,0
+,,,,Sheffield Weds,21,1,0,1
+,,,,Southampton,110,13,5,10
+2252,Stuart McCall,SCO,1964,Bradford City,71,2,2,2
+2253,Robert Molenaar,NED,1969,Bradford City,21,1,0,1
+,,,,Leeds United,51,5,2,5
+2254,Andy Myers,ENG,1973,Bradford City,20,1,0,1
+,,,,Chelsea,18,1,0,1
+2255,Luc Nilis,BEL,1967,Aston Villa,3,1,0,1
+2256,Alex Nyarko,GHA,1973,Everton,22,1,0,1
+2257,Martin Pringle,SWE,1970,Charlton Athletic,26,4,0,4
+2258,Spencer Prior,ENG,1971,Derby County,34,1,0,1
+,,,,Manchester City,21,1,0,1
+2259,Phil Stamp,ENG,1975,Middlesbrough,71,6,3,6
+2260,Mark Summerbell,ENG,1976,Middlesbrough,7,1,0,1
+2261,Simo Valakari,FIN,1973,Derby County,11,1,1,1
+2262,Stanislav Varga,SVK,1972,Sunderland,12,1,0,1
+2263,Paolo Vernazza,ENG,1979,Arsenal,2,1,0,1
+2264,George Weah,LBR,1966,Chelsea,11,3,3,3
+,,,,Manchester City,7,1,1,1
+2265,David Wetherall,ENG,1971,Bradford City,56,3,2,3
+,,,,Leeds United,151,12,9,12
+2266,Jeff Whitley,NIR,1979,Manchester City,31,1,4,1
+2267,Nigel Winterburn,ENG,1963,Arsenal,101,4,8,4
+,,,,West Ham,33,1,1,1
+2268,Alan Wright,ENG,1971,Aston Villa,144,5,15,5
+2269,Ysrael Zúñiga,PER,1976,Coventry City,22,3,0,3
+2270,Michael Bridges,ENG,1978,Leeds United,34,19,4,19
+,,,,Sunderland,25,3,0,3
+2271,Tony Cottee,ENG,1965,Everton,65,28,4,26
+,,,,Leicester City,83,27,1,27
+,,,,West Ham,64,23,5,23
+2272,Gilles De Bilde,BEL,1971,Sheffield Weds,38,10,3,8
+2273,Titi Camara,GUI,1972,Liverpool,33,9,1,9
+2274,Marcus Gayle,JAM,1970,Wimbledon,194,34,20,34
+2275,Marc Overmars,NED,1973,Arsenal,100,25,19,25
+2276,Lee Mills,ENG,1970,Bradford City,21,5,3,5
+2277,Michel Ngonge,COD,1967,Watford,23,5,1,5
+2278,Gerald Sibon,NED,1974,Sheffield Weds,28,5,1,5
+2279,Allan Smart,SCO,1974,Watford,14,5,1,5
+2280,Andy Campbell,ENG,1979,Middlesbrough,25,4,2,4
+2281,Jordi Cruyff,NED,1974,Manchester Utd,29,8,1,8
+2282,Didier Domi,FRA,1978,Newcastle,27,3,3,3
+2283,Robbie Earle,JAM,1965,Wimbledon,235,45,20,45
+2284,Micah Hyde,JAM,1974,Watford,34,3,4,3
+2285,Denis Irwin,IRL,1965,Manchester Utd,263,18,21,12
+2286,Richard Johnson,AUS,1974,Watford,23,3,1,2
+2287,Wim Jonk,NED,1966,Sheffield Weds,68,5,13,4
+2288,Jamie Lawrence,JAM,1970,Bradford City,23,3,0,3
+,,,,Leicester City,17,1,3,1
+2289,Jody Morris,ENG,1978,Chelsea,60,5,4,5
+2290,Alan Quinn,IRL,1979,Sheffield Weds,19,3,2,3
+2291,Dean Saunders,WAL,1964,Aston Villa,112,38,8,33
+,,,,Bradford City,34,3,2,3
+,,,,Liverpool,6,1,1,1
+,,,,Nottingham,34,3,3,3
+2292,Gareth Ainsworth,ENG,1973,Wimbledon,2,2,0,2
+2293,Neal Ardley,ENG,1972,Wimbledon,141,12,22,10
+2294,Andy Booth,ENG,1973,Sheffield Weds,115,25,10,25
+2295,Youssef Chippo,MAR,1973,Coventry City,33,2,3,2
+2296,John Collins,SCO,1968,Everton,55,3,1,3
+2297,Roberto Di Matteo,ITA,1970,Chelsea,112,15,12,15
+2298,Xavier Gravelaine,FRA,1968,Watford,7,2,2,2
+2299,Andy Impey,ENG,1971,Leicester City,29,2,2,2
+,,,,QPR,142,11,6,11
+2300,Bernard Lambourde,FRA,1971,Chelsea,15,2,0,2
+2301,Frank Leboeuf,FRA,1968,Chelsea,119,17,6,7
+2302,Andreas Lund,NOR,1975,Wimbledon,12,2,1,2
+2303,Tommy Mooney,ENG,1971,Watford,12,2,1,2
+2304,Petter Rudi,NOR,1973,Sheffield Weds,54,7,1,7
+2305,Alan Thompson,ENG,1973,Aston Villa,46,4,5,4
+,,,,Bolton,59,10,9,6
+2306,Richard Walker,ENG,1977,Aston Villa,5,2,0,2
+2307,Martin Andresen,NOR,1977,Wimbledon,14,1,0,1
+2308,Peter Atherton,ENG,1970,Sheffield Weds,178,9,9,9
+2309,Walid Badir,ISR,1974,Wimbledon,21,1,0,1
+2310,Mikkel Beck,DEN,1973,Derby County,18,2,0,1
+,,,,Middlesbrough,52,10,7,5
+2311,Richard Cresswell,ENG,1977,Sheffield Weds,27,2,1,2
+2312,Simon Donnelly,SCO,1974,Sheffield Weds,12,1,1,1
+2313,John Dreyer,ENG,1963,Bradford City,14,1,1,1
+2314,Dominic Foley,IRL,1976,Watford,12,1,0,1
+2315,Steve Froggatt,ENG,1973,Aston Villa,26,2,5,2
+,,,,Coventry City,49,2,8,2
+2316,Esteban Fuertes,ARG,1972,Derby County,8,1,0,1
+2317,Diego Gavilán,PAR,1980,Newcastle,6,1,0,1
+2318,Phil Gilchrist,ENG,1973,Leicester City,27,1,0,1
+2319,Richard Gough,SCO,1962,Everton,29,1,1,1
+2320,Vegard Heggem,NOR,1975,Liverpool,51,3,3,3
+2321,Hélder,POR,1971,Newcastle,8,1,0,1
+2322,Andy Hinchcliffe,ENG,1969,Everton,100,6,26,4
+,,,,Sheffield Weds,76,5,7,5
+2323,David Hopkin,SCO,1970,Chelsea,36,2,3,2
+,,,,Leeds United,73,6,6,6
+2324,Stephen Hughes,ENG,1976,Arsenal,45,4,3,4
+,,,,Everton,11,1,2,1
+2325,Peter Kennedy,NIR,1973,Watford,18,1,2,0
+2326,Martin Keown,ENG,1966,Arsenal,125,4,3,4
+2327,Jacob Laursen,DEN,1971,Derby County,100,3,1,3
+2328,Neil Lennon,NIR,1971,Leicester City,140,5,15,5
+2329,Chris Makin,ENG,1973,Oldham Athletic,27,1,0,1
+,,,,Sunderland,34,1,0,1
+2330,Stefan Malz,GER,1972,Arsenal,5,1,1,1
+2331,Javier Margas,CHI,1969,West Ham,18,1,1,1
+2332,John Moncur,ENG,1966,Swindon Town,41,4,3,4
+,,,,West Ham,99,6,8,6
+2333,Rob Page,WAL,1974,Watford,36,1,2,1
+2334,Gary Pallister,ENG,1965,Manchester Utd,173,8,4,8
+,,,,Middlesbrough,21,1,0,1
+2335,Carlton Palmer,ENG,1965,Coventry City,15,1,0,1
+,,,,Leeds United,74,5,3,5
+,,,,Sheffield Weds,71,6,4,6
+,,,,Southampton,26,3,3,3
+2336,David Perpetuini,ENG,1979,Watford,13,1,1,1
+2337,Michael Reddy,IRL,1980,Sunderland,8,1,0,1
+2338,Neil Redfearn,ENG,1965,Barnsley,37,10,2,8
+,,,,Bradford City,17,1,0,1
+,,,,Charlton Athletic,30,3,1,3
+2339,Stuart Ripley,ENG,1967,Blackburn,109,13,22,13
+,,,,Southampton,23,1,6,1
+2340,Igor Štimac,CRO,1967,Derby County,43,2,2,2
+,,,,West Ham,24,1,0,1
+2341,Nicky Summerbee,ENG,1971,Manchester City,78,2,5,2
+,,,,Sunderland,32,1,5,1
+,,,,Swindon Town,38,3,4,3
+2342,Ramon Vega,SUI,1971,Tottenham,54,7,3,7
+2343,Darren Ward,ENG,1978,Watford,9,1,1,1
+2344,Gareth Whalley,ENG,1973,Bradford City,16,1,1,1
+2345,Mark Williams,NIR,1970,Watford,22,1,0,1
+2346,Paul Williams,ENG,1965,Sheffield Weds,7,1,0,1
+,,,1971,Coventry City,92,5,0,5
+2347,Nordin Wooter,NED,1976,Watford,20,1,1,1
+2348,Theodoros Zagorakis,GRE,1971,Leicester City,51,3,3,3
+2349,Ian Wright,ENG,1963,Arsenal,191,104,19,89
+,,,,West Ham,22,9,3,9
+2350,Clive Mendonca,ENG,1968,Charlton Athletic,25,8,0,5
+2351,Efan Ekoku,NGA,1967,Norwich City,31,15,1,15
+,,,,Wimbledon,123,37,8,37
+2352,Pierre van Hooijdonk,NED,1969,Nottingham,29,7,6,7
+2353,Marc Keller,FRA,1968,West Ham,21,5,1,5
+2354,Temur Ketsbaia,GEO,1968,Newcastle,57,8,6,8
+2355,Karl-Heinz Riedle,GER,1965,Liverpool,59,11,2,11
+2356,Francesco Baiano,ITA,1968,Derby County,55,16,7,14
+2357,Ibrahima Bakayoko,CIV,1976,Everton,23,4,0,4
+2358,Steve McManaman,ENG,1972,Liverpool,240,41,59,41
+2359,Alan Rogers,ENG,1977,Nottingham,34,4,2,4
+2360,Ruel Fox,MSR,1968,Newcastle,54,12,15,10
+,,,,Norwich City,59,11,15,4
+,,,,Tottenham,103,13,14,7
+2361,Ian Marshall,ENG,1966,Ipswich Town,47,13,1,13
+,,,,Leicester City,62,18,1,18
+,,,,Oldham Athletic,27,2,4,2
+2362,Allan Nielsen,DEN,1971,Tottenham,83,12,7,12
+2363,Danny Sonner,NIR,1972,Sheffield Weds,26,3,2,3
+2364,Steve Walsh,ENG,1964,Leicester City,70,8,4,8
+2365,Clyde Wijnhard,NED,1973,Leeds United,18,3,3,3
+2366,Andreas Andersson,SWE,1974,Newcastle,27,4,0,4
+2367,Steve Chettle,ENG,1968,Nottingham,34,2,0,0
+2368,Jean-Claude Darcheville,FRA,1975,Nottingham,16,2,2,2
+2369,José Dominguez,POR,1974,Tottenham,31,4,4,4
+2370,Gunnar Halle,NOR,1965,Leeds United,50,4,1,4
+,,,,Oldham Athletic,64,6,8,6
+2371,Vladimír Kinder,SVK,1969,Middlesbrough,11,3,0,3
+2372,Andy Roberts,ENG,1974,Wimbledon,39,3,1,3
+2373,Neil Ruddock,ENG,1968,Liverpool,113,11,3,11
+,,,,Tottenham,38,3,2,3
+,,,,West Ham,27,2,0,2
+2374,Stefan Schnoor,GER,1971,Derby County,23,2,1,1
+2375,Eddie Youds,ENG,1970,Charlton Athletic,22,2,2,2
+,,,,Ipswich Town,23,1,0,1
+2376,Steve Basham,ENG,1977,Southampton,4,1,0,1
+2377,Thierry Bonalair,FRA,1966,Nottingham,28,1,1,1
+2378,Mark Bright,ENG,1962,Charlton Athletic,5,1,0,1
+,,,,Crystal Palace,5,1,0,1
+,,,,Sheffield Weds,132,48,13,47
+2379,Lee Briscoe,ENG,1975,Sheffield Weds,16,1,0,1
+2380,Pierluigi Casiraghi,ITA,1969,Chelsea,10,1,0,1
+2381,Gary Charles,ENG,1970,Aston Villa,63,3,7,3
+2382,Laurent Charvet,FRA,1973,Chelsea,11,2,0,2
+,,,,Newcastle,31,1,1,1
+2383,Patrick Colleter,FRA,1965,Southampton,16,1,0,1
+2384,Paul Dalglish,SCO,1977,Newcastle,11,1,0,1
+2385,Tony Dorigo,ENG,1965,Derby County,18,1,2,0
+,,,,Leeds United,50,2,2,1
+2386,Curtis Fleming,IRL,1968,Middlesbrough,27,2,2,2
+2387,Stéphane Guivarc'h,FRA,1970,Newcastle,4,1,0,1
+2388,Kevin Harper,SCO,1976,Derby County,27,1,1,1
+2389,David Howells,ENG,1967,Southampton,9,1,0,1
+,,,,Tottenham,123,8,6,8
+2390,Ceri Hughes,WAL,1971,Wimbledon,30,2,2,2
+2391,Ritchie Humphreys,ENG,1977,Sheffield Weds,48,4,2,4
+2392,Jonathan Hunt,ENG,1971,Derby County,25,2,1,2
+2393,Keith Jones,ENG,1965,Charlton Athletic,22,1,0,1
+2394,Steve Jones,ENG,1970,Charlton Athletic,26,1,2,1
+,,,,West Ham,8,2,1,2
+2395,Dario Marcolin,ITA,1971,Blackburn,10,1,0,1
+2396,Marco Materazzi,ITA,1973,Everton,27,1,0,1
+2397,Ken Monkou,NED,1964,Southampton,185,10,2,10
+2398,Paul Mortimer,ENG,1968,Charlton Athletic,17,1,1,1
+2399,Jon Olav Hjelde,NOR,1972,Nottingham,17,1,0,1
+2400,Darren Peacock,ENG,1968,Blackburn,30,1,2,1
+,,,,Newcastle,70,2,4,2
+,,,,QPR,68,5,2,2
+2401,Sébastien Pérez,FRA,1973,Blackburn,5,1,0,1
+2402,Hugo Porfírio,POR,1973,Nottingham,9,1,2,1
+,,,,West Ham,23,2,3,2
+2403,Bruno Ribeiro,POR,1975,Leeds United,42,4,4,4
+2404,Philip Scott,SCO,1974,Sheffield Weds,4,1,0,1
+2405,Neil Shipperley,ENG,1974,Chelsea,37,7,2,7
+,,,,Crystal Palace,26,7,2,7
+,,,,Nottingham,20,1,1,1
+,,,,Southampton,66,12,5,12
+2406,Jaap Stam,NED,1972,Manchester Utd,30,1,1,1
+2407,Geoff Thomas,ENG,1964,Crystal Palace,29,2,2,2
+,,,,Nottingham,5,1,1,1
+2408,Carl Tiler,ENG,1970,Aston Villa,11,1,0,1
+,,,,Charlton Athletic,27,1,0,1
+,,,,Everton,19,1,0,1
+2409,Andy Townsend,IRL,1963,Aston Villa,131,8,21,8
+,,,,Chelsea,41,4,6,4
+,,,,Middlesbrough,35,1,3,1
+2410,Gianluca Vialli,ITA,1964,Chelsea,58,21,11,20
+2411,Steve Vickers,ENG,1967,Middlesbrough,63,2,0,2
+2412,David Hirst,ENG,1967,Sheffield Weds,99,34,13,29
+,,,,Southampton,28,9,3,8
+2413,Jürgen Klinsmann,GER,1964,Tottenham,56,29,15,28
+2414,Savo Milošević,SRB,1973,Aston Villa,90,29,11,28
+2415,Jan Åge Fjørtoft,NOR,1967,Barnsley,15,6,0,6
+,,,,Middlesbrough,33,7,4,7
+,,,,Swindon Town,36,12,1,10
+2416,John Barnes,ENG,1963,Liverpool,162,22,29,21
+,,,,Newcastle,26,6,0,5
+2417,Mickaël Madar,FRA,1968,Everton,17,6,1,6
+2418,Samassi Abou,FRA,1973,West Ham,19,5,2,5
+2419,Wayne Collins,ENG,1969,Sheffield Weds,31,6,1,6
+2420,Attilio Lombardo,ITA,1966,Crystal Palace,24,5,6,5
+2421,Colin Calderwood,SCO,1965,Tottenham,62,6,0,6
+2422,Martin Dahlin,SWE,1968,Blackburn,21,4,0,4
+2423,Bruce Dyer,ENG,1975,Crystal Palace,40,5,3,4
+2424,Gjorgji Hristov,MKD,1976,Barnsley,23,4,0,4
+2425,Carl Leaburn,ENG,1969,Wimbledon,16,4,2,4
+2426,Guy Whittingham,ENG,1964,Aston Villa,25,5,1,3
+,,,,Sheffield Weds,111,22,8,13
+2427,Warren Barton,ENG,1969,Newcastle,41,4,4,4
+,,,,Wimbledon,101,6,11,5
+2428,Nicola Berti,ITA,1967,Tottenham,17,3,3,3
+2429,Jon Dahl Tomasson,DEN,1976,Newcastle,23,3,1,3
+2430,Graham Fenton,ENG,1974,Aston Villa,29,3,1,3
+,,,,Blackburn,27,7,4,1
+,,,,Leicester City,23,3,1,3
+2431,Mark Nicholls,ENG,1977,Chelsea,19,3,1,3
+2432,Garry Parker,ENG,1965,Aston Villa,70,12,5,11
+,,,,Leicester City,67,7,11,2
+2433,David Platt,ENG,1966,Arsenal,88,13,7,11
+2434,Bob Taylor,ENG,1967,Bolton,12,3,1,3
+2435,Paul Warhurst,ENG,1969,Blackburn,38,4,0,4
+,,,,Crystal Palace,22,3,3,3
+,,,,Sheffield Weds,29,6,1,6
+2436,Christopher Wreh,LBR,1975,Arsenal,16,3,1,3
+2437,Faustino Asprilla,COL,1969,Newcastle,48,9,14,9
+2438,Darren Barnard,WAL,1971,Barnsley,35,2,4,2
+,,,,Chelsea,25,2,4,2
+2439,Peter Beardsley,ENG,1961,Bolton,17,2,0,2
+,,,,Everton,39,10,7,6
+,,,,Newcastle,129,46,26,32
+2440,John Beresford,ENG,1966,Newcastle,18,2,2,
+2441,Jovo Bosančić,SRB,1970,Barnsley,17,2,0,1
+2442,Peter Fear,ENG,1973,Wimbledon,45,4,4,4
+2443,Jon Newsome,ENG,1970,Leeds United,29,1,1,1
+,,,,Norwich City,35,3,2,3
+,,,,Sheffield Weds,43,4,1,4
+2444,Emmanuel Omoyinmi,NGA,1977,West Ham,5,2,0,2
+2445,Karel Poborský,CZE,1972,Manchester Utd,32,6,3,6
+2446,Simon Rodger,ENG,1971,Crystal Palace,52,4,6,4
+2447,Scott Sellars,ENG,1965,Bolton,44,5,8,2
+,,,,Newcastle,30,4,10,4
+2448,Eric Tinkler,RSA,1970,Barnsley,25,2,0,2
+2449,Stuart Wilson,ENG,1977,Leicester City,13,3,1,3
+2450,Aljoša Asanović,CRO,1965,Derby County,38,7,4,3
+2451,David Batty,ENG,1968,Blackburn,23,1,1,
+,,,,Leeds United,30,1,2,1
+,,,,Newcastle,75,3,3,2
+2452,Francis Benali,ENG,1968,Southampton,33,1,1,1
+2453,Lars Bohinen,NOR,1969,Blackburn,58,7,5,3
+,,,,Derby County,8,1,0,1
+,,,,Nottingham,34,6,5,6
+2454,Steve Clarke,SCO,1963,Chelsea,26,1,3,1
+2455,Neil Cox,ENG,1971,Aston Villa,35,3,2,3
+,,,,Bolton,21,1,0,1
+,,,,Middlesbrough,35,2,1,2
+2456,Gary Croft,ENG,1974,Blackburn,23,1,0,1
+2457,Saša Ćurčić,,1972,Bolton,28,4,7,4
+,,,,Crystal Palace,8,1,1,1
+2458,Christian Dailly,SCO,1973,Derby County,66,4,4,4
+2459,Jamie Fullarton,SCO,1974,Crystal Palace,25,1,1,1
+2460,Tony Grant,ENG,1974,Everton,20,2,6,2
+2461,Marcus Hall,ENG,1976,Coventry City,25,1,1,1
+2462,John Hendrie,SCO,1963,Barnsley,20,1,0,1
+,,,,Middlesbrough,45,10,8,10
+2463,Colin Hendry,SCO,1965,Blackburn,181,8,3,8
+2464,Graham Hyde,ENG,1970,Sheffield Weds,158,11,7,11
+2465,Michael Johansen,DEN,1972,Bolton,16,1,1,1
+2466,Scott Jones,ENG,1975,Barnsley,12,1,0,1
+2467,Andy Liddell,SCO,1973,Barnsley,26,1,0,1
+2468,Derek Lilley,SCO,1974,Leeds United,12,1,0,1
+2469,Neil Maddison,ENG,1969,Southampton,152,17,9,17
+2470,Viorel Moldovan,ROU,1972,Coventry City,10,1,0,1
+2471,Michele Padovano,ITA,1966,Crystal Palace,10,1,0,1
+2472,Jimmy Phillips,ENG,1966,Bolton,22,1,3,1
+,,,,Middlesbrough,40,2,6,1
+2473,Jamie Pollock,ENG,1974,Bolton,26,1,1,1
+,,,,Middlesbrough,53,2,3,2
+2474,Marc Rieper,DEN,1968,West Ham,90,5,1,5
+2475,Moussa Saïb,ALG,1969,Tottenham,9,1,1,1
+2476,Francesco Sanetti,ITA,1979,Sheffield Weds,2,1,0,1
+2477,Ståle Solbakken,NOR,1968,Wimbledon,6,1,0,1
+2478,Steve Staunton,IRL,1969,Aston Villa,158,13,21,13
+2479,Michael Thomas,ENG,1967,Liverpool,77,6,4,6
+2480,Robert Ullathorne,ENG,1971,Leicester City,6,1,0,1
+,,,,Norwich City,43,4,0,4
+2481,Steve Claridge,ENG,1966,Leicester City,32,12,5,11
+2482,Eric Cantona,FRA,1966,Leeds United,13,6,5,
+,,,,Manchester Utd,143,64,51,42
+2483,Julian Dicks,ENG,1968,Liverpool,24,3,1,1
+,,,,West Ham,94,21,6,6
+2484,Andy Sinton,ENG,1966,QPR,36,7,9,6
+,,,,Sheffield Weds,25,3,4,3
+,,,,Tottenham,33,6,2,6
+2485,Craig Russell,ENG,1974,Sunderland,29,5,1,5
+2486,Lee Sharpe,ENG,1971,Leeds United,26,5,1,5
+,,,,Manchester Utd,116,17,21,17
+2487,Mickey Evans,IRL,1973,Southampton,12,4,0,4
+2488,Tommy Johnson,ENG,1971,Aston Villa,57,13,4,13
+2489,Andrei Kanchelskis,RUS,1969,Everton,52,20,10,19
+,,,,Manchester Utd,88,23,10,23
+2490,Scott Minto,ENG,1971,Chelsea,25,4,3,4
+2491,Paul Stewart,ENG,1964,Liverpool,24,1,2,1
+,,,,Sunderland,24,4,0,3
+2492,Kevin Ball,ENG,1964,Sunderland,32,3,3,3
+2493,Michael Branch,ENG,1978,Everton,25,3,2,3
+2494,Vinnie Jones,WAL,1965,Chelsea,7,1,0,1
+,,,,Wimbledon,153,12,11,10
+2495,David May,ENG,1970,Blackburn,74,2,3,2
+,,,,Manchester Utd,64,6,0,6
+2496,Bryan Roy,NED,1970,Nottingham,85,24,15,23
+2497,Ian Rush,WAL,1961,Leeds United,36,3,4,3
+,,,,Liverpool,130,45,9,44
+2498,Orlando Trustfull,NED,1970,Sheffield Weds,19,3,2,3
+2499,Steve Agnew,ENG,1965,Sunderland,15,2,0,1
+2500,Philippe Albert,BEL,1967,Newcastle,67,8,3,8
+2501,Rory Allen,ENG,1977,Tottenham,12,2,0,2
+2502,Slaven Bilić,CRO,1968,West Ham,35,2,0,2
+2503,Clayton Blackmore,WAL,1964,Middlesbrough,16,2,0,2
+2504,Robin van der Laan,NED,1968,Derby County,16,2,0,2
+2505,O'Neill Donaldson,ENG,1969,Sheffield Weds,8,3,0,3
+2506,Giorgos Donis,GRE,1969,Blackburn,22,2,2,2
+2507,Jason Dozzell,ENG,1967,Ipswich Town,41,7,9,7
+,,,,Tottenham,77,13,4,13
+2508,Paul Hughes,ENG,1976,Chelsea,12,2,1,2
+2509,Stig Inge Bjørnebye,NOR,1969,Liverpool,38,2,8,2
+2510,Gary Kelly,IRL,1974,Leeds United,36,2,0,2
+2511,Andy Melville,WAL,1968,Sunderland,30,2,1,2
+2512,Richard Ord,ENG,1970,Sunderland,33,2,0,2
+2513,Florin Răducioiu,ROU,1970,West Ham,11,2,0,2
+2514,Paul Shaw,ENG,1973,Arsenal,8,2,2,2
+2515,Paul Simpson,ENG,1966,Derby County,19,2,0,2
+2516,Robbie Slater,AUS,1964,Southampton,30,2,3,2
+,,,,West Ham,22,2,1,2
+2517,Gordon Watson,ENG,1971,Sheffield Weds,57,15,3,13
+,,,,Southampton,52,8,5,5
+2518,Ron Willems,NED,1966,Derby County,16,2,0,2
+2519,Darren Williams,ENG,1977,Sunderland,11,2,0,2
+2520,Phil Babb,IRL,1970,Coventry City,40,3,2,3
+,,,,Liverpool,22,1,0,1
+2521,Ian Bishop,ENG,1965,West Ham,131,4,9,4
+2522,Regi Blinker,NED,1969,Sheffield Weds,42,3,4,3
+2523,Mark Bowen,WAL,1963,Norwich City,119,8,7,7
+,,,,West Ham,17,1,0,1
+2524,Stewart Castledine,ENG,1973,Wimbledon,19,4,0,4
+2525,Andy Clarke,ENG,1967,Wimbledon,110,11,6,11
+2526,Nigel Clough,ENG,1966,Liverpool,27,7,3,7
+,,,,Manchester City,15,2,3,
+,,,,Nottingham,55,11,3,8
+2527,Andy Couzens,ENG,1975,Leeds United,10,1,0,1
+2528,Liam Daish,IRL,1968,Coventry City,31,2,1,2
+2529,Richard Dryden,ENG,1969,Southampton,29,1,0,1
+2530,Sean Flynn,ENG,1968,Coventry City,68,7,3,7
+,,,,Derby County,17,1,1,1
+2531,Mark Ford,ENG,1975,Leeds United,16,1,0,1
+2532,Ulrich van Gobbel,NED,1971,Southampton,25,1,1,1
+2533,Jon Goodman,IRL,1971,Wimbledon,60,11,1,11
+2534,Ruud Gullit,NED,1962,Chelsea,43,4,4,4
+2535,Mick Harford,ENG,1959,Chelsea,28,9,2,9
+,,,,Coventry City,1,1,0,1
+,,,,Wimbledon,61,9,7,9
+2536,Neil Heaney,ENG,1971,Southampton,59,5,2,5
+2537,David Lee,ENG,1967,Bolton,18,1,0,1
+,,,1969,Chelsea,64,5,0,4
+2538,Jason Lee,ENG,1971,Nottingham,63,12,5,12
+2539,Andy Linighan,ENG,1962,Arsenal,52,5,0,5
+2540,Des Lyttle,ENG,1971,Nottingham,65,2,2,2
+2541,Billy McKinlay,SCO,1969,Blackburn,44,3,0,3
+2542,John Mullin,ENG,1975,Sunderland,10,1,0,1
+2543,Peter Ndlovu,ZIM,1973,Coventry City,154,35,13,30
+2544,Ian Nolan,NIR,1970,Sheffield Weds,80,4,4,4
+2545,Scott Oakes,ENG,1972,Sheffield Weds,19,1,1,1
+2546,Per Pedersen,DEN,1969,Blackburn,11,1,2,1
+2547,Mark Robins,ENG,1969,Leicester City,25,6,3,6
+,,,,Norwich City,67,20,13,20
+2548,Ronny Rosenthal,ISR,1963,Liverpool,27,6,1,6
+,,,,Tottenham,68,4,5,4
+2549,Keith Rowland,NIR,1971,West Ham,15,1,0,1
+2550,John Salako,ENG,1969,Coventry City,61,4,11,3
+,,,,Crystal Palace,39,4,4,4
+2551,Martin Scott,ENG,1968,Sunderland,15,1,1,0
+2552,Paul Trollope,WAL,1972,Derby County,14,1,1,1
+2553,Chris Waddle,ENG,1960,Sheffield Weds,109,10,22,10
+,,,,Sunderland,7,1,5,1
+2554,Dave Watson,ENG,1961,Everton,169,6,6,6
+2555,Julian Watts,ENG,1971,Leicester City,26,1,0,1
+,,,,Sheffield Weds,11,1,0,1
+2556,Clive Wilson,ENG,1961,QPR,119,8,6,3
+,,,,Tottenham,26,1,1,0
+2557,Ian Woan,ENG,1967,Nottingham,130,17,27,17
+2558,John Spencer,SCO,1970,Chelsea,99,36,12,36
+2559,Tony Yeboah,GHA,1966,Leeds United,39,24,3,24
+2560,Uwe Rösler,GER,1968,Manchester City,79,29,9,28
+2561,Marc Degryse,BEL,1965,Sheffield Weds,34,8,5,8
+2562,Iain Dowie,NIR,1965,Crystal Palace,15,4,0,
+,,,,Southampton,92,21,11,16
+,,,,West Ham,33,8,0,8
+2563,Kevin Gallen,ENG,1975,QPR,67,18,10,18
+2564,Daniel Amokachi,NGA,1972,Everton,43,10,3,10
+2565,John McGinlay,SCO,1964,Bolton,32,6,3,5
+2566,Paul Rideout,ENG,1964,Everton,102,29,5,29
+2567,Simon Barker,ENG,1964,QPR,132,15,12,15
+2568,Fabian de Freitas,NED,1972,Bolton,27,5,1,5
+2569,Gavin Peacock,ENG,1967,Chelsea,103,17,17,17
+2570,John Ebbrell,ENG,1969,Everton,88,9,5,9
+2571,Darko Kovačević,SRB,1973,Sheffield Weds,16,4,1,4
+2572,Danny Williamson,ENG,1973,West Ham,32,5,2,5
+2573,Tomas Brolin,SWE,1969,Leeds United,19,3,5,3
+2574,Gerry Creaney,SCO,1970,Manchester City,15,3,0,3
+2575,Paul Furlong,ENG,1968,Chelsea,64,13,7,13
+2576,Scott Green,ENG,1970,Bolton,31,3,0,3
+2577,Anders Limpar,SWE,1965,Arsenal,23,2,2,2
+,,,,Everton,55,5,10,5
+2578,Brian McClair,SCO,1963,Manchester Utd,130,18,11,17
+2579,Mike Newell,ENG,1965,Blackburn,98,22,21,22
+2580,Joe Parkinson,ENG,1971,Everton,28,3,1,3
+2581,David Busst,ENG,1967,Coventry City,37,4,2,4
+2582,Dani,POR,1976,West Ham,9,2,2,2
+2583,Mark Hateley,ENG,1961,QPR,14,2,3,2
+2584,Bobby Howe,ENG,1973,Nottingham,9,2,0,2
+2585,Isaías,BRA,1963,Coventry City,12,2,0,2
+2586,Paul McGrath,IRL,1959,Aston Villa,72,6,2,6
+2587,Paul McGregor,ENG,1974,Nottingham,25,3,1,3
+2588,Chris Morris,IRL,1963,Middlesbrough,48,3,1,3
+2589,David Rennie,SCO,1964,Coventry City,45,3,4,3
+2590,Kit Symons,WAL,1971,Manchester City,38,2,0,2
+2591,Tommy Widdrington,ENG,1971,Southampton,32,3,1,3
+2592,Mark Wright,ENG,1963,Liverpool,92,5,1,5
+2593,Bradley Allen,ENG,1971,QPR,59,20,6,20
+2594,Chris Allen,ENG,1972,Nottingham,3,1,1,1
+2595,Martin Allen,ENG,1965,West Ham,58,9,3,9
+2596,Rufus Brevett,ENG,1969,QPR,27,1,1,1
+2597,Steve Bruce,ENG,1960,Manchester Utd,148,11,5,9
+2598,Simon Coleman,ENG,1968,Bolton,12,1,1,1
+,,,,Sheffield Weds,15,1,1,1
+2599,Chris Freestone,ENG,1971,Middlesbrough,3,1,1,1
+2600,Gregory Goodridge,BRB,1971,QPR,7,1,0,1
+2601,Gareth Hall,WAL,1969,Chelsea,42,3,0,3
+2602,Richard Hall,ENG,1972,Southampton,95,9,2,9
+2603,Steve Harkness,ENG,1971,Liverpool,42,3,0,3
+2604,Glenn Helder,NED,1968,Arsenal,24,1,3,1
+2605,Ian Holloway,ENG,1963,QPR,82,4,12,4
+2606,Matty Holmes,ENG,1969,Blackburn,9,1,0,1
+,,,,West Ham,58,4,11,4
+2607,Barry Horne,WAL,1962,Everton,92,3,4,3
+2608,Marc Hottiger,SUI,1967,Everton,9,1,1,1
+,,,,Newcastle,38,1,2,1
+2609,David Hughes,ENG,1972,Southampton,23,3,1,3
+2610,Richard Jobson,ENG,1963,Leeds United,12,1,0,1
+,,,,Oldham Athletic,77,7,6,7
+2611,Graham Kavanagh,IRL,1973,Middlesbrough,7,1,1,0
+2612,Mikheil Kavelashvili,GEO,1971,Manchester City,4,1,0,1
+2613,Nicky Marker,ENG,1965,Blackburn,10,1,1,1
+2614,Scott Marshall,SCO,1973,Arsenal,11,1,0,1
+2615,Alan McDonald,NIR,1963,QPR,77,3,4,3
+2616,Eddie Newton,ENG,1971,Chelsea,88,7,3,7
+2617,Simon Osborn,ENG,1972,Crystal Palace,31,2,1,2
+,,,,QPR,9,1,1,1
+2618,Mixu Paatelainen,FIN,1967,Bolton,15,1,1,1
+2619,Mark Patterson,ENG,1965,Bolton,16,1,3,0
+2620,Karl Ready,WAL,1972,QPR,56,3,1,3
+2621,Alan Reeves,ENG,1967,Wimbledon,56,4,0,4
+2622,Vinny Samways,ENG,1968,Everton,23,2,3,2
+,,,,Tottenham,39,3,2,3
+2623,Richard Sneekes,NED,1968,Bolton,17,1,1,1
+2624,Paul Tisdale,ENG,1973,Southampton,8,1,0,1
+2625,Phil Whelan,ENG,1972,Middlesbrough,13,1,0,1
+2626,David White,ENG,1967,Leeds United,42,9,3,4
+,,,,Manchester City,58,17,4,16
+2627,Paul Walsh,ENG,1962,Manchester City,50,16,4,15
+2628,Iwan Roberts,WAL,1968,Leicester City,37,9,2,9
+2629,David Lowe,ENG,1965,Leicester City,29,8,3,8
+2630,Mark Stein,ENG,1966,Chelsea,42,21,6,19
+2631,Mark Atkins,ENG,1968,Blackburn,80,12,5,12
+2632,Jeroen Boere,NED,1967,West Ham,20,6,3,6
+2633,Ronnie Ekelund,DEN,1972,Southampton,17,5,1,5
+2634,Phil Masinga,RSA,1969,Leeds United,21,5,0,5
+2635,Claus Thomsen,DEN,1970,Ipswich Town,33,5,4,5
+2636,Jamie Cureton,ENG,1975,Norwich City,17,4,0,4
+2637,Ilie Dumitrescu,ROU,1969,Tottenham,13,4,1,3
+2638,Andy Preece,ENG,1967,Crystal Palace,20,4,2,4
+2639,Steve Sedgley,ENG,1968,Ipswich Town,26,4,1,4
+,,,,Tottenham,64,9,3,9
+2640,John Wark,SCO,1957,Ipswich Town,101,13,3,7
+2641,Gary Ablett,ENG,1965,Everton,58,4,3,4
+2642,Neil Adams,ENG,1965,Norwich City,33,3,1,3
+,,,,Oldham Athletic,32,9,2,8
+2643,Dalian Atkinson,ENG,1968,Aston Villa,73,22,11,22
+2644,Mark Blake,ENG,1970,Leicester City,30,3,1,3
+2645,John Fashanu,ENG,1962,Aston Villa,13,3,0,3
+,,,,Wimbledon,65,17,6,16
+2646,Maurizio Gaudino,GER,1966,Manchester City,20,3,1,3
+2647,Chris Kiwomya,ENG,1969,Arsenal,14,3,0,3
+,,,,Ipswich Town,90,18,7,18
+2648,Paul Mason,ENG,1963,Ipswich Town,43,6,5,6
+2649,Alex Mathie,SCO,1968,Ipswich Town,22,3,0,3
+,,,,Newcastle,25,4,1,4
+2650,Ricky Newman,ENG,1970,Crystal Palace,35,3,3,3
+2651,Gary Penrice,ENG,1964,QPR,60,17,3,17
+2652,Gheorghe Popescu,ROU,1967,Tottenham,23,3,0,3
+2653,Roy Wegerle,USA,1964,Blackburn,22,4,0,4
+,,,,Coventry City,47,9,6,7
+2654,Nicky Banger,ENG,1971,Southampton,31,8,4,8
+2655,Stuart Barlow,ENG,1968,Everton,59,10,2,10
+2656,Kingsley Black,NIR,1968,Nottingham,34,7,3,7
+2657,Paul Cook,ENG,1967,Coventry City,34,2,6,1
+2658,Keith Curle,ENG,1963,Manchester City,99,6,0,2
+2659,Jeremy Goss,WAL,1965,Norwich City,84,9,9,9
+2660,Ray Houghton,IRL,1962,Aston Villa,95,6,12,5
+,,,,Crystal Palace,10,2,0,
+2661,Klas Ingesson,SWE,1968,Sheffield Weds,13,2,0,2
+2662,Cobi Jones,USA,1970,Coventry City,21,2,1,2
+2663,Mike Marsh,ENG,1969,Coventry City,15,2,1,2
+,,,,Liverpool,30,2,3,2
+,,,,West Ham,33,1,4,1
+2664,Mike Milligan,IRL,1967,Norwich City,26,2,1,2
+,,,,Oldham Athletic,42,3,1,3
+2665,Simon Milton,ENG,1963,Ipswich Town,52,5,5,5
+2666,Jan Mølby,DEN,1963,Liverpool,35,7,6,0
+2667,Matthew Rush,IRL,1971,West Ham,33,3,3,3
+2668,John Scales,ENG,1966,Liverpool,35,2,0,2
+,,,,Wimbledon,32,1,2,1
+2669,Fitzroy Simpson,JAM,1970,Manchester City,44,4,2,4
+2670,Adam Tanner,ENG,1973,Ipswich Town,10,2,0,2
+2671,Mike Whitlow,ENG,1968,Leicester City,28,2,3,2
+2672,Jimmy Willis,ENG,1968,Leicester City,29,2,0,2
+2673,Carl Bradshaw,ENG,1968,Norwich City,26,1,0,0
+,,,,Sheffield United,72,2,4,2
+2674,Gary Bull,ENG,1966,Nottingham,1,1,0,1
+2675,Franz Carr,ENG,1966,Leicester City,13,1,1,1
+,,,,Sheffield United,18,4,2,4
+2676,Lee Chapman,ENG,1959,Ipswich Town,16,1,1,1
+,,,,Leeds United,40,15,2,15
+,,,,West Ham,30,7,2,7
+2677,Chris Coleman,WAL,1970,Crystal Palace,73,6,4,6
+2678,Paul Davis,ENG,1961,Arsenal,4,1,0,1
+2679,Gary Elkins,ENG,1966,Wimbledon,54,2,8,2
+2680,Boncho Genchev,BUL,1964,Ipswich Town,61,6,3,5
+2681,Leigh Jenkinson,ENG,1969,Coventry City,11,1,1,1
+2682,John Jensen,DEN,1965,Arsenal,24,1,1,1
+2683,Alan Kernaghan,IRL,1967,Manchester City,22,1,1,1
+,,,,Middlesbrough,22,2,0,2
+2684,Jakob Kjeldbjerg,DEN,1969,Chelsea,52,2,1,2
+2685,Danny Maddix,JAM,1967,QPR,27,1,1,1
+2686,Steve Morrow,NIR,1970,Arsenal,15,1,0,1
+2687,George Ndah,ENG,1974,Crystal Palace,12,1,1,1
+2688,Rob Newman,ENG,1963,Norwich City,82,5,4,5
+2689,David Oldfield,ENG,1968,Leicester City,14,1,0,1
+2690,Darren Patterson,NIR,1969,Crystal Palace,22,1,0,1
+2691,Adrián Paz,URU,1968,Ipswich Town,17,1,2,1
+2692,David Phillips,WAL,1963,Norwich City,42,9,6,7
+,,,,Nottingham,38,1,3,1
+2693,Steven Pressley,SCO,1973,Coventry City,19,1,0,1
+2694,John Sheridan,IRL,1964,Sheffield Weds,81,7,9,3
+2695,Mike Sheron,ENG,1972,Manchester City,71,17,4,17
+,,,,Norwich City,21,1,0,1
+2696,Stuart Slater,ENG,1969,Ipswich Town,55,2,2,2
+2697,Daryl Sutch,ENG,1971,Norwich City,53,3,6,3
+2698,Steve Talboys,ENG,1966,Wimbledon,7,1,0,1
+2699,Andy Thorn,ENG,1966,Crystal Palace,34,1,2,1
+,,,,Wimbledon,23,1,0,1
+2700,Barry Venison,ENG,1964,Newcastle,28,1,2,1
+2701,Geraint Williams,WAL,1962,Ipswich Town,38,1,0,1
+2702,Mike Williams,ENG,1969,Sheffield Weds,17,2,1,2
+2703,Nigel Worthington,NIR,1961,Leeds United,27,1,2,1
+,,,,Sheffield Weds,71,2,5,2
+2704,Frank Yallop,CAN,1964,Ipswich Town,47,3,2,3
+2705,Steve Yates,ENG,1970,QPR,23,1,1,1
+2706,Trevor Morley,ENG,1961,West Ham,42,13,4,11
+2707,Jostein Flo,NOR,1964,Sheffield United,33,9,4,9
+2708,Graeme Sharp,SCO,1960,Oldham Athletic,55,16,7,16
+2709,Micky Quinn,ENG,1962,Coventry City,58,25,5,24
+2710,Paul Bodin,WAL,1964,Swindon Town,32,7,5,2
+2711,Devon White,ENG,1964,QPR,25,9,3,9
+2712,Darren Beckford,ENG,1967,Norwich City,8,1,0,1
+,,,,Oldham Athletic,29,9,1,9
+2713,Rick Holden,ENG,1964,Manchester City,41,3,9,3
+,,,,Oldham Athletic,29,6,6,5
+2714,Ryan Jones,WAL,1973,Sheffield Weds,27,6,6,6
+2715,Andy Mutch,ENG,1963,Swindon Town,30,6,4,6
+2716,Malcolm Allen,WAL,1967,Newcastle,9,5,2,3
+2717,Paul Bernard,SCO,1972,Oldham Athletic,65,9,3,9
+2718,Julian Darby,ENG,1967,Coventry City,26,5,0,5
+2719,Nigel Jemson,ENG,1969,Sheffield Weds,18,5,3,5
+2720,Kevin Richardson,ENG,1962,Aston Villa,82,7,6,7
+2721,Dane Whitehouse,ENG,1970,Sheffield United,52,10,8,10
+2722,Tony Cascarino,IRL,1962,Chelsea,29,6,4,6
+2723,Darren Caskey,ENG,1974,Tottenham,25,4,3,4
+2724,Chris Fairclough,ENG,1964,Leeds United,70,7,2,7
+2725,Willie Falconer,SCO,1966,Middlesbrough,28,5,3,5
+,,,,Sheffield United,23,4,1,4
+2726,Carl Griffiths,WAL,1971,Manchester City,16,4,2,4
+2727,Sean McCarthy,WAL,1967,Oldham Athletic,20,4,3,4
+2728,Keith Scott,ENG,1967,Swindon Town,27,4,1,4
+2729,Shaun Taylor,ENG,1963,Swindon Town,42,4,0,4
+2730,Gary Blissett,ENG,1964,Wimbledon,18,3,2,3
+2731,Tim Breacker,ENG,1965,West Ham,40,3,3,3
+2732,Alan Cork,ENG,1959,Sheffield United,46,5,1,5
+2733,Brian Gayle,ENG,1965,Sheffield United,44,5,4,5
+2734,David Linighan,ENG,1965,Ipswich Town,80,4,1,4
+2735,Adrian Littlejohn,ENG,1970,Sheffield United,46,11,3,11
+2736,Craig Maskell,ENG,1968,Southampton,10,3,0,2
+,,,,Swindon Town,14,1,0,1
+2737,Andy Pearce,ENG,1966,Coventry City,24,1,0,1
+,,,,Sheffield Weds,32,3,2,3
+2738,Paul Rogers,ENG,1965,Sheffield United,52,6,1,6
+2739,Gordon Strachan,SCO,1957,Leeds United,64,7,11,5
+2740,John Williams,ENG,1968,Coventry City,73,11,8,11
+2741,Clive Allen,ENG,1961,West Ham,7,2,0,2
+2742,Micky Hazard,ENG,1960,Tottenham,17,2,2,1
+2743,Glyn Hodges,WAL,1963,Sheffield United,62,6,10,6
+2744,Alvin Martin,ENG,1958,West Ham,7,2,0,2
+2745,Steve Morgan,ENG,1968,Coventry City,40,2,1,2
+2746,David Rocastle,ENG,1967,Leeds United,25,2,3,1
+,,,,Manchester City,21,2,2,
+2747,Lawrie Sanchez,NIR,1959,Wimbledon,42,6,4,6
+2748,Paul Allen,ENG,1962,Southampton,32,1,3,1
+,,,,Tottenham,38,3,2,3
+2749,Brett Angell,ENG,1968,Everton,16,1,1,1
+2750,Stefan Beinlich,GER,1972,Aston Villa,7,1,1,1
+2751,Frankie Bennett,ENG,1969,Southampton,8,1,0,1
+2752,Greg Berry,ENG,1971,Wimbledon,4,1,0,1
+2753,Steve Bould,ENG,1962,Arsenal,49,2,2,2
+2754,Paul Bracewell,ENG,1962,Newcastle,32,1,0,1
+2755,David Brightwell,ENG,1971,Manchester City,22,1,1,1
+2756,David Burrows,ENG,1968,Liverpool,30,2,2,2
+,,,,West Ham,25,1,0,1
+2757,Peter Butler,ENG,1966,West Ham,26,1,1,1
+2758,Ian Culverhouse,ENG,1964,Norwich City,42,1,0,1
+2759,Tony Daley,ENG,1967,Aston Villa,40,3,3,3
+2760,Mal Donaghy,NIR,1957,Chelsea,68,3,1,3
+2761,Gordon Durie,SCO,1965,Tottenham,27,4,1,4
+2762,Robert Fleck,SCO,1965,Chelsea,40,3,6,3
+2763,Dale Gordon,ENG,1967,West Ham,8,1,1,1
+2764,Glenn Hoddle,ENG,1957,Chelsea,19,1,2,1
+2765,Steve Hodge,ENG,1962,Leeds United,31,3,1,3
+2766,Erland Johnsen,NOR,1967,Chelsea,28,1,1,1
+2767,Gavin Johnson,ENG,1970,Ipswich Town,56,6,5,6
+2768,Steffen Karl,GER,1970,Manchester City,6,1,0,1
+2769,Martin Ling,ENG,1966,Swindon Town,33,1,1,1
+2770,Michael Meaker,WAL,1971,QPR,14,1,0,1
+2771,Adie Mike,ENG,1973,Manchester City,9,1,0,1
+2772,Kevin Moran,IRL,1956,Blackburn,55,5,0,5
+2773,Steve Nicol,SCO,1961,Liverpool,31,1,3,1
+2774,Luc Nijholt,NED,1961,Swindon Town,32,1,1,1
+2775,Ian Olney,ENG,1969,Oldham Athletic,44,13,4,13
+2776,Steve Palmer,ENG,1968,Ipswich Town,36,1,1,1
+2777,Terry Phelan,IRL,1967,Manchester City,30,1,0,1
+2778,Preki,USA,1963,Everton,46,4,1,4
+2779,Steve Redmond,ENG,1967,Oldham Athletic,33,1,0,1
+2780,Andy Ritchie,ENG,1960,Oldham Athletic,34,4,3,4
+2781,Bryan Robson,ENG,1957,Manchester Utd,29,2,0,2
+2782,Andy Scott,ENG,1972,Sheffield United,17,2,0,2
+2783,Kevin Scott,ENG,1966,Tottenham,12,1,0,1
+2784,Mick Stockwell,ENG,1965,Ipswich Town,81,5,6,5
+2785,Shaun Teale,ENG,1964,Aston Villa,77,2,0,2
+2786,Michel Vonk,NED,1968,Manchester City,61,4,2,4
+2787,Mark Ward,ENG,1962,Everton,46,2,6,2
+2788,Mitch Ward,ENG,1971,Sheffield United,22,1,1,1
+2789,Ronnie Whelan,IRL,1961,Liverpool,40,2,3,2
+2790,Adrian Whitbread,ENG,1971,Swindon Town,35,1,0,1
+2791,Steve Whitton,ENG,1960,Ipswich Town,35,4,2,2
+2792,Ray Wilkins,ENG,1956,QPR,66,3,13,3
+2793,Paul Wilkinson,ENG,1964,Middlesbrough,41,13,5,13
+2794,Mark Walters,ENG,1964,Liverpool,34,11,5,7
+2795,Gary Bannister,ENG,1960,Nottingham,31,8,2,8
+2796,Eddie McGoldrick,IRL,1965,Crystal Palace,42,8,4,8
+2797,Nick Henry,ENG,1969,Oldham Athletic,32,6,5,6
+2798,Lee Power,IRL,1972,Norwich City,18,6,1,6
+2799,Eric Young,WAL,1960,Crystal Palace,38,6,0,6
+2800,Tommy Wright,SCO,1966,Middlesbrough,36,5,8,5
+2801,Micky Adams,ENG,1961,Southampton,38,4,3,4
+2802,Robert Rosario,ENG,1966,Coventry City,28,4,6,
+,,,,Nottingham,10,1,1,
+2803,Bernie Slaven,IRL,1960,Middlesbrough,18,4,1,4
+2804,Viv Anderson,ENG,1956,Sheffield Weds,26,3,0,3
+2805,David Bardsley,ENG,1964,QPR,40,3,7,3
+2806,Mark Brennan,ENG,1965,Oldham Athletic,14,3,4,3
+2807,Ian Bryson,SCO,1962,Sheffield United,16,3,0,3
+2808,Steve Cotterill,ENG,1964,Wimbledon,7,3,1,3
+2809,Ian Crook,ENG,1963,Norwich City,34,3,5,3
+2810,Paul Goddard,ENG,1959,Ipswich Town,25,3,1,3
+2811,Mo Johnston,SCO,1963,Everton,13,3,0,3
+2812,Nayim,ESP,1966,Tottenham,18,3,1,3
+2813,Neil Pointon,ENG,1964,Oldham Athletic,34,3,1,3
+2814,Neil Thompson,ENG,1963,Ipswich Town,31,3,4,3
+2815,Andy Turner,IRL,1975,Tottenham,18,3,0,3
+2816,Paul Beesley,ENG,1965,Sheffield United,39,2,1,2
+2817,Brian Borrows,ENG,1960,Coventry City,38,2,1,1
+2818,Jimmy Carter,ENG,1965,Arsenal,16,2,0,2
+2819,Kerry Dixon,ENG,1961,Southampton,9,2,0,2
+2820,Perry Groves,ENG,1965,Southampton,15,2,1,2
+2821,Micky Gynn,ENG,1961,Coventry City,20,2,2,2
+2822,John Harkes,USA,1967,Sheffield Weds,29,2,0,2
+2823,John Hendry,SCO,1970,Tottenham,5,2,0,2
+2824,Jamie Hoyland,ENG,1966,Sheffield United,22,2,2,2
+2825,Lee Hurst,ENG,1970,Coventry City,35,2,3,2
+2826,Gary Mabbutt,ENG,1961,Tottenham,29,2,1,2
+2827,Nicky Mohan,ENG,1970,Middlesbrough,18,2,0,2
+2828,Kevin Moore,ENG,1958,Southampton,18,2,1,2
+2829,Frank Strandli,NOR,1972,Leeds United,10,2,1,2
+2830,Danny Wilson,NIR,1960,Sheffield Weds,26,2,0,2
+2831,Dennis Bailey,ENG,1965,QPR,15,1,1,1
+2832,Earl Barrett,ENG,1967,Aston Villa,42,1,2,1
+2833,Bobby Bowry,SKN,1971,Crystal Palace,11,1,2,1
+2834,Ian Brightwell,ENG,1968,Manchester City,21,1,4,1
+2835,Ian Butterworth,ENG,1964,Norwich City,26,1,0,1
+2836,Justin Channing,,1968,QPR,2,1,0,1
+2837,Gordon Cowans,ENG,1958,Blackburn,24,1,4,1
+2838,Gary Crosby,,1964,Nottingham,23,1,0,1
+2839,Jason Cundy,ENG,1969,Tottenham,15,1,0,1
+2840,Gerald Dobbs,ENG,1971,Wimbledon,19,1,2,1
+2841,John Gannon,ENG,1966,Sheffield United,27,1,2,1
+2842,Terry Gibson,ENG,1962,Wimbledon,8,1,1,1
+2843,David Gregory,ENG,1969,Ipswich Town,3,1,0,1
+2844,Andy Hill,ENG,1965,Manchester City,24,1,1,1
+2845,David Hillier,ENG,1969,Arsenal,30,1,2,1
+2846,Billy Kenny,ENG,1973,Everton,17,1,2,1
+2847,Phil King,ENG,1967,Sheffield Weds,12,1,2,1
+2848,Ray McKinnon,SCO,1970,Nottingham,6,1,0,1
+2849,Steve McMahon,ENG,1961,Manchester City,27,1,0,1
+2850,Gary Megson,ENG,1959,Norwich City,23,1,0,1
+2851,Paul Miller,ENG,1968,Wimbledon,19,1,2,1
+2852,Aidan Newhouse,ENG,1972,Wimbledon,1,1,0,1
+2853,Roland Nilsson,SWE,1963,Sheffield Weds,32,1,0,1
+2854,Þorvaldur Örlygsson,ISL,1966,Nottingham,20,1,0,1
+2855,Paul Parker,ENG,1964,Manchester Utd,31,1,0,1
+2856,Nigel Pearson,ENG,1963,Sheffield Weds,16,1,0,1
+2857,John Polston,ENG,1968,Norwich City,34,1,0,1
+2858,Cyrille Regis,ENG,1958,Aston Villa,13,1,3,1
+2859,Kenny Sansom,ENG,1958,Everton,7,1,1,1
+2860,David Smith,ENG,1968,Coventry City,6,1,1,1
+2861,Ian Snodin,ENG,1963,Everton,20,1,3,1
+2862,Imre Varadi,ENG,1959,Leeds United,4,1,0,1
+2863,Robert Warzycha,POL,1963,Everton,20,1,4,1
+2864,Chris Whyte,ENG,1961,Leeds United,34,1,4,1
+Grand Total,,,,,228825,34329,20098,31656
