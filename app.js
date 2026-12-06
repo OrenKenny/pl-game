@@ -131,7 +131,6 @@ function renderRound(i) {
     if (pid != null) {
       const p = game.byId.get(pid);
       slot.append(el("span", null, p.name));
-      slot.append(el("span", "slot-goals", `${p.career.goals} goals`));
       slot.title = "Click to remove";
     } else {
       slot.append(el("span", null, `Player ${s + 1}`));
