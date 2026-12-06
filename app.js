@@ -163,7 +163,7 @@ function renderRound(i) {
       for (const p of matches) {
         const item = el("div", "suggestion");
         item.append(el("span", null, p.name));
-        item.append(el("span", "meta", `${p.country || ""} · ${p.career.goals} goals`));
+        item.append(el("span", "meta", `${p.country || ""}`));
         item.addEventListener("mousedown", (ev) => {   // mousedown beats input blur
           ev.preventDefault();
           addPick(i, p.id);
