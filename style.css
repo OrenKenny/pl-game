@@ -85,7 +85,6 @@ main {
 }
 
 .slot.filled { border-style: solid; color: var(--text); }
-.slot .slot-goals { color: var(--accent-2); font-weight: 700; }
 
 .search-row { position: relative; }
 
@@ -144,9 +143,6 @@ main {
 
 .btn-primary { background: var(--accent); color: #06281a; }
 .btn-ghost { background: transparent; color: var(--muted); border: 1px solid #35486e; }
-
-.live-sum { margin-left: auto; color: var(--muted); font-size: .85rem; }
-.live-sum strong { color: var(--text); }
 
 .feedback { margin-top: 12px; display: flex; flex-direction: column; gap: 6px; }
 
