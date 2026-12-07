@@ -185,9 +185,7 @@ function renderRound(i) {
     submit.addEventListener("click", () => submitGuess(i));
     const clear = el("button", "btn btn-ghost", "Clear");
     clear.addEventListener("click", () => { game.updateRound(i, { picks: [] }); rerender(i); });
-    const live = el("div", "live-sum");
-    updateLiveSum(live, rs.picks || []);
-    actions.append(submit, clear, live);
+    actions.append(submit, clear);
     card.append(actions);
   }
 
@@ -207,13 +205,6 @@ function renderRound(i) {
   if (rs.solved) card.append(el("div", "solved-banner", "🎉 Correct — " + (rs.guesses?.length || 0) + " guess(es)"));
 
   return card;
-}
-
-function updateLiveSum(live, picks) {
-  const total = picks.reduce((s, id) => s + (game.byId.get(id)?.career.goals || 0), 0);
-  live.innerHTML = "";
-  live.append(el("span", null, "Selected: "));
-  live.append(el("strong", null, `${total} goals`));
 }
 
 function addPick(roundIdx, playerId) {
